@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-11-29T10:56:40.806Z",
+  "generated_at": "2026-11-30T12:12:14.903Z",
   "lookback": {
-    "from": "2026-06-02",
-    "to": "2026-11-24"
+    "from": "2026-06-03",
+    "to": "2026-11-25"
   },
   "counts": {
     "IN": 800,
@@ -1360,6 +1360,19 @@
       "currency": "INR",
       "surprise_pct": 16.48,
       "beat": true
+    },
+    {
+      "market": "IN",
+      "ticker": "ENRIN",
+      "company": "Siemens Energy India Limited",
+      "earnings_date": "2026-11-25",
+      "runup": -0.22,
+      "ret1": 2.96,
+      "ret3": 12.19,
+      "market_cap": 1107534798279,
+      "currency": "INR",
+      "surprise_pct": null,
+      "beat": null
     },
     {
       "market": "IN",
@@ -6149,10 +6162,10 @@
       "market": "IN",
       "ticker": "AVALON",
       "company": "Avalon Technologies Limited",
-      "earnings_date": "2026-11-12",
-      "runup": 3.36,
-      "ret1": -3.33,
-      "ret3": -13.42,
+      "earnings_date": "2026-11-11",
+      "runup": 9.94,
+      "ret1": 3.36,
+      "ret3": -7.83,
       "market_cap": 123032914773,
       "currency": "INR",
       "surprise_pct": -1,
@@ -10397,19 +10410,6 @@
       "beat": true
     },
     {
-      "market": "IN",
-      "ticker": "PNCINFRA",
-      "company": "PNC Infratech Ltd",
-      "earnings_date": "2026-10-28",
-      "runup": -0.13,
-      "ret1": -0.76,
-      "ret3": -3.82,
-      "market_cap": 32170014137,
-      "currency": "INR",
-      "surprise_pct": -7.67,
-      "beat": false
-    },
-    {
       "market": "US",
       "ticker": "A",
       "company": "A",
@@ -12335,19 +12335,6 @@
     },
     {
       "market": "US",
-      "ticker": "VIVK",
-      "company": "VIVK",
-      "earnings_date": "2026-11-20",
-      "runup": -4.21,
-      "ret1": -16.09,
-      "ret3": -39.11,
-      "market_cap": 1130826,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
       "ticker": "WINT",
       "company": "WINT",
       "earnings_date": "2026-11-20",
@@ -12692,7 +12679,7 @@
       "runup": -8.99,
       "ret1": -16.32,
       "ret3": 35.83,
-      "market_cap": 240484576,
+      "market_cap": 249530496,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12835,7 +12822,7 @@
       "runup": -11.39,
       "ret1": -4.85,
       "ret3": -4.3,
-      "market_cap": 68411248640,
+      "market_cap": 68410490880,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13654,7 +13641,7 @@
       "runup": -7.27,
       "ret1": -4.86,
       "ret3": -8.92,
-      "market_cap": 1505737216,
+      "market_cap": 1505806592,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15240,7 +15227,7 @@
       "runup": -5.37,
       "ret1": -3.77,
       "ret3": -10.22,
-      "market_cap": 21591078912,
+      "market_cap": 21588209664,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15487,7 +15474,7 @@
       "runup": -16.42,
       "ret1": -4.85,
       "ret3": -10.72,
-      "market_cap": 1356139,
+      "market_cap": 1470019,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18484,19 +18471,6 @@
     },
     {
       "market": "US",
-      "ticker": "TRUG",
-      "company": "TRUG",
-      "earnings_date": "2026-11-16",
-      "runup": -9.44,
-      "ret1": -34.89,
-      "ret3": -41.49,
-      "market_cap": 760453,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
       "ticker": "TSN",
       "company": "TSN",
       "earnings_date": "2026-11-16",
@@ -19218,7 +19192,7 @@
       "runup": 15.76,
       "ret1": -7.78,
       "ret3": -14.72,
-      "market_cap": 1302600,
+      "market_cap": 1302732,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -19283,7 +19257,7 @@
       "runup": -2.08,
       "ret1": -9.92,
       "ret3": -22.42,
-      "market_cap": 409382,
+      "market_cap": 4093828,
       "currency": "USD",
       "surprise_pct": -22.22,
       "beat": false
@@ -20492,7 +20466,7 @@
       "runup": -0.6,
       "ret1": -3.64,
       "ret3": -6.67,
-      "market_cap": 1253276,
+      "market_cap": 5901167,
       "currency": "USD",
       "surprise_pct": 8.24,
       "beat": true
@@ -20808,6 +20782,32 @@
       "currency": "USD",
       "surprise_pct": 21.88,
       "beat": true
+    },
+    {
+      "market": "US",
+      "ticker": "ROYL",
+      "company": "ROYL",
+      "earnings_date": "2026-11-13",
+      "runup": -33.33,
+      "ret1": 33.33,
+      "ret3": 50,
+      "market_cap": 8694028,
+      "currency": "USD",
+      "surprise_pct": null,
+      "beat": null
+    },
+    {
+      "market": "US",
+      "ticker": "RTAC",
+      "company": "RTAC",
+      "earnings_date": "2026-11-13",
+      "runup": 0.1,
+      "ret1": 0,
+      "ret3": 0,
+      "market_cap": 327505152,
+      "currency": "USD",
+      "surprise_pct": null,
+      "beat": null
     }
   ]
 }
