@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T13:51:09.609Z",
-  "count": 230,
+  "generated_at": "2026-12-04T21:47:23.184Z",
+  "count": 232,
   "events": [
     {
       "ticker": "BBW",
@@ -211,7 +211,8 @@
       "earnings_datetime_utc": "2026-12-05T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "SMAUTO",
@@ -222,7 +223,9 @@
       "earnings_datetime_utc": "2026-12-05T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default",
+      "eps_yoy_pct": 108.33
     },
     {
       "ticker": "SPICEJET",
@@ -233,7 +236,8 @@
       "earnings_datetime_utc": "2026-12-05T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "ALZN",
@@ -474,6 +478,17 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "HAMPTON",
+      "market": "IN",
+      "company": "Hampton Sky Realty Ltd",
+      "bse_code": "526407",
+      "earnings_date": "2026-12-07",
+      "earnings_datetime_utc": "2026-12-07T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "ALOT",
@@ -814,7 +829,10 @@
       "earnings_datetime_utc": "2026-12-08T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "concall_datetime_utc": "2026-12-09T05:00:00.000Z",
+      "concall_title": "Q2FY27 Earnings",
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bff887ba-90c2-4fc3-8859-49c38bac56c9.pdf"
     },
     {
       "ticker": "ADBE",
@@ -1386,6 +1404,17 @@
       "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "IKOMA",
+      "market": "IN",
+      "company": "Ikoma Technologies Ltd",
+      "bse_code": "531997",
+      "earnings_date": "2026-12-10",
+      "earnings_datetime_utc": "2026-12-10T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "BEGI",
