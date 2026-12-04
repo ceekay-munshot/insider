@@ -1,427 +1,7 @@
 {
-  "generated_at": "2026-12-04T03:52:25.171Z",
-  "count": 268,
+  "generated_at": "2026-12-04T13:51:09.609Z",
+  "count": 230,
   "events": [
-    {
-      "ticker": "AGX",
-      "market": "US",
-      "company": "AGX",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "BF.B",
-      "market": "US",
-      "company": "BF.B",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "BWTL",
-      "market": "US",
-      "company": "BWTL",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "CHPT",
-      "market": "US",
-      "company": "CHPT",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "CSIQ",
-      "market": "US",
-      "company": "CSIQ",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "CURV",
-      "market": "US",
-      "company": "CURV",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "DG",
-      "market": "US",
-      "company": "DG",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "DOCU",
-      "market": "US",
-      "company": "DOCU",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "DSC",
-      "market": "US",
-      "company": "DSC",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "DXLG",
-      "market": "US",
-      "company": "DXLG",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "FIZZ",
-      "market": "US",
-      "company": "FIZZ",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "GCO",
-      "market": "US",
-      "company": "GCO",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "GWRE",
-      "market": "US",
-      "company": "GWRE",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "HOV",
-      "market": "US",
-      "company": "HOV",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "HQL",
-      "market": "US",
-      "company": "HQL",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "HRL",
-      "market": "US",
-      "company": "HRL",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "HUCK",
-      "market": "US",
-      "company": "HUCK",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "IDT",
-      "market": "US",
-      "company": "IDT",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "IOT",
-      "market": "US",
-      "company": "IOT",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "JANL",
-      "market": "US",
-      "company": "JANL",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "KR",
-      "market": "US",
-      "company": "KR",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "LE",
-      "market": "US",
-      "company": "LE",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "LX",
-      "market": "US",
-      "company": "LX",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "M",
-      "market": "US",
-      "company": "M",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "MEI",
-      "market": "US",
-      "company": "MEI",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "MNY",
-      "market": "US",
-      "company": "MNY",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "MPU",
-      "market": "US",
-      "company": "MPU",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "PATH",
-      "market": "US",
-      "company": "PATH",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "PAVS",
-      "market": "US",
-      "company": "PAVS",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "PD",
-      "market": "US",
-      "company": "PD",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "PNBI",
-      "market": "US",
-      "company": "PNBI",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "REX",
-      "market": "US",
-      "company": "REX",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "S",
-      "market": "US",
-      "company": "S",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "SAIC",
-      "market": "US",
-      "company": "SAIC",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "SWBI",
-      "market": "US",
-      "company": "SWBI",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "TORO",
-      "market": "US",
-      "company": "TORO",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "TTAN",
-      "market": "US",
-      "company": "TTAN",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "ULTA",
-      "market": "US",
-      "company": "ULTA",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "VEEV",
-      "market": "US",
-      "company": "VEEV",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "VSXY",
-      "market": "US",
-      "company": "VSXY",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "WLTH",
-      "market": "US",
-      "company": "WLTH",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": "2026-12-03T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "WYTC",
-      "market": "US",
-      "company": "WYTC",
-      "earnings_date": "2026-12-03",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
     {
       "ticker": "BBW",
       "market": "US",
@@ -839,6 +419,16 @@
       "ticker": "PPYA",
       "market": "US",
       "company": "PPYA",
+      "earnings_date": "2026-12-07",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "SGU",
+      "market": "US",
+      "company": "SGU",
       "earnings_date": "2026-12-07",
       "earnings_datetime_utc": null,
       "timing": "UNKNOWN",
@@ -1477,16 +1067,6 @@
       "source": "finnhub"
     },
     {
-      "ticker": "SGU",
-      "market": "US",
-      "company": "SGU",
-      "earnings_date": "2026-12-09",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
       "ticker": "THO",
       "market": "US",
       "company": "THO",
@@ -1658,16 +1238,6 @@
       "source": "finnhub"
     },
     {
-      "ticker": "KMTS",
-      "market": "US",
-      "company": "KMTS",
-      "earnings_date": "2026-12-10",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
       "ticker": "LAKE",
       "market": "US",
       "company": "LAKE",
@@ -1788,22 +1358,22 @@
       "source": "finnhub"
     },
     {
-      "ticker": "SCHL",
-      "market": "US",
-      "company": "SCHL",
-      "earnings_date": "2026-12-10",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
       "ticker": "SFIX",
       "market": "US",
       "company": "SFIX",
       "earnings_date": "2026-12-10",
       "earnings_datetime_utc": "2026-12-10T21:15:00.000Z",
       "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "UEC",
+      "market": "US",
+      "company": "UEC",
+      "earnings_date": "2026-12-10",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -2008,6 +1578,16 @@
       "source": "finnhub"
     },
     {
+      "ticker": "KMTS",
+      "market": "US",
+      "company": "KMTS",
+      "earnings_date": "2026-12-14",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
       "ticker": "MCRAA",
       "market": "US",
       "company": "MCRAA",
@@ -2141,6 +1721,16 @@
       "ticker": "VALU",
       "market": "US",
       "company": "VALU",
+      "earnings_date": "2026-12-14",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "ZDGE",
+      "market": "US",
+      "company": "ZDGE",
       "earnings_date": "2026-12-14",
       "earnings_datetime_utc": null,
       "timing": "UNKNOWN",
@@ -2428,29 +2018,9 @@
       "source": "finnhub"
     },
     {
-      "ticker": "UEC",
-      "market": "US",
-      "company": "UEC",
-      "earnings_date": "2026-12-16",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
       "ticker": "UXIN",
       "market": "US",
       "company": "UXIN",
-      "earnings_date": "2026-12-16",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "ZDGE",
-      "market": "US",
-      "company": "ZDGE",
       "earnings_date": "2026-12-16",
       "earnings_datetime_utc": null,
       "timing": "UNKNOWN",
@@ -2678,10 +2248,60 @@
       "source": "finnhub"
     },
     {
+      "ticker": "SCHL",
+      "market": "US",
+      "company": "SCHL",
+      "earnings_date": "2026-12-17",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
       "ticker": "SODI",
       "market": "US",
       "company": "SODI",
       "earnings_date": "2026-12-17",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CCL",
+      "market": "US",
+      "company": "CCL",
+      "earnings_date": "2026-12-18",
+      "earnings_datetime_utc": "2026-12-18T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "DRI",
+      "market": "US",
+      "company": "DRI",
+      "earnings_date": "2026-12-18",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "SIF",
+      "market": "US",
+      "company": "SIF",
+      "earnings_date": "2026-12-18",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "WGO",
+      "market": "US",
+      "company": "WGO",
+      "earnings_date": "2026-12-18",
       "earnings_datetime_utc": null,
       "timing": "UNKNOWN",
       "confirmed": true,
