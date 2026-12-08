@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-07T12:37:03.076Z",
-  "count": 232,
+  "generated_at": "2026-12-08T02:45:35.305Z",
+  "count": 236,
   "events": [
     {
       "ticker": "ALZN",
@@ -217,8 +217,8 @@
       "market": "US",
       "company": "VIRC",
       "earnings_date": "2026-12-07",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-07T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -241,18 +241,6 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
-    },
-    {
-      "ticker": "HAMPTON",
-      "market": "IN",
-      "company": "Hampton Sky Realty Ltd",
-      "bse_code": "526407",
-      "earnings_date": "2026-12-07",
-      "earnings_datetime_utc": "2026-12-07T10:30:00.000Z",
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "default"
     },
     {
       "ticker": "ALOT",
@@ -594,6 +582,7 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results",
+      "timing_source": "default",
       "concall_datetime_utc": "2026-12-09T05:00:00.000Z",
       "concall_title": "Q2FY27 Earnings",
       "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bff887ba-90c2-4fc3-8859-49c38bac56c9.pdf"
@@ -867,6 +856,28 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "SHAYONAENG",
+      "market": "IN",
+      "company": "Shayona Engineering Ltd",
+      "bse_code": "544686",
+      "earnings_date": "2026-12-09",
+      "earnings_datetime_utc": "2026-12-09T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "SPITZE",
+      "market": "IN",
+      "company": "Maruti Interior Products Ltd",
+      "bse_code": "543464",
+      "earnings_date": "2026-12-09",
+      "earnings_datetime_utc": "2026-12-09T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "SVAINDIA",
@@ -1170,10 +1181,43 @@
       "source": "finnhub"
     },
     {
+      "ticker": "DPL",
+      "market": "IN",
+      "company": "Dipna Pharmachem Ltd",
+      "bse_code": "543594",
+      "earnings_date": "2026-12-10",
+      "earnings_datetime_utc": "2026-12-10T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "GCONNECT",
+      "market": "IN",
+      "company": "Gconnect Logitech and Supply Chain Ltd",
+      "bse_code": "544156",
+      "earnings_date": "2026-12-10",
+      "earnings_datetime_utc": "2026-12-10T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
       "ticker": "IKOMA",
       "market": "IN",
       "company": "Ikoma Technologies Ltd",
       "bse_code": "531997",
+      "earnings_date": "2026-12-10",
+      "earnings_datetime_utc": "2026-12-10T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "VIKASLIFE",
+      "market": "IN",
+      "company": "Vikas Lifecare Ltd",
+      "bse_code": "542655",
       "earnings_date": "2026-12-10",
       "earnings_datetime_utc": "2026-12-10T10:30:00.000Z",
       "timing": "UNKNOWN",
@@ -1375,8 +1419,8 @@
       "market": "US",
       "company": "KMTS",
       "earnings_date": "2026-12-14",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-14T21:15:00.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -1425,8 +1469,8 @@
       "market": "US",
       "company": "ORCL",
       "earnings_date": "2026-12-14",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-14T21:15:00.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "finnhub"
     },
