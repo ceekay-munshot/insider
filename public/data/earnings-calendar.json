@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T13:54:49.035Z",
+  "generated_at": "2026-12-09T00:31:09.119Z",
   "count": 218,
   "events": [
     {
@@ -333,22 +333,6 @@
       "source": "finnhub"
     },
     {
-      "ticker": "CRYSTALCP",
-      "market": "IN",
-      "company": "Crystal Crop Protection Ltd",
-      "bse_code": "545031",
-      "earnings_date": "2026-12-08",
-      "earnings_datetime_utc": "2026-12-08T12:48:38.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true,
-      "concall_datetime_utc": "2026-12-09T05:00:00.000Z",
-      "concall_title": "Q2FY27 Earnings",
-      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bff887ba-90c2-4fc3-8859-49c38bac56c9.pdf"
-    },
-    {
       "ticker": "ADBE",
       "market": "US",
       "company": "ADBE",
@@ -453,8 +437,8 @@
       "market": "US",
       "company": "CULP",
       "earnings_date": "2026-12-09",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-09T21:15:00.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -627,7 +611,8 @@
       "earnings_datetime_utc": "2026-12-09T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "SPITZE",
@@ -638,7 +623,8 @@
       "earnings_datetime_utc": "2026-12-09T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "SVAINDIA",
@@ -649,7 +635,8 @@
       "earnings_datetime_utc": "2026-12-09T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "ATGN",
@@ -1036,6 +1023,17 @@
       "source": "finnhub"
     },
     {
+      "ticker": "DLCL",
+      "market": "IN",
+      "company": "Dr Lalchandani Labs Ltd",
+      "bse_code": "541299",
+      "earnings_date": "2026-12-11",
+      "earnings_datetime_utc": "2026-12-11T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
       "ticker": "ASPU",
       "market": "US",
       "company": "ASPU",
@@ -1400,8 +1398,8 @@
       "market": "US",
       "company": "GNSS",
       "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-15T21:15:00.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -1470,8 +1468,8 @@
       "market": "US",
       "company": "WOR",
       "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-15T21:15:00.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "finnhub"
     },
