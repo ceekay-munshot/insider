@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-10T06:04:06.668Z",
-  "count": 160,
+  "generated_at": "2026-12-10T23:17:39.781Z",
+  "count": 159,
   "events": [
     {
       "ticker": "ATGN",
@@ -217,8 +217,8 @@
       "market": "US",
       "company": "NX",
       "earnings_date": "2026-12-10",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-10T21:15:00.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -293,54 +293,6 @@
       "source": "finnhub"
     },
     {
-      "ticker": "DPL",
-      "market": "IN",
-      "company": "Dipna Pharmachem Ltd",
-      "bse_code": "543594",
-      "earnings_date": "2026-12-10",
-      "earnings_datetime_utc": "2026-12-10T10:30:00.000Z",
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "default"
-    },
-    {
-      "ticker": "GCONNECT",
-      "market": "IN",
-      "company": "Gconnect Logitech and Supply Chain Ltd",
-      "bse_code": "544156",
-      "earnings_date": "2026-12-10",
-      "earnings_datetime_utc": "2026-12-10T10:30:00.000Z",
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "default"
-    },
-    {
-      "ticker": "IKOMA",
-      "market": "IN",
-      "company": "Ikoma Technologies Ltd",
-      "bse_code": "531997",
-      "earnings_date": "2026-12-10",
-      "earnings_datetime_utc": "2026-12-10T10:30:00.000Z",
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "default"
-    },
-    {
-      "ticker": "VIKASLIFE",
-      "market": "IN",
-      "company": "Vikas Lifecare Ltd",
-      "bse_code": "542655",
-      "earnings_date": "2026-12-10",
-      "earnings_datetime_utc": "2026-12-10T10:30:00.000Z",
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "default"
-    },
-    {
       "ticker": "BEGI",
       "market": "US",
       "company": "BEGI",
@@ -399,7 +351,8 @@
       "earnings_datetime_utc": "2026-12-11T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "UNQTYMI",
@@ -408,6 +361,17 @@
       "bse_code": "526799",
       "earnings_date": "2026-12-12",
       "earnings_datetime_utc": "2026-12-12T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "DESIFARMS",
+      "market": "IN",
+      "company": "Desi Farms India Ltd",
+      "bse_code": "507984",
+      "earnings_date": "2026-12-13",
+      "earnings_datetime_utc": "2026-12-13T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results"
@@ -863,6 +827,17 @@
       "source": "finnhub"
     },
     {
+      "ticker": "IKOMA",
+      "market": "IN",
+      "company": "Ikoma Technologies Ltd",
+      "bse_code": "531997",
+      "earnings_date": "2026-12-15",
+      "earnings_datetime_utc": "2026-12-15T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
       "ticker": "ABM",
       "market": "US",
       "company": "ABM",
@@ -1007,8 +982,8 @@
       "market": "US",
       "company": "ACN",
       "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-17T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -1017,8 +992,8 @@
       "market": "US",
       "company": "AVO",
       "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-17T21:15:00.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -1067,8 +1042,8 @@
       "market": "US",
       "company": "CTAS",
       "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-17T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -1117,8 +1092,8 @@
       "market": "US",
       "company": "FDS",
       "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-17T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -1127,8 +1102,8 @@
       "market": "US",
       "company": "IA",
       "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-17T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -1147,8 +1122,8 @@
       "market": "US",
       "company": "KMX",
       "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-17T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -1227,8 +1202,8 @@
       "market": "US",
       "company": "SCHL",
       "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-17T21:15:00.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -1241,6 +1216,17 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "DPL",
+      "market": "IN",
+      "company": "Dipna Pharmachem Ltd",
+      "bse_code": "543594",
+      "earnings_date": "2026-12-17",
+      "earnings_datetime_utc": "2026-12-17T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "CCL",
