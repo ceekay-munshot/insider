@@ -1,30 +1,7 @@
 {
-  "generated_at": "2026-12-12T10:01:56.172Z",
-  "count": 124,
+  "generated_at": "2026-12-14T18:26:32.147Z",
+  "count": 149,
   "events": [
-    {
-      "ticker": "UNQTYMI",
-      "market": "IN",
-      "company": "Union Quality Plastics Ltd",
-      "bse_code": "526799",
-      "earnings_date": "2026-12-12",
-      "earnings_datetime_utc": "2026-12-12T10:30:00.000Z",
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "default"
-    },
-    {
-      "ticker": "DESIFARMS",
-      "market": "IN",
-      "company": "Desi Farms India Ltd",
-      "bse_code": "507984",
-      "earnings_date": "2026-12-13",
-      "earnings_datetime_utc": "2026-12-13T10:30:00.000Z",
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "bse:forth_results"
-    },
     {
       "ticker": "ASPU",
       "market": "US",
@@ -139,16 +116,6 @@
       "ticker": "IHT",
       "market": "US",
       "company": "IHT",
-      "earnings_date": "2026-12-14",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "IMPP",
-      "market": "US",
-      "company": "IMPP",
       "earnings_date": "2026-12-14",
       "earnings_datetime_utc": null,
       "timing": "UNKNOWN",
@@ -439,16 +406,6 @@
       "ticker": "TTC",
       "market": "US",
       "company": "TTC",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": "2026-12-15T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "VERU",
-      "market": "US",
-      "company": "VERU",
       "earnings_date": "2026-12-15",
       "earnings_datetime_utc": "2026-12-15T21:15:00.000Z",
       "timing": "AMC",
@@ -1242,6 +1199,296 @@
       "market": "US",
       "company": "AFB",
       "earnings_date": "2026-12-24",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "AGSS",
+      "market": "US",
+      "company": "AGSS",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "AVK",
+      "market": "US",
+      "company": "AVK",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CCD",
+      "market": "US",
+      "company": "CCD",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CHW",
+      "market": "US",
+      "company": "CHW",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CLRI",
+      "market": "US",
+      "company": "CLRI",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CLWT",
+      "market": "US",
+      "company": "CLWT",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CMPD",
+      "market": "US",
+      "company": "CMPD",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CVM",
+      "market": "US",
+      "company": "CVM",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": "2026-12-28T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "DJCO",
+      "market": "US",
+      "company": "DJCO",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "ETG",
+      "market": "US",
+      "company": "ETG",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "ETO",
+      "market": "US",
+      "company": "ETO",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "EVT",
+      "market": "US",
+      "company": "EVT",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "EZGO",
+      "market": "US",
+      "company": "EZGO",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "FUST",
+      "market": "US",
+      "company": "FUST",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "GTLL",
+      "market": "US",
+      "company": "GTLL",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "HIX",
+      "market": "US",
+      "company": "HIX",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "IBAC",
+      "market": "US",
+      "company": "IBAC",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "MFM",
+      "market": "US",
+      "company": "MFM",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "MFON",
+      "market": "US",
+      "company": "MFON",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "MIN",
+      "market": "US",
+      "company": "MIN",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "MKDW",
+      "market": "US",
+      "company": "MKDW",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "MMT",
+      "market": "US",
+      "company": "MMT",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "MODV",
+      "market": "US",
+      "company": "MODV",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "NROM",
+      "market": "US",
+      "company": "NROM",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "NWGL",
+      "market": "US",
+      "company": "NWGL",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "PMM",
+      "market": "US",
+      "company": "PMM",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "PMO",
+      "market": "US",
+      "company": "PMO",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "RGBP",
+      "market": "US",
+      "company": "RGBP",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "WDSP",
+      "market": "US",
+      "company": "WDSP",
+      "earnings_date": "2026-12-28",
       "earnings_datetime_utc": null,
       "timing": "UNKNOWN",
       "confirmed": true,
