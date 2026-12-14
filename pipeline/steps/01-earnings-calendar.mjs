@@ -275,8 +275,8 @@ function parseBseTableCells(rows) {
 async function fetchIN_firecrawl() {
   const key = process.env.FIRECRAWL_API_KEY;
   const { ok, status, text } = await httpPostJson(
-    "https://api.firecrawl.dev/v1/scrape",
-    { url: BSE_PAGE, formats: ["markdown"], waitFor: 6000 },
+    "https://api.firecrawl.dev/v2/scrape",
+    { url: BSE_PAGE, formats: ["markdown"], waitFor: 6000, maxAge: 0 },
     { headers: { authorization: `Bearer ${key}` } }
   );
   if (!ok) throw new Error(`firecrawl HTTP ${status}`);
