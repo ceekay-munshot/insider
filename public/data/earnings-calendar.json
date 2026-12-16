@@ -1,172 +1,7 @@
 {
-  "generated_at": "2026-12-15T14:17:06.757Z",
-  "count": 132,
+  "generated_at": "2026-12-16T07:05:28.793Z",
+  "count": 120,
   "events": [
-    {
-      "ticker": "AMEN",
-      "market": "US",
-      "company": "AMEN",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "AQUC",
-      "market": "US",
-      "company": "AQUC",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "ATHR",
-      "market": "US",
-      "company": "ATHR",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "BACK",
-      "market": "US",
-      "company": "BACK",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "CSBR",
-      "market": "US",
-      "company": "CSBR",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "GIS",
-      "market": "US",
-      "company": "GIS",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "GNSS",
-      "market": "US",
-      "company": "GNSS",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": "2026-12-15T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "HEI",
-      "market": "US",
-      "company": "HEI",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": "2026-12-15T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "HUBC",
-      "market": "US",
-      "company": "HUBC",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "JOB",
-      "market": "US",
-      "company": "JOB",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "NDSN",
-      "market": "US",
-      "company": "NDSN",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": "2026-12-15T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "TTC",
-      "market": "US",
-      "company": "TTC",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": "2026-12-15T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "WOR",
-      "market": "US",
-      "company": "WOR",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": "2026-12-15T21:15:00.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "YI",
-      "market": "US",
-      "company": "YI",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "ASHIS",
-      "market": "IN",
-      "company": "Ashiana Ispat Ltd",
-      "bse_code": "513401",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": "2026-12-15T11:35:36.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
-      "ticker": "IKOMA",
-      "market": "IN",
-      "company": "Ikoma Technologies Ltd",
-      "bse_code": "531997",
-      "earnings_date": "2026-12-15",
-      "earnings_datetime_utc": "2026-12-15T10:30:00.000Z",
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "default"
-    },
     {
       "ticker": "ABM",
       "market": "US",
@@ -316,7 +151,8 @@
       "earnings_datetime_utc": "2026-12-16T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "SIPIND",
@@ -327,7 +163,8 @@
       "earnings_datetime_utc": "2026-12-16T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "ACN",
@@ -641,6 +478,39 @@
       "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "ANSALAPI",
+      "market": "IN",
+      "company": "Ansal Properties & Infrastructure Ltd",
+      "bse_code": "500013",
+      "earnings_date": "2026-12-18",
+      "earnings_datetime_utc": "2026-12-18T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "DESIFARMS",
+      "market": "IN",
+      "company": "Desi Farms India Ltd",
+      "bse_code": "507984",
+      "earnings_date": "2026-12-18",
+      "earnings_datetime_utc": "2026-12-18T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "NIKSTECH",
+      "market": "IN",
+      "company": "Niks Technology Ltd",
+      "bse_code": "543282",
+      "earnings_date": "2026-12-18",
+      "earnings_datetime_utc": "2026-12-18T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "AIMUF",
@@ -1327,6 +1197,16 @@
       "market": "US",
       "company": "WFF",
       "earnings_date": "2026-12-29",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "YMT",
+      "market": "US",
+      "company": "YMT",
+      "earnings_date": "2026-12-30",
       "earnings_datetime_utc": null,
       "timing": "UNKNOWN",
       "confirmed": true,
