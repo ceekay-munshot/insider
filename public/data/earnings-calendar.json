@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T07:05:28.793Z",
+  "generated_at": "2026-12-16T18:11:55.314Z",
   "count": 120,
   "events": [
     {
@@ -127,8 +127,8 @@
       "market": "US",
       "company": "TOUR",
       "earnings_date": "2026-12-16",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-16T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -148,11 +148,12 @@
       "company": "GB Logistics Commerce Ltd",
       "bse_code": "544348",
       "earnings_date": "2026-12-16",
-      "earnings_datetime_utc": "2026-12-16T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-16T13:45:53.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "SIPIND",
@@ -160,11 +161,13 @@
       "company": "SIP Industries Ltd",
       "bse_code": "523164",
       "earnings_date": "2026-12-16",
-      "earnings_datetime_utc": "2026-12-16T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-16T11:00:56.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true,
+      "eps_yoy_pct": 95.65
     },
     {
       "ticker": "ACN",
