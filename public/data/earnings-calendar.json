@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T09:13:09.152Z",
-  "count": 110,
+  "generated_at": "2026-12-17T15:57:10.141Z",
+  "count": 109,
   "events": [
     {
       "ticker": "ACN",
@@ -248,11 +248,12 @@
       "company": "Dipna Pharmachem Ltd",
       "bse_code": "543594",
       "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": "2026-12-17T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-17T13:31:57.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "GCONNECT",
@@ -260,11 +261,12 @@
       "company": "Gconnect Logitech and Supply Chain Ltd",
       "bse_code": "544156",
       "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": "2026-12-17T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-17T14:25:17.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "JATALIA",
@@ -272,11 +274,12 @@
       "company": "Jatalia Global Ventures Ltd",
       "bse_code": "519319",
       "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": "2026-12-17T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-17T12:44:17.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "CCL",
@@ -317,17 +320,6 @@
       "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
-    },
-    {
-      "ticker": "ANSALAPI",
-      "market": "IN",
-      "company": "Ansal Properties & Infrastructure Ltd",
-      "bse_code": "500013",
-      "earnings_date": "2026-12-18",
-      "earnings_datetime_utc": "2026-12-18T10:30:00.000Z",
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "bse:forth_results"
     },
     {
       "ticker": "DESIFARMS",
@@ -601,7 +593,10 @@
       "earnings_datetime_utc": "2026-12-21T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "concall_datetime_utc": "2026-12-22T11:30:00.000Z",
+      "concall_title": "Q2 FY27 Earnings",
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=55fa29d4-4515-4d09-bb0f-50d186f134a9.pdf"
     },
     {
       "ticker": "CRZY",
