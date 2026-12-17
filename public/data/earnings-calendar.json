@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T18:11:55.314Z",
-  "count": 120,
+  "generated_at": "2026-12-17T00:28:05.544Z",
+  "count": 121,
   "events": [
     {
       "ticker": "ABM",
@@ -141,33 +141,6 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
-    },
-    {
-      "ticker": "GBLOGISTIC",
-      "market": "IN",
-      "company": "GB Logistics Commerce Ltd",
-      "bse_code": "544348",
-      "earnings_date": "2026-12-16",
-      "earnings_datetime_utc": "2026-12-16T13:45:53.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
-      "ticker": "SIPIND",
-      "market": "IN",
-      "company": "SIP Industries Ltd",
-      "bse_code": "523164",
-      "earnings_date": "2026-12-16",
-      "earnings_datetime_utc": "2026-12-16T11:00:56.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true,
-      "eps_yoy_pct": 95.65
     },
     {
       "ticker": "ACN",
@@ -418,7 +391,8 @@
       "earnings_datetime_utc": "2026-12-17T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "GCONNECT",
@@ -429,7 +403,8 @@
       "earnings_datetime_utc": "2026-12-17T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "JATALIA",
@@ -440,7 +415,8 @@
       "earnings_datetime_utc": "2026-12-17T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "CCL",
@@ -511,6 +487,17 @@
       "bse_code": "543282",
       "earnings_date": "2026-12-18",
       "earnings_datetime_utc": "2026-12-18T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "NAGAFERT",
+      "market": "IN",
+      "company": "Nagarjuna Fertilizers and Chemicals Ltd",
+      "bse_code": "539917",
+      "earnings_date": "2026-12-19",
+      "earnings_datetime_utc": "2026-12-19T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results"
@@ -746,6 +733,17 @@
       "source": "finnhub"
     },
     {
+      "ticker": "TRAVELPLUS",
+      "market": "IN",
+      "company": "Travelstack Tech Ltd",
+      "bse_code": "545051",
+      "earnings_date": "2026-12-21",
+      "earnings_datetime_utc": "2026-12-21T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
       "ticker": "CRZY",
       "market": "US",
       "company": "CRZY",
@@ -834,6 +832,17 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "SWARA",
+      "market": "IN",
+      "company": "Swara Baby Products Ltd",
+      "bse_code": "545046",
+      "earnings_date": "2026-12-23",
+      "earnings_datetime_utc": "2026-12-23T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "AFB",
