@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T15:57:10.141Z",
-  "count": 109,
+  "generated_at": "2026-12-17T20:20:48.427Z",
+  "count": 106,
   "events": [
     {
       "ticker": "ACN",
@@ -243,45 +243,6 @@
       "source": "finnhub"
     },
     {
-      "ticker": "DPL",
-      "market": "IN",
-      "company": "Dipna Pharmachem Ltd",
-      "bse_code": "543594",
-      "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": "2026-12-17T13:31:57.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
-      "ticker": "GCONNECT",
-      "market": "IN",
-      "company": "Gconnect Logitech and Supply Chain Ltd",
-      "bse_code": "544156",
-      "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": "2026-12-17T14:25:17.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
-      "ticker": "JATALIA",
-      "market": "IN",
-      "company": "Jatalia Global Ventures Ltd",
-      "bse_code": "519319",
-      "earnings_date": "2026-12-17",
-      "earnings_datetime_utc": "2026-12-17T12:44:17.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
       "ticker": "CCL",
       "market": "US",
       "company": "CCL",
@@ -330,7 +291,8 @@
       "earnings_datetime_utc": "2026-12-18T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "NIKSTECH",
@@ -341,7 +303,8 @@
       "earnings_datetime_utc": "2026-12-18T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "NAGAFERT",
