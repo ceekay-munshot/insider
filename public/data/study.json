@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-16T13:50:55.871Z",
+  "generated_at": "2026-12-17T08:50:11.662Z",
   "lookback": {
-    "from": "2026-06-19",
-    "to": "2026-12-11"
+    "from": "2026-06-20",
+    "to": "2026-12-12"
   },
   "counts": {
     "IN": 800,
-    "US": 800
+    "US": 679
   },
   "records": [
     {
@@ -69,7 +69,7 @@
       "runup": 0.55,
       "ret1": -1.15,
       "ret3": 0.11,
-      "market_cap": 11989521661079,
+      "market_cap": 11989963962140,
       "currency": "INR",
       "surprise_pct": 4.61,
       "beat": true
@@ -760,7 +760,7 @@
       "ret3": 5.33,
       "market_cap": 1669350022949,
       "currency": "INR",
-      "surprise_pct": 34.56,
+      "surprise_pct": 46.02,
       "beat": true
     },
     {
@@ -825,7 +825,7 @@
       "ret3": -1,
       "market_cap": 1571759319424,
       "currency": "INR",
-      "surprise_pct": 21.53,
+      "surprise_pct": 22.8,
       "beat": true
     },
     {
@@ -1135,7 +1135,7 @@
       "runup": -0.18,
       "ret1": 10,
       "ret3": 11.17,
-      "market_cap": 1241753788452,
+      "market_cap": 1241785614014,
       "currency": "INR",
       "surprise_pct": 2.18,
       "beat": true
@@ -1291,7 +1291,7 @@
       "runup": -0.77,
       "ret1": 6.62,
       "ret3": 8.61,
-      "market_cap": 1151704525260,
+      "market_cap": 1151733701060,
       "currency": "INR",
       "surprise_pct": 28.03,
       "beat": true
@@ -1720,7 +1720,7 @@
       "runup": 0.9,
       "ret1": 3.21,
       "ret3": 2.9,
-      "market_cap": 857358299561,
+      "market_cap": 857398489380,
       "currency": "INR",
       "surprise_pct": 8.69,
       "beat": true
@@ -2520,6 +2520,19 @@
     },
     {
       "market": "IN",
+      "ticker": "360ONE",
+      "company": "360 One Wam Limited",
+      "earnings_date": "2026-10-15",
+      "runup": 0.94,
+      "ret1": 0.19,
+      "ret3": -3.26,
+      "market_cap": 547915409223.99994,
+      "currency": "INR",
+      "surprise_pct": -10.25,
+      "beat": false
+    },
+    {
+      "market": "IN",
       "ticker": "LINDEINDIA",
       "company": "Linde India Ltd.",
       "earnings_date": "2026-11-03",
@@ -2530,19 +2543,6 @@
       "currency": "INR",
       "surprise_pct": null,
       "beat": null
-    },
-    {
-      "market": "IN",
-      "ticker": "360ONE",
-      "company": "360 One Wam Limited",
-      "earnings_date": "2026-10-15",
-      "runup": 0.94,
-      "ret1": 0.19,
-      "ret3": -3.26,
-      "market_cap": 543689729825.00006,
-      "currency": "INR",
-      "surprise_pct": -10.25,
-      "beat": false
     },
     {
       "market": "IN",
@@ -3631,7 +3631,7 @@
       "runup": -1.18,
       "ret1": 1.13,
       "ret3": 1.85,
-      "market_cap": 287309079494,
+      "market_cap": 287601413902,
       "currency": "INR",
       "surprise_pct": 36.36,
       "beat": true
@@ -4034,7 +4034,7 @@
       "runup": 0.23,
       "ret1": 9.07,
       "ret3": 0.59,
-      "market_cap": 238595247472,
+      "market_cap": 238787202769,
       "currency": "INR",
       "surprise_pct": -173.94,
       "beat": false
@@ -4749,7 +4749,7 @@
       "runup": 0.99,
       "ret1": -6.67,
       "ret3": -5.07,
-      "market_cap": 185510384346,
+      "market_cap": 185642422482,
       "currency": "INR",
       "surprise_pct": 596.2,
       "beat": true
@@ -5204,7 +5204,7 @@
       "runup": -1.28,
       "ret1": 3.11,
       "ret3": 4.66,
-      "market_cap": 164323115890,
+      "market_cap": 164394279306,
       "currency": "INR",
       "surprise_pct": 19.64,
       "beat": true
@@ -8259,7 +8259,7 @@
       "runup": 4.87,
       "ret1": -0.92,
       "ret3": -5.68,
-      "market_cap": 65824120169.99999,
+      "market_cap": 65856664896.99999,
       "currency": "INR",
       "surprise_pct": null,
       "beat": null
@@ -8298,7 +8298,7 @@
       "runup": 3.63,
       "ret1": 11.85,
       "ret3": 13.42,
-      "market_cap": 65093247479,
+      "market_cap": 65102162632,
       "currency": "INR",
       "surprise_pct": null,
       "beat": null
@@ -10411,13 +10411,104 @@
     },
     {
       "market": "US",
+      "ticker": "AXR",
+      "company": "AXR",
+      "earnings_date": "2026-12-11",
+      "runup": 1.36,
+      "ret1": -2.99,
+      "ret3": -7.56,
+      "market_cap": 98926408,
+      "currency": "USD",
+      "surprise_pct": 13.64,
+      "beat": true
+    },
+    {
+      "market": "US",
+      "ticker": "BEGI",
+      "company": "BEGI",
+      "earnings_date": "2026-12-11",
+      "runup": 0,
+      "ret1": 0,
+      "ret3": 0,
+      "market_cap": 297870,
+      "currency": "USD",
+      "surprise_pct": null,
+      "beat": null
+    },
+    {
+      "market": "US",
+      "ticker": "FWDI",
+      "company": "FWDI",
+      "earnings_date": "2026-12-11",
+      "runup": -7.67,
+      "ret1": -3.4,
+      "ret3": -10.19,
+      "market_cap": 193825760,
+      "currency": "USD",
+      "surprise_pct": null,
+      "beat": null
+    },
+    {
+      "market": "US",
+      "ticker": "JOUT",
+      "company": "JOUT",
+      "earnings_date": "2026-12-11",
+      "runup": -27.79,
+      "ret1": -17.41,
+      "ret3": -17.31,
+      "market_cap": 262665504,
+      "currency": "USD",
+      "surprise_pct": null,
+      "beat": null
+    },
+    {
+      "market": "US",
+      "ticker": "NASB",
+      "company": "NASB",
+      "earnings_date": "2026-12-11",
+      "runup": 0,
+      "ret1": 0.17,
+      "ret3": 2.39,
+      "market_cap": 347195616,
+      "currency": "USD",
+      "surprise_pct": null,
+      "beat": null
+    },
+    {
+      "market": "US",
+      "ticker": "OCCI",
+      "company": "OCCI",
+      "earnings_date": "2026-12-11",
+      "runup": 1.31,
+      "ret1": -7.1,
+      "ret3": -12.9,
+      "market_cap": 40113132,
+      "currency": "USD",
+      "surprise_pct": 21.05,
+      "beat": true
+    },
+    {
+      "market": "US",
+      "ticker": "PFX",
+      "company": "PFX",
+      "earnings_date": "2026-12-11",
+      "runup": 6.61,
+      "ret1": 4.64,
+      "ret3": 8.27,
+      "market_cap": 86489592,
+      "currency": "USD",
+      "surprise_pct": null,
+      "beat": null
+    },
+    {
+      "market": "US",
       "ticker": "ASPE",
       "company": "ASPE",
       "earnings_date": "2026-12-10",
       "runup": -3.37,
       "ret1": -3.49,
       "ret3": -4.1,
-      "market_cap": 415082048,
+      "market_cap": 433424960,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10430,7 +10521,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": 0,
-      "market_cap": 10546020,
+      "market_cap": 11387114,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10443,7 +10534,7 @@
       "runup": -23.05,
       "ret1": 0.88,
       "ret3": -4.64,
-      "market_cap": 3938260224,
+      "market_cap": 4171088128,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10456,7 +10547,7 @@
       "runup": -0.58,
       "ret1": -10.27,
       "ret3": -17.44,
-      "market_cap": 269152384,
+      "market_cap": 269784160,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10469,7 +10560,7 @@
       "runup": -11.61,
       "ret1": 4.04,
       "ret3": 5.23,
-      "market_cap": 34841006080,
+      "market_cap": 39608098816,
       "currency": "USD",
       "surprise_pct": -8.99,
       "beat": false
@@ -10482,7 +10573,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": -38.7,
-      "market_cap": 14027834,
+      "market_cap": 8599062,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10495,7 +10586,7 @@
       "runup": -1,
       "ret1": -5.05,
       "ret3": -8.08,
-      "market_cap": 28031912,
+      "market_cap": 27122066,
       "currency": "USD",
       "surprise_pct": 56.25,
       "beat": true
@@ -10508,7 +10599,7 @@
       "runup": -1.38,
       "ret1": -1.64,
       "ret3": -5.11,
-      "market_cap": 449042284544,
+      "market_cap": 449796734976,
       "currency": "USD",
       "surprise_pct": 14.51,
       "beat": true
@@ -10521,7 +10612,7 @@
       "runup": -23.54,
       "ret1": -0.5,
       "ret3": -15.81,
-      "market_cap": 96144664,
+      "market_cap": 96904704,
       "currency": "USD",
       "surprise_pct": 30.16,
       "beat": true
@@ -10534,7 +10625,7 @@
       "runup": -2.69,
       "ret1": 2.3,
       "ret3": -7.83,
-      "market_cap": 27023062,
+      "market_cap": 26887946,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10547,7 +10638,7 @@
       "runup": -3.31,
       "ret1": -0.24,
       "ret3": -12.22,
-      "market_cap": 136398320,
+      "market_cap": 138677952,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10560,7 +10651,7 @@
       "runup": -3.02,
       "ret1": 0,
       "ret3": -10.88,
-      "market_cap": 172067712,
+      "market_cap": 176042880,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10573,7 +10664,7 @@
       "runup": -1.98,
       "ret1": -11.16,
       "ret3": -8.58,
-      "market_cap": 3389810176,
+      "market_cap": 3217558016,
       "currency": "USD",
       "surprise_pct": -20.33,
       "beat": false
@@ -10586,7 +10677,7 @@
       "runup": 0,
       "ret1": -1.53,
       "ret3": 4.58,
-      "market_cap": 14464318,
+      "market_cap": 14569896,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10599,7 +10690,7 @@
       "runup": -14.45,
       "ret1": 7.89,
       "ret3": 1.11,
-      "market_cap": 124674392,
+      "market_cap": 130913400,
       "currency": "USD",
       "surprise_pct": -33.33,
       "beat": false
@@ -10612,7 +10703,7 @@
       "runup": 4.42,
       "ret1": -0.18,
       "ret3": -8.47,
-      "market_cap": 23806322,
+      "market_cap": 26802454,
       "currency": "USD",
       "surprise_pct": -7.07,
       "beat": false
@@ -10625,7 +10716,7 @@
       "runup": -2.17,
       "ret1": 3.46,
       "ret3": -4.2,
-      "market_cap": 175428992,
+      "market_cap": 176333264,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10638,7 +10729,7 @@
       "runup": -7.8,
       "ret1": -7.95,
       "ret3": -16.79,
-      "market_cap": 65451876,
+      "market_cap": 66842352,
       "currency": "USD",
       "surprise_pct": -434.4,
       "beat": false
@@ -10651,7 +10742,7 @@
       "runup": 7.04,
       "ret1": -6.23,
       "ret3": -39.45,
-      "market_cap": 2409377,
+      "market_cap": 2202859,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10664,7 +10755,7 @@
       "runup": -2.57,
       "ret1": -4.86,
       "ret3": -7.5,
-      "market_cap": 151690720,
+      "market_cap": 163078912,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10677,7 +10768,7 @@
       "runup": -4.92,
       "ret1": -22.33,
       "ret3": 5.66,
-      "market_cap": 20042556,
+      "market_cap": 18859968,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10690,7 +10781,7 @@
       "runup": -50.26,
       "ret1": 8.92,
       "ret3": -3.77,
-      "market_cap": 79667432,
+      "market_cap": 83501696,
       "currency": "USD",
       "surprise_pct": -54.98,
       "beat": false
@@ -10703,7 +10794,7 @@
       "runup": -11.75,
       "ret1": 0.9,
       "ret3": 8.31,
-      "market_cap": 817578688,
+      "market_cap": 773926016,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10729,7 +10820,7 @@
       "runup": -8.41,
       "ret1": -2.67,
       "ret3": -15.35,
-      "market_cap": 654770176,
+      "market_cap": 690993472,
       "currency": "USD",
       "surprise_pct": 16.31,
       "beat": true
@@ -10742,7 +10833,7 @@
       "runup": 4.57,
       "ret1": -4.13,
       "ret3": -4.29,
-      "market_cap": 4342839296,
+      "market_cap": 4331826176,
       "currency": "USD",
       "surprise_pct": 140,
       "beat": true
@@ -10768,7 +10859,7 @@
       "runup": 6.61,
       "ret1": 6.2,
       "ret3": 15.7,
-      "market_cap": 7068354,
+      "market_cap": 6090358,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10781,7 +10872,7 @@
       "runup": 8.7,
       "ret1": -22.29,
       "ret3": -34.86,
-      "market_cap": 43360992,
+      "market_cap": 44121712,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10794,7 +10885,7 @@
       "runup": -7.34,
       "ret1": -22.61,
       "ret3": -32.31,
-      "market_cap": 1067487232,
+      "market_cap": 1117283072,
       "currency": "USD",
       "surprise_pct": -124.52,
       "beat": false
@@ -10807,7 +10898,7 @@
       "runup": -5.13,
       "ret1": 55.41,
       "ret3": 44.14,
-      "market_cap": 404862528,
+      "market_cap": 416249280,
       "currency": "USD",
       "surprise_pct": 50,
       "beat": true
@@ -10820,7 +10911,7 @@
       "runup": -15.83,
       "ret1": 2.18,
       "ret3": 2.38,
-      "market_cap": 2562524416,
+      "market_cap": 2552611584,
       "currency": "USD",
       "surprise_pct": -1250.67,
       "beat": false
@@ -10833,7 +10924,7 @@
       "runup": 15.5,
       "ret1": -4.26,
       "ret3": -7.2,
-      "market_cap": 162693712,
+      "market_cap": 167571664,
       "currency": "USD",
       "surprise_pct": 75,
       "beat": true
@@ -10846,7 +10937,7 @@
       "runup": -5.66,
       "ret1": -1.96,
       "ret3": -1.52,
-      "market_cap": 77108305920,
+      "market_cap": 78338179072,
       "currency": "USD",
       "surprise_pct": 0.81,
       "beat": true
@@ -10859,7 +10950,7 @@
       "runup": -0.93,
       "ret1": -3.02,
       "ret3": 0.1,
-      "market_cap": 5018751,
+      "market_cap": 4801594,
       "currency": "USD",
       "surprise_pct": -60.87,
       "beat": false
@@ -10872,7 +10963,7 @@
       "runup": -1.14,
       "ret1": -99.62,
       "ret3": -98.85,
-      "market_cap": 122354,
+      "market_cap": 4486320,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10885,7 +10976,7 @@
       "runup": -4.83,
       "ret1": -2.17,
       "ret3": -23.91,
-      "market_cap": 125725504,
+      "market_cap": 131610536,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10898,7 +10989,7 @@
       "runup": 0,
       "ret1": 8.47,
       "ret3": 11.99,
-      "market_cap": 221827632,
+      "market_cap": 240386208,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10911,7 +11002,7 @@
       "runup": 1.39,
       "ret1": 1.99,
       "ret3": 10.04,
-      "market_cap": 1670531907584,
+      "market_cap": 1721752879104,
       "currency": "USD",
       "surprise_pct": 2.14,
       "beat": true
@@ -10924,7 +11015,7 @@
       "runup": 3.47,
       "ret1": -5.52,
       "ret3": -8.51,
-      "market_cap": 569689408,
+      "market_cap": 580047424,
       "currency": "USD",
       "surprise_pct": 53.19,
       "beat": true
@@ -10937,7 +11028,7 @@
       "runup": 28.25,
       "ret1": -2.27,
       "ret3": 4.47,
-      "market_cap": 10252833792,
+      "market_cap": 10028920832,
       "currency": "USD",
       "surprise_pct": 1.27,
       "beat": true
@@ -10950,7 +11041,7 @@
       "runup": -4.3,
       "ret1": 0.73,
       "ret3": -3.11,
-      "market_cap": 6094536704,
+      "market_cap": 6027267584,
       "currency": "USD",
       "surprise_pct": 8.28,
       "beat": true
@@ -10963,7 +11054,7 @@
       "runup": -3.11,
       "ret1": -8.09,
       "ret3": -9.39,
-      "market_cap": 74899192,
+      "market_cap": 68951616,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -10976,7 +11067,7 @@
       "runup": 2.27,
       "ret1": 13.65,
       "ret3": 11.75,
-      "market_cap": 46344952,
+      "market_cap": 48393348,
       "currency": "USD",
       "surprise_pct": 100,
       "beat": true
@@ -10989,7 +11080,7 @@
       "runup": -2.16,
       "ret1": -12.78,
       "ret3": -10.57,
-      "market_cap": 693459264,
+      "market_cap": 700164032,
       "currency": "USD",
       "surprise_pct": -34.15,
       "beat": false
@@ -11002,7 +11093,7 @@
       "runup": 5.73,
       "ret1": -26.25,
       "ret3": -26.25,
-      "market_cap": 21179644,
+      "market_cap": 21767968,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11015,7 +11106,7 @@
       "runup": -11.47,
       "ret1": -1.04,
       "ret3": 3.63,
-      "market_cap": 2032746,
+      "market_cap": 2011235,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11028,7 +11119,7 @@
       "runup": 5.47,
       "ret1": 29.45,
       "ret3": 37.92,
-      "market_cap": 965106112,
+      "market_cap": 996558592,
       "currency": "USD",
       "surprise_pct": 130,
       "beat": true
@@ -11041,7 +11132,7 @@
       "runup": 10,
       "ret1": 9.09,
       "ret3": 0,
-      "market_cap": 402934,
+      "market_cap": 332746,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11054,7 +11145,7 @@
       "runup": 1.43,
       "ret1": 0.7,
       "ret3": -0.7,
-      "market_cap": 81101216,
+      "market_cap": 81341632,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11067,7 +11158,7 @@
       "runup": -0.96,
       "ret1": 10.06,
       "ret3": 4.46,
-      "market_cap": 228455888,
+      "market_cap": 223246160,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11080,7 +11171,7 @@
       "runup": -25.18,
       "ret1": -11.14,
       "ret3": -23.63,
-      "market_cap": 143094000,
+      "market_cap": 151779744,
       "currency": "USD",
       "surprise_pct": -1.18,
       "beat": false
@@ -11093,7 +11184,7 @@
       "runup": 4.97,
       "ret1": 1.99,
       "ret3": 3.39,
-      "market_cap": 108054352,
+      "market_cap": 100323776,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11106,7 +11197,7 @@
       "runup": 4.89,
       "ret1": 0.15,
       "ret3": 0.15,
-      "market_cap": 82667136,
+      "market_cap": 81538304,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11119,7 +11210,7 @@
       "runup": 0.99,
       "ret1": -57.42,
       "ret3": -45.33,
-      "market_cap": 202738096,
+      "market_cap": 202381168,
       "currency": "USD",
       "surprise_pct": -86.79,
       "beat": false
@@ -11132,7 +11223,7 @@
       "runup": -0.35,
       "ret1": -3.82,
       "ret3": -4.41,
-      "market_cap": 4658501120,
+      "market_cap": 4581347328,
       "currency": "USD",
       "surprise_pct": -4.59,
       "beat": false
@@ -11145,7 +11236,7 @@
       "runup": -5.54,
       "ret1": -9.88,
       "ret3": -14.66,
-      "market_cap": 67387608,
+      "market_cap": 66870232,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11158,7 +11249,7 @@
       "runup": -2.16,
       "ret1": 5.75,
       "ret3": 10.86,
-      "market_cap": 353597632,
+      "market_cap": 344150400,
       "currency": "USD",
       "surprise_pct": -11.99,
       "beat": false
@@ -11171,7 +11262,7 @@
       "runup": -22.92,
       "ret1": 0.31,
       "ret3": -3.85,
-      "market_cap": 1128615808,
+      "market_cap": 1138055424,
       "currency": "USD",
       "surprise_pct": 15.38,
       "beat": true
@@ -11184,7 +11275,7 @@
       "runup": 25.85,
       "ret1": 0.15,
       "ret3": -3.99,
-      "market_cap": 249215392,
+      "market_cap": 246838800,
       "currency": "USD",
       "surprise_pct": 68.52,
       "beat": true
@@ -11197,7 +11288,7 @@
       "runup": -8.54,
       "ret1": 12,
       "ret3": 29.33,
-      "market_cap": 16341564,
+      "market_cap": 33509388,
       "currency": "USD",
       "surprise_pct": 58.96,
       "beat": true
@@ -11210,7 +11301,7 @@
       "runup": 4.82,
       "ret1": -15.95,
       "ret3": -14.72,
-      "market_cap": 105128032,
+      "market_cap": 102774408,
       "currency": "USD",
       "surprise_pct": 15.56,
       "beat": true
@@ -11236,7 +11327,7 @@
       "runup": 5.86,
       "ret1": 1.28,
       "ret3": -5.53,
-      "market_cap": 28096782,
+      "market_cap": 28937286,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11249,7 +11340,7 @@
       "runup": -2.97,
       "ret1": 4.27,
       "ret3": -2.01,
-      "market_cap": 3458581248,
+      "market_cap": 3511388416,
       "currency": "USD",
       "surprise_pct": -2.21,
       "beat": false
@@ -11262,7 +11353,7 @@
       "runup": 5.07,
       "ret1": 33.84,
       "ret3": 29.8,
-      "market_cap": 6480779776,
+      "market_cap": 6273951744,
       "currency": "USD",
       "surprise_pct": 111.37,
       "beat": true
@@ -11275,7 +11366,7 @@
       "runup": -6.74,
       "ret1": 2.04,
       "ret3": 4.86,
-      "market_cap": 47071903744,
+      "market_cap": 46639136768,
       "currency": "USD",
       "surprise_pct": 6.74,
       "beat": true
@@ -11288,7 +11379,7 @@
       "runup": 4.72,
       "ret1": 9.61,
       "ret3": 17.15,
-      "market_cap": 584339520,
+      "market_cap": 576692032,
       "currency": "USD",
       "surprise_pct": -2.8,
       "beat": false
@@ -11301,7 +11392,7 @@
       "runup": 1.97,
       "ret1": -6.9,
       "ret3": -0.94,
-      "market_cap": 3596792320,
+      "market_cap": 3644025856,
       "currency": "USD",
       "surprise_pct": 13.88,
       "beat": true
@@ -11314,7 +11405,7 @@
       "runup": 0.09,
       "ret1": 0.15,
       "ret3": -0.19,
-      "market_cap": 5351651840,
+      "market_cap": 5341326848,
       "currency": "USD",
       "surprise_pct": 21.39,
       "beat": true
@@ -11327,7 +11418,7 @@
       "runup": 0.27,
       "ret1": 2.42,
       "ret3": 2.7,
-      "market_cap": 28220121088,
+      "market_cap": 27611082752,
       "currency": "USD",
       "surprise_pct": 3.79,
       "beat": true
@@ -11340,7 +11431,7 @@
       "runup": -1.05,
       "ret1": 3.19,
       "ret3": 1.06,
-      "market_cap": 75801056,
+      "market_cap": 72725048,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11353,7 +11444,7 @@
       "runup": 3.57,
       "ret1": -0.07,
       "ret3": -3.02,
-      "market_cap": 7072201216,
+      "market_cap": 6988097024,
       "currency": "USD",
       "surprise_pct": -1.36,
       "beat": false
@@ -11366,7 +11457,7 @@
       "runup": 6.83,
       "ret1": -9.82,
       "ret3": -15.07,
-      "market_cap": 164337728,
+      "market_cap": 180208336,
       "currency": "USD",
       "surprise_pct": 26.57,
       "beat": true
@@ -11379,7 +11470,7 @@
       "runup": -1.56,
       "ret1": -4.44,
       "ret3": -0.63,
-      "market_cap": 91140160,
+      "market_cap": 89933000,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11392,7 +11483,7 @@
       "runup": -2.83,
       "ret1": 4.62,
       "ret3": 1.46,
-      "market_cap": 1120295680,
+      "market_cap": 1117376128,
       "currency": "USD",
       "surprise_pct": 7.31,
       "beat": true
@@ -11405,7 +11496,7 @@
       "runup": -4.28,
       "ret1": -13.41,
       "ret3": -17.07,
-      "market_cap": 184892704,
+      "market_cap": 198622368,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11418,7 +11509,7 @@
       "runup": -1.13,
       "ret1": -0.31,
       "ret3": -18.14,
-      "market_cap": 10420829184,
+      "market_cap": 10526855168,
       "currency": "USD",
       "surprise_pct": -9.09,
       "beat": false
@@ -11431,7 +11522,7 @@
       "runup": 1.29,
       "ret1": -4.73,
       "ret3": -8.84,
-      "market_cap": 3587445248,
+      "market_cap": 3657326848,
       "currency": "USD",
       "surprise_pct": 4.38,
       "beat": true
@@ -11457,7 +11548,7 @@
       "runup": -0.79,
       "ret1": 3.66,
       "ret3": -0.46,
-      "market_cap": 9762224128,
+      "market_cap": 9766001664,
       "currency": "USD",
       "surprise_pct": 66.43,
       "beat": true
@@ -11470,7 +11561,7 @@
       "runup": 3.3,
       "ret1": -23.82,
       "ret3": -27.95,
-      "market_cap": 420491104,
+      "market_cap": 428532000,
       "currency": "USD",
       "surprise_pct": -134.62,
       "beat": false
@@ -11496,7 +11587,7 @@
       "runup": -3.75,
       "ret1": 19.46,
       "ret3": 45.14,
-      "market_cap": 29920318,
+      "market_cap": 30223856,
       "currency": "USD",
       "surprise_pct": -128.57,
       "beat": false
@@ -11509,7 +11600,7 @@
       "runup": -1.57,
       "ret1": 17.7,
       "ret3": 12.03,
-      "market_cap": 8387502592,
+      "market_cap": 8548648448,
       "currency": "USD",
       "surprise_pct": 38.78,
       "beat": true
@@ -11522,7 +11613,7 @@
       "runup": 0.37,
       "ret1": 3.83,
       "ret3": 5.8,
-      "market_cap": 5664657920,
+      "market_cap": 5505156096,
       "currency": "USD",
       "surprise_pct": 2.87,
       "beat": true
@@ -11535,7 +11626,7 @@
       "runup": 11.12,
       "ret1": -8.59,
       "ret3": -6.03,
-      "market_cap": 13934289920,
+      "market_cap": 13732928512,
       "currency": "USD",
       "surprise_pct": -0.42,
       "beat": false
@@ -11548,7 +11639,7 @@
       "runup": 4.98,
       "ret1": 8.94,
       "ret3": 3.62,
-      "market_cap": 85206589440,
+      "market_cap": 85949636608,
       "currency": "USD",
       "surprise_pct": 6.96,
       "beat": true
@@ -11561,7 +11652,7 @@
       "runup": 3.93,
       "ret1": 1.65,
       "ret3": -6.46,
-      "market_cap": 31400282112,
+      "market_cap": 31805952000,
       "currency": "USD",
       "surprise_pct": 12.21,
       "beat": true
@@ -11574,7 +11665,7 @@
       "runup": -7.17,
       "ret1": 4.58,
       "ret3": -1.13,
-      "market_cap": 3156931328,
+      "market_cap": 3145540096,
       "currency": "USD",
       "surprise_pct": -72.29,
       "beat": false
@@ -11587,7 +11678,7 @@
       "runup": 13.85,
       "ret1": 0.38,
       "ret3": -0.47,
-      "market_cap": 3248917248,
+      "market_cap": 3307770368,
       "currency": "USD",
       "surprise_pct": 19.08,
       "beat": true
@@ -11600,7 +11691,7 @@
       "runup": -0.88,
       "ret1": -1,
       "ret3": -14.25,
-      "market_cap": 123216144,
+      "market_cap": 120569896,
       "currency": "USD",
       "surprise_pct": 35.71,
       "beat": true
@@ -11613,7 +11704,7 @@
       "runup": -2.6,
       "ret1": -7.49,
       "ret3": -5.35,
-      "market_cap": 33160254,
+      "market_cap": 27633546,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11626,7 +11717,7 @@
       "runup": 0.29,
       "ret1": -0.72,
       "ret3": -3.88,
-      "market_cap": 493328128,
+      "market_cap": 498806240,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11639,7 +11730,7 @@
       "runup": 13.33,
       "ret1": -8.61,
       "ret3": -12.92,
-      "market_cap": 2284473344,
+      "market_cap": 2323756544,
       "currency": "USD",
       "surprise_pct": -4.03,
       "beat": false
@@ -11665,7 +11756,7 @@
       "runup": 13.84,
       "ret1": -11.14,
       "ret3": -16.93,
-      "market_cap": 692589312,
+      "market_cap": 709433408,
       "currency": "USD",
       "surprise_pct": 10.53,
       "beat": true
@@ -11691,7 +11782,7 @@
       "runup": -13.17,
       "ret1": -11.31,
       "ret3": -17.48,
-      "market_cap": 274088000,
+      "market_cap": 243111696,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11704,7 +11795,7 @@
       "runup": 0.15,
       "ret1": -0.05,
       "ret3": -2.02,
-      "market_cap": 612813888,
+      "market_cap": 624519680,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11717,7 +11808,7 @@
       "runup": -1.66,
       "ret1": -0.59,
       "ret3": -2.53,
-      "market_cap": 105863136,
+      "market_cap": 106795120,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11730,7 +11821,7 @@
       "runup": -6.17,
       "ret1": -0.62,
       "ret3": 0.92,
-      "market_cap": 59772784,
+      "market_cap": 57850444,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11743,7 +11834,7 @@
       "runup": -1.67,
       "ret1": 0.48,
       "ret3": 1.05,
-      "market_cap": 239709088,
+      "market_cap": 241475984,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11756,7 +11847,7 @@
       "runup": 4.58,
       "ret1": 28.12,
       "ret3": -5.63,
-      "market_cap": 11707760,
+      "market_cap": 10827765,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11769,7 +11860,7 @@
       "runup": -0.57,
       "ret1": 0,
       "ret3": -1.83,
-      "market_cap": 137574736,
+      "market_cap": 136763872,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11782,7 +11873,7 @@
       "runup": 1.47,
       "ret1": -0.06,
       "ret3": 1.8,
-      "market_cap": 259001600,
+      "market_cap": 275857952,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11808,7 +11899,7 @@
       "runup": -2.32,
       "ret1": -0.23,
       "ret3": -7.39,
-      "market_cap": 1200446976,
+      "market_cap": 1221022720,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11821,7 +11912,7 @@
       "runup": -3.05,
       "ret1": 2.89,
       "ret3": 2.1,
-      "market_cap": 558688000,
+      "market_cap": 538986176,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11834,7 +11925,7 @@
       "runup": 0,
       "ret1": 24.26,
       "ret3": 47.85,
-      "market_cap": 7801912,
+      "market_cap": 3840941,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11847,7 +11938,7 @@
       "runup": -4.39,
       "ret1": 0.37,
       "ret3": 7.13,
-      "market_cap": 1004793920,
+      "market_cap": 1023828480,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11860,7 +11951,7 @@
       "runup": -5,
       "ret1": 2.11,
       "ret3": 2.46,
-      "market_cap": 211030640,
+      "market_cap": 226727120,
       "currency": "USD",
       "surprise_pct": 0.02,
       "beat": true
@@ -11886,7 +11977,7 @@
       "runup": -0.23,
       "ret1": 0.23,
       "ret3": -0.54,
-      "market_cap": 421154752,
+      "market_cap": 418858752,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11899,7 +11990,7 @@
       "runup": -0.63,
       "ret1": -5.48,
       "ret3": -4.24,
-      "market_cap": 11669607424,
+      "market_cap": 11560232960,
       "currency": "USD",
       "surprise_pct": -15.33,
       "beat": false
@@ -11912,7 +12003,7 @@
       "runup": -8.94,
       "ret1": 0,
       "ret3": -0.37,
-      "market_cap": 79560392,
+      "market_cap": 74068056,
       "currency": "USD",
       "surprise_pct": -66.67,
       "beat": false
@@ -11925,7 +12016,7 @@
       "runup": -6.18,
       "ret1": -8.18,
       "ret3": -12.33,
-      "market_cap": 100321808,
+      "market_cap": 93202192,
       "currency": "USD",
       "surprise_pct": -14.29,
       "beat": false
@@ -11938,7 +12029,7 @@
       "runup": -2.36,
       "ret1": -7.27,
       "ret3": -12.8,
-      "market_cap": 3448411,
+      "market_cap": 3308925,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12003,7 +12094,7 @@
       "runup": 6.36,
       "ret1": -6.77,
       "ret3": -9.16,
-      "market_cap": 55992616,
+      "market_cap": 56515908,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12081,7 +12172,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": 0,
-      "market_cap": 36530,
+      "market_cap": 68925,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12107,7 +12198,7 @@
       "runup": 6.36,
       "ret1": -14.53,
       "ret3": -9.4,
-      "market_cap": 765617,
+      "market_cap": 801227,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12120,7 +12211,7 @@
       "runup": -1.24,
       "ret1": -0.48,
       "ret3": -4.36,
-      "market_cap": 4232615936,
+      "market_cap": 4527624704,
       "currency": "USD",
       "surprise_pct": 35.9,
       "beat": true
@@ -12133,7 +12224,7 @@
       "runup": -33.74,
       "ret1": 7.41,
       "ret3": 13.25,
-      "market_cap": 234492320,
+      "market_cap": 223468656,
       "currency": "USD",
       "surprise_pct": -29.87,
       "beat": false
@@ -12146,7 +12237,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": 0,
-      "market_cap": 12226479,
+      "market_cap": 12796034,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12159,7 +12250,7 @@
       "runup": -8.33,
       "ret1": -5.68,
       "ret3": -9.71,
-      "market_cap": 305094560,
+      "market_cap": 316138720,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12172,7 +12263,7 @@
       "runup": -4.74,
       "ret1": 11.37,
       "ret3": -11.73,
-      "market_cap": 262271616,
+      "market_cap": 246808912,
       "currency": "USD",
       "surprise_pct": 82,
       "beat": true
@@ -12185,7 +12276,7 @@
       "runup": -2.96,
       "ret1": 5.68,
       "ret3": 3.74,
-      "market_cap": 10901407744,
+      "market_cap": 11020298240,
       "currency": "USD",
       "surprise_pct": 1.12,
       "beat": true
@@ -12198,7 +12289,7 @@
       "runup": -19.49,
       "ret1": -10.86,
       "ret3": -25.11,
-      "market_cap": 263439408,
+      "market_cap": 285845344,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12211,7 +12302,7 @@
       "runup": -1.29,
       "ret1": -29.57,
       "ret3": -34.78,
-      "market_cap": 144706064,
+      "market_cap": 142710112,
       "currency": "USD",
       "surprise_pct": -940.34,
       "beat": false
@@ -12224,7 +12315,7 @@
       "runup": 0.53,
       "ret1": 3.1,
       "ret3": 2.01,
-      "market_cap": 29962942464,
+      "market_cap": 29978230784,
       "currency": "USD",
       "surprise_pct": 5.35,
       "beat": true
@@ -12237,7 +12328,7 @@
       "runup": -5.4,
       "ret1": 15.07,
       "ret3": 15.69,
-      "market_cap": 14651320320,
+      "market_cap": 14988515328,
       "currency": "USD",
       "surprise_pct": 6.03,
       "beat": true
@@ -12250,7 +12341,7 @@
       "runup": -6.98,
       "ret1": 10,
       "ret3": -6.5,
-      "market_cap": 82619608,
+      "market_cap": 75609464,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12263,7 +12354,7 @@
       "runup": -15.56,
       "ret1": -2.63,
       "ret3": -7.89,
-      "market_cap": 22767000,
+      "market_cap": 23374342,
       "currency": "USD",
       "surprise_pct": -500,
       "beat": false
@@ -12276,7 +12367,7 @@
       "runup": 3.83,
       "ret1": -2.23,
       "ret3": -8.9,
-      "market_cap": 264675616,
+      "market_cap": 275981920,
       "currency": "USD",
       "surprise_pct": 46.37,
       "beat": true
@@ -12289,7 +12380,7 @@
       "runup": -1.24,
       "ret1": -7.95,
       "ret3": -4.76,
-      "market_cap": 11031281664,
+      "market_cap": 10783387648,
       "currency": "USD",
       "surprise_pct": 24.65,
       "beat": true
@@ -12302,7 +12393,7 @@
       "runup": -11.06,
       "ret1": -8.86,
       "ret3": -16.01,
-      "market_cap": 312540288,
+      "market_cap": 327797792,
       "currency": "USD",
       "surprise_pct": -57.86,
       "beat": false
@@ -12315,7 +12406,7 @@
       "runup": -0.16,
       "ret1": -1.15,
       "ret3": -5.93,
-      "market_cap": 498755744,
+      "market_cap": 503765216,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12328,7 +12419,7 @@
       "runup": -11.6,
       "ret1": 4.05,
       "ret3": -0.56,
-      "market_cap": 10319627264,
+      "market_cap": 10016918528,
       "currency": "USD",
       "surprise_pct": -8.7,
       "beat": false
@@ -12341,7 +12432,7 @@
       "runup": 3.17,
       "ret1": -1.54,
       "ret3": -0.31,
-      "market_cap": 137345584,
+      "market_cap": 141814032,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12354,7 +12445,7 @@
       "runup": -0.98,
       "ret1": -0.18,
       "ret3": 8.61,
-      "market_cap": 1918348160,
+      "market_cap": 1925306752,
       "currency": "USD",
       "surprise_pct": 14.56,
       "beat": true
@@ -12367,7 +12458,7 @@
       "runup": 1.38,
       "ret1": 2.87,
       "ret3": 3.71,
-      "market_cap": 24345989120,
+      "market_cap": 23781990400,
       "currency": "USD",
       "surprise_pct": 27.34,
       "beat": true
@@ -12393,7 +12484,7 @@
       "runup": -2.62,
       "ret1": 1.94,
       "ret3": 10.76,
-      "market_cap": 322725248,
+      "market_cap": 332400096,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12406,7 +12497,7 @@
       "runup": 1.21,
       "ret1": 3.76,
       "ret3": 2.6,
-      "market_cap": 38576033792,
+      "market_cap": 39258017792,
       "currency": "USD",
       "surprise_pct": 5.72,
       "beat": true
@@ -12419,7 +12510,7 @@
       "runup": -19.82,
       "ret1": -10.47,
       "ret3": -10.06,
-      "market_cap": 177455264,
+      "market_cap": 186841328,
       "currency": "USD",
       "surprise_pct": -862.5,
       "beat": false
@@ -12432,7 +12523,7 @@
       "runup": 24.29,
       "ret1": -15.15,
       "ret3": 0,
-      "market_cap": 147683248,
+      "market_cap": 147452544,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12445,7 +12536,7 @@
       "runup": 1.63,
       "ret1": 5.71,
       "ret3": 0.89,
-      "market_cap": 28240888,
+      "market_cap": 26447816,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12458,7 +12549,7 @@
       "runup": -3.34,
       "ret1": -9.26,
       "ret3": -38.84,
-      "market_cap": 19090810,
+      "market_cap": 19364512,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12471,7 +12562,7 @@
       "runup": -4.12,
       "ret1": -8.5,
       "ret3": -9.29,
-      "market_cap": 4740583936,
+      "market_cap": 4703876096,
       "currency": "USD",
       "surprise_pct": 9.6,
       "beat": true
@@ -12484,7 +12575,7 @@
       "runup": 7.14,
       "ret1": -3.67,
       "ret3": -14.67,
-      "market_cap": 2122067,
+      "market_cap": 2131293,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12497,7 +12588,7 @@
       "runup": -1.74,
       "ret1": 5.79,
       "ret3": 17.7,
-      "market_cap": 1290237440,
+      "market_cap": 1262137856,
       "currency": "USD",
       "surprise_pct": 26.17,
       "beat": true
@@ -12523,7 +12614,7 @@
       "runup": 6.06,
       "ret1": -2.3,
       "ret3": -4.83,
-      "market_cap": 3926884608,
+      "market_cap": 3948297472,
       "currency": "USD",
       "surprise_pct": 9.64,
       "beat": true
@@ -12536,7 +12627,7 @@
       "runup": 1.88,
       "ret1": -3.81,
       "ret3": -5.48,
-      "market_cap": 1120009600,
+      "market_cap": 1108729856,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12549,7 +12640,7 @@
       "runup": 3.71,
       "ret1": 19.98,
       "ret3": 26.71,
-      "market_cap": 11042355200,
+      "market_cap": 11049293824,
       "currency": "USD",
       "surprise_pct": 20.42,
       "beat": true
@@ -12562,7 +12653,7 @@
       "runup": 12.78,
       "ret1": 0.29,
       "ret3": -1.26,
-      "market_cap": 6254494720,
+      "market_cap": 6152931840,
       "currency": "USD",
       "surprise_pct": 31.11,
       "beat": true
@@ -12575,7 +12666,7 @@
       "runup": 3.86,
       "ret1": 0.37,
       "ret3": -9.98,
-      "market_cap": 941565248,
+      "market_cap": 890275840,
       "currency": "USD",
       "surprise_pct": 87.5,
       "beat": true
@@ -12588,7 +12679,7 @@
       "runup": 6.55,
       "ret1": -3.63,
       "ret3": -5.87,
-      "market_cap": 118884088,
+      "market_cap": 118192904,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12601,7 +12692,7 @@
       "runup": -8.88,
       "ret1": 8.08,
       "ret3": 8.41,
-      "market_cap": 6940259840,
+      "market_cap": 6551068160,
       "currency": "USD",
       "surprise_pct": 33.17,
       "beat": true
@@ -12614,7 +12705,7 @@
       "runup": -1.96,
       "ret1": 5.88,
       "ret3": 4.08,
-      "market_cap": 25157898240,
+      "market_cap": 25967599616,
       "currency": "USD",
       "surprise_pct": 4.04,
       "beat": true
@@ -12627,7 +12718,7 @@
       "runup": -1.73,
       "ret1": 2.71,
       "ret3": 4.5,
-      "market_cap": 43069607936,
+      "market_cap": 43619876864,
       "currency": "USD",
       "surprise_pct": 2.4,
       "beat": true
@@ -12640,7 +12731,7 @@
       "runup": -28.32,
       "ret1": 9.62,
       "ret3": 18.05,
-      "market_cap": 6279211520,
+      "market_cap": 6410194944,
       "currency": "USD",
       "surprise_pct": -100,
       "beat": false
@@ -12653,7 +12744,7 @@
       "runup": -7.63,
       "ret1": 7.85,
       "ret3": 5.75,
-      "market_cap": 1508573056,
+      "market_cap": 1468011648,
       "currency": "USD",
       "surprise_pct": 53.81,
       "beat": true
@@ -12679,7 +12770,7 @@
       "runup": -5.01,
       "ret1": -3.01,
       "ret3": -17.32,
-      "market_cap": 161671248,
+      "market_cap": 163961200,
       "currency": "USD",
       "surprise_pct": 285.71,
       "beat": true
@@ -12692,7 +12783,7 @@
       "runup": -4.76,
       "ret1": -2.67,
       "ret3": -4.47,
-      "market_cap": 3138837760,
+      "market_cap": 3226027776,
       "currency": "USD",
       "surprise_pct": -12.5,
       "beat": false
@@ -12705,7 +12796,7 @@
       "runup": 1.67,
       "ret1": -34.46,
       "ret3": -44.39,
-      "market_cap": 746558976,
+      "market_cap": 757994176,
       "currency": "USD",
       "surprise_pct": 20.02,
       "beat": true
@@ -12718,7 +12809,7 @@
       "runup": 1.65,
       "ret1": 13.45,
       "ret3": 4.69,
-      "market_cap": 219147056,
+      "market_cap": 214203872,
       "currency": "USD",
       "surprise_pct": 53,
       "beat": true
@@ -12731,7 +12822,7 @@
       "runup": -0.76,
       "ret1": -24.22,
       "ret3": -27.8,
-      "market_cap": 1297291520,
+      "market_cap": 1253742208,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12744,7 +12835,7 @@
       "runup": -1.2,
       "ret1": -4.65,
       "ret3": -2.74,
-      "market_cap": 1392719360,
+      "market_cap": 1381055360,
       "currency": "USD",
       "surprise_pct": 1866.78,
       "beat": true
@@ -12757,7 +12848,7 @@
       "runup": -1.09,
       "ret1": -4.93,
       "ret3": -6.32,
-      "market_cap": 128235601920,
+      "market_cap": 124788924416,
       "currency": "USD",
       "surprise_pct": 20.12,
       "beat": true
@@ -12770,7 +12861,7 @@
       "runup": -4.07,
       "ret1": -2.04,
       "ret3": 2.2,
-      "market_cap": 1320087168,
+      "market_cap": 1315430784,
       "currency": "USD",
       "surprise_pct": -0.95,
       "beat": false
@@ -12783,7 +12874,7 @@
       "runup": 6.27,
       "ret1": 1.41,
       "ret3": -2.13,
-      "market_cap": 9792238592,
+      "market_cap": 9902212096,
       "currency": "USD",
       "surprise_pct": 10.69,
       "beat": true
@@ -12796,7 +12887,7 @@
       "runup": -2.8,
       "ret1": 3.24,
       "ret3": -7.11,
-      "market_cap": 9926155264,
+      "market_cap": 10292209664,
       "currency": "USD",
       "surprise_pct": 27.46,
       "beat": true
@@ -12822,7 +12913,7 @@
       "runup": 10.69,
       "ret1": 13.62,
       "ret3": 12.64,
-      "market_cap": 2559737600,
+      "market_cap": 2607631616,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12835,7 +12926,7 @@
       "runup": -15.38,
       "ret1": -2.53,
       "ret3": -6.82,
-      "market_cap": 4537606144,
+      "market_cap": 4599800832,
       "currency": "USD",
       "surprise_pct": 64.56,
       "beat": true
@@ -12848,7 +12939,7 @@
       "runup": 0.69,
       "ret1": -0.69,
       "ret3": -1.03,
-      "market_cap": 107040736,
+      "market_cap": 106791800,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12861,7 +12952,7 @@
       "runup": 2.28,
       "ret1": 30.76,
       "ret3": 23.45,
-      "market_cap": 14184504320,
+      "market_cap": 14863527936,
       "currency": "USD",
       "surprise_pct": 70.86,
       "beat": true
@@ -12874,7 +12965,7 @@
       "runup": 0.97,
       "ret1": -17.52,
       "ret3": -7.6,
-      "market_cap": 666574656,
+      "market_cap": 682817344,
       "currency": "USD",
       "surprise_pct": -21.25,
       "beat": false
@@ -12887,7 +12978,7 @@
       "runup": -2.01,
       "ret1": -4.04,
       "ret3": -3.72,
-      "market_cap": 3716812800,
+      "market_cap": 3735744000,
       "currency": "USD",
       "surprise_pct": 55.82,
       "beat": true
@@ -12900,7 +12991,7 @@
       "runup": -0.32,
       "ret1": -5.07,
       "ret3": -5.43,
-      "market_cap": 100423467008,
+      "market_cap": 100035207168,
       "currency": "USD",
       "surprise_pct": -4.7,
       "beat": false
@@ -12913,7 +13004,7 @@
       "runup": 12.44,
       "ret1": -4.15,
       "ret3": -7.83,
-      "market_cap": 209780784,
+      "market_cap": 212296128,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12939,7 +13030,7 @@
       "runup": 2.52,
       "ret1": 3.86,
       "ret3": 6.32,
-      "market_cap": 7182375936,
+      "market_cap": 7065399296,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -12965,7 +13056,7 @@
       "runup": -2.63,
       "ret1": 2.7,
       "ret3": -4.49,
-      "market_cap": 430444800,
+      "market_cap": 401826336,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13030,7 +13121,7 @@
       "runup": 122.4,
       "ret1": -4.2,
       "ret3": -35.8,
-      "market_cap": 57128288,
+      "market_cap": 53140188,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13043,7 +13134,7 @@
       "runup": 1.37,
       "ret1": -6.02,
       "ret3": -5.09,
-      "market_cap": 1712763520,
+      "market_cap": 1680359936,
       "currency": "USD",
       "surprise_pct": 11.88,
       "beat": true
@@ -13069,7 +13160,7 @@
       "runup": -8.21,
       "ret1": -3.49,
       "ret3": -18.5,
-      "market_cap": 54348160,
+      "market_cap": 49231288,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13134,7 +13225,7 @@
       "runup": 3.42,
       "ret1": 8.47,
       "ret3": 9.77,
-      "market_cap": 6194728960,
+      "market_cap": 6245868032,
       "currency": "USD",
       "surprise_pct": 12.64,
       "beat": true
@@ -13147,7 +13238,7 @@
       "runup": 6.14,
       "ret1": 1.65,
       "ret3": -7.44,
-      "market_cap": 1228789,
+      "market_cap": 1260969,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13199,7 +13290,7 @@
       "runup": -4.49,
       "ret1": 5.45,
       "ret3": -5.15,
-      "market_cap": 17870590,
+      "market_cap": 16880844,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13212,7 +13303,7 @@
       "runup": 2.39,
       "ret1": 4.37,
       "ret3": -1.75,
-      "market_cap": 15100251,
+      "market_cap": 16596249,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13225,7 +13316,7 @@
       "runup": -5.38,
       "ret1": -1.89,
       "ret3": -6.12,
-      "market_cap": 28549150720,
+      "market_cap": 28645099520,
       "currency": "USD",
       "surprise_pct": -5.72,
       "beat": false
@@ -13238,7 +13329,7 @@
       "runup": -2.83,
       "ret1": -3.42,
       "ret3": -12.62,
-      "market_cap": 15942343680,
+      "market_cap": 17515587584,
       "currency": "USD",
       "surprise_pct": 5.96,
       "beat": true
@@ -13251,7 +13342,7 @@
       "runup": 5.45,
       "ret1": 9.08,
       "ret3": 8.52,
-      "market_cap": 379909376,
+      "market_cap": 384094432,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13264,7 +13355,7 @@
       "runup": 11.86,
       "ret1": 3.79,
       "ret3": 4.55,
-      "market_cap": 11691449,
+      "market_cap": 11498202,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13277,7 +13368,7 @@
       "runup": -7.25,
       "ret1": -2.83,
       "ret3": -8.1,
-      "market_cap": 279651008,
+      "market_cap": 287238432,
       "currency": "USD",
       "surprise_pct": -54.96,
       "beat": false
@@ -13303,7 +13394,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": -6.15,
-      "market_cap": 4601804,
+      "market_cap": 5368771,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13368,7 +13459,7 @@
       "runup": 0.64,
       "ret1": -1,
       "ret3": 0.36,
-      "market_cap": 1761984384,
+      "market_cap": 1742186880,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13381,7 +13472,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": 0,
-      "market_cap": 19128986,
+      "market_cap": 19746052,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13394,7 +13485,7 @@
       "runup": 0.22,
       "ret1": 0,
       "ret3": -4.32,
-      "market_cap": 17684446,
+      "market_cap": 17028628,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13407,7 +13498,7 @@
       "runup": 34.78,
       "ret1": -12.9,
       "ret3": 23.55,
-      "market_cap": 203217,
+      "market_cap": 212454,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13420,7 +13511,7 @@
       "runup": 1.48,
       "ret1": -4.01,
       "ret3": 252.19,
-      "market_cap": 6452408,
+      "market_cap": 8025474,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13459,7 +13550,7 @@
       "runup": -0.84,
       "ret1": 1.41,
       "ret3": -4.23,
-      "market_cap": 39384136,
+      "market_cap": 36341588,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13498,7 +13589,7 @@
       "runup": 2.92,
       "ret1": 12.91,
       "ret3": 12.55,
-      "market_cap": 8007345152,
+      "market_cap": 8190275072,
       "currency": "USD",
       "surprise_pct": 20.14,
       "beat": true
@@ -13511,7 +13602,7 @@
       "runup": 2.47,
       "ret1": -6.63,
       "ret3": -3.61,
-      "market_cap": 85343888,
+      "market_cap": 81951016,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13550,7 +13641,7 @@
       "runup": -0.38,
       "ret1": 5.35,
       "ret3": 7.27,
-      "market_cap": 7858545664,
+      "market_cap": 8014849536,
       "currency": "USD",
       "surprise_pct": 11.07,
       "beat": true
@@ -13589,7 +13680,7 @@
       "runup": -14.71,
       "ret1": 1.55,
       "ret3": -1.55,
-      "market_cap": 4999533,
+      "market_cap": 4975497,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13602,7 +13693,7 @@
       "runup": -2.88,
       "ret1": 1.85,
       "ret3": 2.22,
-      "market_cap": 9433903,
+      "market_cap": 9398702,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13680,7 +13771,7 @@
       "runup": 2.47,
       "ret1": -19.38,
       "ret3": -22.59,
-      "market_cap": 20840546304,
+      "market_cap": 20871946240,
       "currency": "USD",
       "surprise_pct": 4.32,
       "beat": true
@@ -13719,7 +13810,7 @@
       "runup": 6.03,
       "ret1": 0.16,
       "ret3": -1.15,
-      "market_cap": 134240722944,
+      "market_cap": 143231483904,
       "currency": "USD",
       "surprise_pct": 0.82,
       "beat": true
@@ -13732,7 +13823,7 @@
       "runup": -1.39,
       "ret1": 0.42,
       "ret3": -0.14,
-      "market_cap": 416523648,
+      "market_cap": 410350752,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13758,7 +13849,7 @@
       "runup": -4.99,
       "ret1": 1.68,
       "ret3": -2.63,
-      "market_cap": 1811602944,
+      "market_cap": 1804225920,
       "currency": "USD",
       "surprise_pct": -17.07,
       "beat": false
@@ -13771,7 +13862,7 @@
       "runup": -7.27,
       "ret1": -5.97,
       "ret3": -10.45,
-      "market_cap": 6464621056,
+      "market_cap": 6314280960,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13784,7 +13875,7 @@
       "runup": 33.72,
       "ret1": -13.75,
       "ret3": -22.92,
-      "market_cap": 15050699,
+      "market_cap": 14456593,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13810,7 +13901,7 @@
       "runup": 6.23,
       "ret1": -6.78,
       "ret3": -4.07,
-      "market_cap": 33165463552,
+      "market_cap": 34715357184,
       "currency": "USD",
       "surprise_pct": 8.87,
       "beat": true
@@ -13823,7 +13914,7 @@
       "runup": -4.59,
       "ret1": 1.97,
       "ret3": 10.73,
-      "market_cap": 36137213952,
+      "market_cap": 36662108160,
       "currency": "USD",
       "surprise_pct": 11.25,
       "beat": true
@@ -13836,7 +13927,7 @@
       "runup": 2.15,
       "ret1": 2.99,
       "ret3": 8.91,
-      "market_cap": 624944000,
+      "market_cap": 626334016,
       "currency": "USD",
       "surprise_pct": 5,
       "beat": true
@@ -13875,7 +13966,7 @@
       "runup": 4.95,
       "ret1": -1.57,
       "ret3": -0.52,
-      "market_cap": 20997862,
+      "market_cap": 21243450,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13901,7 +13992,7 @@
       "runup": 0,
       "ret1": 2.02,
       "ret3": 8.7,
-      "market_cap": 9738327,
+      "market_cap": 9325687,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13914,7 +14005,7 @@
       "runup": 0,
       "ret1": 0.21,
       "ret3": -0.83,
-      "market_cap": 55329108,
+      "market_cap": 60674460,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13953,7 +14044,7 @@
       "runup": 1.05,
       "ret1": 0.68,
       "ret3": 0.72,
-      "market_cap": 236050240,
+      "market_cap": 254328480,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13966,7 +14057,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": 0,
-      "market_cap": 24178102,
+      "market_cap": 20050134,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13979,7 +14070,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": 0,
-      "market_cap": 3854884,
+      "market_cap": 4283204,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14005,7 +14096,7 @@
       "runup": 68.4,
       "ret1": -1.23,
       "ret3": -10.49,
-      "market_cap": 5487798,
+      "market_cap": 4861003,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14044,7 +14135,7 @@
       "runup": 2.59,
       "ret1": 5.04,
       "ret3": -2.52,
-      "market_cap": 93329752,
+      "market_cap": 95465608,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14070,7 +14161,7 @@
       "runup": 8.01,
       "ret1": 3.42,
       "ret3": 4.75,
-      "market_cap": 2179483648,
+      "market_cap": 2110713600,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14096,7 +14187,7 @@
       "runup": 0,
       "ret1": 11.67,
       "ret3": 5,
-      "market_cap": 65779044,
+      "market_cap": 82223808,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14109,7 +14200,7 @@
       "runup": 0.18,
       "ret1": -1.95,
       "ret3": -2.5,
-      "market_cap": 228920176,
+      "market_cap": 226178640,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14135,7 +14226,7 @@
       "runup": -2.35,
       "ret1": 0.98,
       "ret3": 1.42,
-      "market_cap": 567247296,
+      "market_cap": 588213760,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14148,7 +14239,7 @@
       "runup": 0.22,
       "ret1": 0,
       "ret3": -0.43,
-      "market_cap": 72879504,
+      "market_cap": 75393976,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14161,7 +14252,7 @@
       "runup": 8.33,
       "ret1": -6.41,
       "ret3": -4.87,
-      "market_cap": 23319170,
+      "market_cap": 23533498,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14200,7 +14291,7 @@
       "runup": -2.82,
       "ret1": 6.89,
       "ret3": 6.96,
-      "market_cap": 151129088,
+      "market_cap": 139211728,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14239,7 +14330,7 @@
       "runup": 1.4,
       "ret1": 4.14,
       "ret3": -13.79,
-      "market_cap": 43073064,
+      "market_cap": 58661412,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14265,7 +14356,7 @@
       "runup": 2.15,
       "ret1": 7.31,
       "ret3": 18.72,
-      "market_cap": 2647794944,
+      "market_cap": 2571489536,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14278,7 +14369,7 @@
       "runup": -6.28,
       "ret1": -0.48,
       "ret3": 7.18,
-      "market_cap": 70625312,
+      "market_cap": 57993596,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14304,7 +14395,7 @@
       "runup": 41.67,
       "ret1": -14.44,
       "ret3": -24.6,
-      "market_cap": 56925104,
+      "market_cap": 61668860,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14317,7 +14408,7 @@
       "runup": -25,
       "ret1": 0,
       "ret3": 33.33,
-      "market_cap": 1833939,
+      "market_cap": 2157575,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14330,7 +14421,7 @@
       "runup": 1.67,
       "ret1": 4.92,
       "ret3": 4.92,
-      "market_cap": 258970336,
+      "market_cap": 272218784,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14343,7 +14434,7 @@
       "runup": -2.63,
       "ret1": -4.39,
       "ret3": -5.41,
-      "market_cap": 471243840,
+      "market_cap": 455765024,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14356,7 +14447,7 @@
       "runup": 5.48,
       "ret1": -5.84,
       "ret3": 22.73,
-      "market_cap": 87898072,
+      "market_cap": 81408952,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14369,7 +14460,7 @@
       "runup": 1.06,
       "ret1": 3.16,
       "ret3": 0,
-      "market_cap": 19440562,
+      "market_cap": 18890358,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14408,7 +14499,7 @@
       "runup": 11.35,
       "ret1": -11.46,
       "ret3": -21.02,
-      "market_cap": 14154419,
+      "market_cap": 14025742,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14421,7 +14512,7 @@
       "runup": 0.31,
       "ret1": 3.99,
       "ret3": 3.37,
-      "market_cap": 1249328896,
+      "market_cap": 1323441664,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14434,7 +14525,7 @@
       "runup": 6.6,
       "ret1": 3.74,
       "ret3": -2.06,
-      "market_cap": 354116736,
+      "market_cap": 349798240,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14447,7 +14538,7 @@
       "runup": 2.03,
       "ret1": 7.65,
       "ret3": 9.54,
-      "market_cap": 49403964,
+      "market_cap": 49967120,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14460,7 +14551,7 @@
       "runup": 3.4,
       "ret1": -13.6,
       "ret3": 1.72,
-      "market_cap": 22335574016,
+      "market_cap": 23737038848,
       "currency": "USD",
       "surprise_pct": 228.19,
       "beat": true
@@ -14499,7 +14590,7 @@
       "runup": -7.64,
       "ret1": 4.76,
       "ret3": 5.26,
-      "market_cap": 93207856,
+      "market_cap": 76285400,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14512,7 +14603,7 @@
       "runup": -1.27,
       "ret1": -8.97,
       "ret3": -2.56,
-      "market_cap": 248168880,
+      "market_cap": 247166864,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14538,7 +14629,7 @@
       "runup": -1.25,
       "ret1": 9.7,
       "ret3": 10.55,
-      "market_cap": 11434970,
+      "market_cap": 12349768,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14564,7 +14655,7 @@
       "runup": 5.44,
       "ret1": 9.68,
       "ret3": 11.61,
-      "market_cap": 30771848,
+      "market_cap": 43054488,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14590,7 +14681,7 @@
       "runup": 0.84,
       "ret1": -0.21,
       "ret3": 0,
-      "market_cap": 1075822208,
+      "market_cap": 1046033664,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14603,7 +14694,7 @@
       "runup": 0,
       "ret1": 66.96,
       "ret3": 66.96,
-      "market_cap": 310181,
+      "market_cap": 207821,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14616,7 +14707,7 @@
       "runup": 2.29,
       "ret1": 2.02,
       "ret3": 8.52,
-      "market_cap": 99207808,
+      "market_cap": 83573888,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14668,7 +14759,7 @@
       "runup": 21.67,
       "ret1": 10.14,
       "ret3": 19.45,
-      "market_cap": 15069773,
+      "market_cap": 13998001,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14694,7 +14785,7 @@
       "runup": 40.12,
       "ret1": -19.09,
       "ret3": -38.59,
-      "market_cap": 3118739,
+      "market_cap": 3405765,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14707,7 +14798,7 @@
       "runup": -0.76,
       "ret1": -3.26,
       "ret3": -2.69,
-      "market_cap": 186324624,
+      "market_cap": 190319872,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14720,7 +14811,7 @@
       "runup": 0.11,
       "ret1": 0.95,
       "ret3": -0.32,
-      "market_cap": 805385216,
+      "market_cap": 804522880,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14759,7 +14850,7 @@
       "runup": 12.56,
       "ret1": 6.28,
       "ret3": -1.74,
-      "market_cap": 6401139200,
+      "market_cap": 6379816448,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14785,7 +14876,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": 0,
-      "market_cap": 88536712,
+      "market_cap": 90391768,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14798,7 +14889,7 @@
       "runup": 4.44,
       "ret1": 2.06,
       "ret3": 1.89,
-      "market_cap": 165040406528,
+      "market_cap": 162856452096,
       "currency": "USD",
       "surprise_pct": -4.04,
       "beat": false
@@ -14811,7 +14902,7 @@
       "runup": -1.69,
       "ret1": 1.29,
       "ret3": 1.72,
-      "market_cap": 306649440,
+      "market_cap": 323150752,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14850,7 +14941,7 @@
       "runup": -2.02,
       "ret1": 2.88,
       "ret3": 15.23,
-      "market_cap": 772027392,
+      "market_cap": 783832064,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14876,7 +14967,7 @@
       "runup": -6.26,
       "ret1": 2.56,
       "ret3": 0.85,
-      "market_cap": 250642064,
+      "market_cap": 256329856,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14889,7 +14980,7 @@
       "runup": -15.8,
       "ret1": -5.8,
       "ret3": 1.89,
-      "market_cap": 2527053,
+      "market_cap": 2414250,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14902,7 +14993,7 @@
       "runup": -11.32,
       "ret1": -1.18,
       "ret3": -6.92,
-      "market_cap": 1324477952,
+      "market_cap": 1306053376,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14928,7 +15019,7 @@
       "runup": -13.82,
       "ret1": 8.56,
       "ret3": -33.69,
-      "market_cap": 3848223,
+      "market_cap": 3918544,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14941,7 +15032,7 @@
       "runup": -12.44,
       "ret1": 6.32,
       "ret3": 47.37,
-      "market_cap": 17470964,
+      "market_cap": 16520556,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14954,7 +15045,7 @@
       "runup": 6.67,
       "ret1": 3,
       "ret3": 9,
-      "market_cap": 197386480,
+      "market_cap": 197810960,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14967,7 +15058,7 @@
       "runup": -12.41,
       "ret1": 0.83,
       "ret3": -7.08,
-      "market_cap": 346631040,
+      "market_cap": 377844288,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -14980,7 +15071,7 @@
       "runup": 4.76,
       "ret1": 113.64,
       "ret3": 59.09,
-      "market_cap": 23525762,
+      "market_cap": 22741570,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15006,7 +15097,7 @@
       "runup": 1.2,
       "ret1": 13.61,
       "ret3": 53.25,
-      "market_cap": 227100784,
+      "market_cap": 226185056,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15032,7 +15123,7 @@
       "runup": -17.37,
       "ret1": 6.44,
       "ret3": 12.12,
-      "market_cap": 155996192768,
+      "market_cap": 163743137792,
       "currency": "USD",
       "surprise_pct": 4.56,
       "beat": true
@@ -15045,7 +15136,7 @@
       "runup": 0.14,
       "ret1": -3.48,
       "ret3": -5.53,
-      "market_cap": 45111042048,
+      "market_cap": 45096480768,
       "currency": "USD",
       "surprise_pct": 4.29,
       "beat": true
@@ -15058,7 +15149,7 @@
       "runup": -19.96,
       "ret1": -19.77,
       "ret3": -18.01,
-      "market_cap": 1400473728,
+      "market_cap": 1470386048,
       "currency": "USD",
       "surprise_pct": -10.97,
       "beat": false
@@ -15071,7 +15162,7 @@
       "runup": 19.69,
       "ret1": 5.27,
       "ret3": 10.72,
-      "market_cap": 7287218176,
+      "market_cap": 7583430144,
       "currency": "USD",
       "surprise_pct": 21.35,
       "beat": true
@@ -15084,7 +15175,7 @@
       "runup": 2.7,
       "ret1": 2.97,
       "ret3": 3.14,
-      "market_cap": 18985009152,
+      "market_cap": 19483736064,
       "currency": "USD",
       "surprise_pct": 8.64,
       "beat": true
@@ -15097,7 +15188,7 @@
       "runup": 1.93,
       "ret1": 2.97,
       "ret3": 4.41,
-      "market_cap": 5064282112,
+      "market_cap": 4965524992,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15110,7 +15201,7 @@
       "runup": 3.9,
       "ret1": 2.34,
       "ret3": -1.57,
-      "market_cap": 13821803520,
+      "market_cap": 13890587648,
       "currency": "USD",
       "surprise_pct": -1.12,
       "beat": false
@@ -15123,7 +15214,7 @@
       "runup": -14.39,
       "ret1": 6.97,
       "ret3": 16.8,
-      "market_cap": 191582512,
+      "market_cap": 180585312,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15136,7 +15227,7 @@
       "runup": -7.5,
       "ret1": 1.27,
       "ret3": -0.29,
-      "market_cap": 1133217408,
+      "market_cap": 1161873408,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15149,7 +15240,7 @@
       "runup": 0.56,
       "ret1": -7.22,
       "ret3": -7.78,
-      "market_cap": 49661804,
+      "market_cap": 51834508,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15162,7 +15253,7 @@
       "runup": -11.83,
       "ret1": 0.6,
       "ret3": 11.22,
-      "market_cap": 185999638528,
+      "market_cap": 201213837312,
       "currency": "USD",
       "surprise_pct": 43.46,
       "beat": true
@@ -15175,7 +15266,7 @@
       "runup": 14.59,
       "ret1": 3.54,
       "ret3": -1.71,
-      "market_cap": 10589785088,
+      "market_cap": 10678053888,
       "currency": "USD",
       "surprise_pct": 37.61,
       "beat": true
@@ -15188,7 +15279,7 @@
       "runup": 11.18,
       "ret1": -1.58,
       "ret3": -4.75,
-      "market_cap": 26471221248,
+      "market_cap": 27276253184,
       "currency": "USD",
       "surprise_pct": 25.43,
       "beat": true
@@ -15214,7 +15305,7 @@
       "runup": -18.02,
       "ret1": -0.77,
       "ret3": 0.47,
-      "market_cap": 5085429760,
+      "market_cap": 5186225664,
       "currency": "USD",
       "surprise_pct": 14.51,
       "beat": true
@@ -15227,7 +15318,7 @@
       "runup": 40.64,
       "ret1": -1.98,
       "ret3": -1.61,
-      "market_cap": 420324320,
+      "market_cap": 410872576,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15253,7 +15344,7 @@
       "runup": -1.99,
       "ret1": 6.76,
       "ret3": -16.22,
-      "market_cap": 97994088,
+      "market_cap": 117739160,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15279,7 +15370,7 @@
       "runup": -0.99,
       "ret1": -20.67,
       "ret3": -25.33,
-      "market_cap": 630145280,
+      "market_cap": 678353088,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15292,7 +15383,7 @@
       "runup": -0.49,
       "ret1": -7.8,
       "ret3": 5.37,
-      "market_cap": 410530048,
+      "market_cap": 436188192,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15305,7 +15396,7 @@
       "runup": 0.95,
       "ret1": 0,
       "ret3": 1.56,
-      "market_cap": 300290208,
+      "market_cap": 297439360,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15318,7 +15409,7 @@
       "runup": -3.32,
       "ret1": 11.49,
       "ret3": 9.74,
-      "market_cap": 24218142720,
+      "market_cap": 25121673216,
       "currency": "USD",
       "surprise_pct": 12.04,
       "beat": true
@@ -15344,7 +15435,7 @@
       "runup": -3.37,
       "ret1": -2.91,
       "ret3": 2.49,
-      "market_cap": 1000109888,
+      "market_cap": 1004672128,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15357,7 +15448,7 @@
       "runup": 3.33,
       "ret1": 0.32,
       "ret3": 11.19,
-      "market_cap": 2103005824,
+      "market_cap": 2124527744,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15370,7 +15461,7 @@
       "runup": 19.48,
       "ret1": 5.41,
       "ret3": 9.47,
-      "market_cap": 2331375616,
+      "market_cap": 2405722368,
       "currency": "USD",
       "surprise_pct": 409202.34,
       "beat": true
@@ -15383,7 +15474,7 @@
       "runup": 2.61,
       "ret1": -1.85,
       "ret3": 3,
-      "market_cap": 11585904,
+      "market_cap": 10458912,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15396,7 +15487,7 @@
       "runup": -4.69,
       "ret1": -6.3,
       "ret3": 18.28,
-      "market_cap": 10660204,
+      "market_cap": 9657963,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15409,7 +15500,7 @@
       "runup": -4.56,
       "ret1": -0.07,
       "ret3": -1.45,
-      "market_cap": 115624558592,
+      "market_cap": 115833044992,
       "currency": "USD",
       "surprise_pct": 0.6,
       "beat": true
@@ -15422,7 +15513,7 @@
       "runup": 14.06,
       "ret1": -1.21,
       "ret3": -0.79,
-      "market_cap": 5801486848,
+      "market_cap": 5911267328,
       "currency": "USD",
       "surprise_pct": 56.87,
       "beat": true
@@ -15435,7 +15526,7 @@
       "runup": -7.34,
       "ret1": -1.25,
       "ret3": -0.71,
-      "market_cap": 598922112,
+      "market_cap": 597583232,
       "currency": "USD",
       "surprise_pct": 1.45,
       "beat": true
@@ -15448,7 +15539,7 @@
       "runup": -2.81,
       "ret1": -11.24,
       "ret3": -14.93,
-      "market_cap": 334991328,
+      "market_cap": 335677760,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15461,7 +15552,7 @@
       "runup": -5.16,
       "ret1": -15.19,
       "ret3": -14.23,
-      "market_cap": 12544622592,
+      "market_cap": 13013478400,
       "currency": "USD",
       "surprise_pct": 20.65,
       "beat": true
@@ -15487,7 +15578,7 @@
       "runup": -2.12,
       "ret1": -7.59,
       "ret3": 2.6,
-      "market_cap": 820121152,
+      "market_cap": 799435648,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15500,7 +15591,7 @@
       "runup": 0.74,
       "ret1": -0.73,
       "ret3": 6.72,
-      "market_cap": 277609280,
+      "market_cap": 269207072,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15513,7 +15604,7 @@
       "runup": -18.39,
       "ret1": -3.63,
       "ret3": -4.32,
-      "market_cap": 271834784,
+      "market_cap": 298542272,
       "currency": "USD",
       "surprise_pct": -78.26,
       "beat": false
@@ -15526,7 +15617,7 @@
       "runup": -1.4,
       "ret1": 0.94,
       "ret3": 1.89,
-      "market_cap": 44795340,
+      "market_cap": 44799564,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15539,7 +15630,7 @@
       "runup": -1.45,
       "ret1": -0.6,
       "ret3": -0.3,
-      "market_cap": 13414907904,
+      "market_cap": 13298330624,
       "currency": "USD",
       "surprise_pct": 24.78,
       "beat": true
@@ -15552,7 +15643,7 @@
       "runup": 2.33,
       "ret1": 8.71,
       "ret3": 11.36,
-      "market_cap": 792641088,
+      "market_cap": 787273344,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15565,7 +15656,7 @@
       "runup": -1.78,
       "ret1": 2.06,
       "ret3": 9.03,
-      "market_cap": 435375968,
+      "market_cap": 453497024,
       "currency": "USD",
       "surprise_pct": 195.24,
       "beat": true
@@ -15578,7 +15669,7 @@
       "runup": 0.34,
       "ret1": -10.33,
       "ret3": -15.06,
-      "market_cap": 6077650944,
+      "market_cap": 6237837312,
       "currency": "USD",
       "surprise_pct": 0.44,
       "beat": true
@@ -15591,7 +15682,7 @@
       "runup": 3.33,
       "ret1": -0.15,
       "ret3": -2.84,
-      "market_cap": 5540160000,
+      "market_cap": 5456640000,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15604,7 +15695,7 @@
       "runup": 1.79,
       "ret1": 0.68,
       "ret3": -0.91,
-      "market_cap": 38370361344,
+      "market_cap": 38153781248,
       "currency": "USD",
       "surprise_pct": 2.76,
       "beat": true
@@ -15617,7 +15708,7 @@
       "runup": 33.33,
       "ret1": -25,
       "ret3": 0,
-      "market_cap": 3030468,
+      "market_cap": 4545703,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15630,7 +15721,7 @@
       "runup": 3.32,
       "ret1": 4.25,
       "ret3": 2.28,
-      "market_cap": 49487118336,
+      "market_cap": 51694002176,
       "currency": "USD",
       "surprise_pct": 7.71,
       "beat": true
@@ -15643,7 +15734,7 @@
       "runup": -0.93,
       "ret1": 8.16,
       "ret3": 7.28,
-      "market_cap": 258415856,
+      "market_cap": 257747920,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15656,7 +15747,7 @@
       "runup": 1.52,
       "ret1": 20.1,
       "ret3": 19.66,
-      "market_cap": 5998229504,
+      "market_cap": 5929678336,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15682,7 +15773,7 @@
       "runup": 13.33,
       "ret1": -11.76,
       "ret3": 11.76,
-      "market_cap": 4345745,
+      "market_cap": 4976045,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15708,7 +15799,7 @@
       "runup": 117.86,
       "ret1": -9.15,
       "ret3": 28.14,
-      "market_cap": 117425888,
+      "market_cap": 110919240,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15747,7 +15838,7 @@
       "runup": -2.84,
       "ret1": -7.16,
       "ret3": -16.21,
-      "market_cap": 2223998720,
+      "market_cap": 2224626176,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15799,7 +15890,7 @@
       "runup": 21.32,
       "ret1": -13.94,
       "ret3": -16.97,
-      "market_cap": 28837640,
+      "market_cap": 27696836,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15825,7 +15916,7 @@
       "runup": 5.5,
       "ret1": 14.51,
       "ret3": 13.97,
-      "market_cap": 833893632,
+      "market_cap": 814079168,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15838,7 +15929,7 @@
       "runup": -7.12,
       "ret1": -3.07,
       "ret3": 13.79,
-      "market_cap": 11530268,
+      "market_cap": 11255738,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15864,7 +15955,7 @@
       "runup": -19.7,
       "ret1": -8.13,
       "ret3": -16.56,
-      "market_cap": 29151282,
+      "market_cap": 29256714,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15877,7 +15968,7 @@
       "runup": -8.92,
       "ret1": 0.9,
       "ret3": 3.94,
-      "market_cap": 238840741888,
+      "market_cap": 242324176896,
       "currency": "USD",
       "surprise_pct": 9.18,
       "beat": true
@@ -15890,7 +15981,7 @@
       "runup": 2.37,
       "ret1": -2.91,
       "ret3": -5.16,
-      "market_cap": 2525932288,
+      "market_cap": 2591829504,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15903,7 +15994,7 @@
       "runup": -1.87,
       "ret1": -5.73,
       "ret3": -9.55,
-      "market_cap": 1540761,
+      "market_cap": 1588169,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15916,7 +16007,7 @@
       "runup": 4.61,
       "ret1": 19.32,
       "ret3": 19.32,
-      "market_cap": 11811006,
+      "market_cap": 11962429,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15929,7 +16020,7 @@
       "runup": 6.61,
       "ret1": -7.75,
       "ret3": 3.1,
-      "market_cap": 4467148,
+      "market_cap": 3562860,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15942,7 +16033,7 @@
       "runup": 6.25,
       "ret1": 7.84,
       "ret3": 7.19,
-      "market_cap": 1637288,
+      "market_cap": 1518111,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15955,7 +16046,7 @@
       "runup": 2.05,
       "ret1": 0.78,
       "ret3": 1.12,
-      "market_cap": 447969088,
+      "market_cap": 445914176,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15968,7 +16059,7 @@
       "runup": 4.7,
       "ret1": -0.51,
       "ret3": 2.24,
-      "market_cap": 691289472,
+      "market_cap": 698669824,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15994,7 +16085,7 @@
       "runup": 0.64,
       "ret1": -7.64,
       "ret3": -8.28,
-      "market_cap": 5726849,
+      "market_cap": 5886724,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16007,7 +16098,7 @@
       "runup": 9.83,
       "ret1": 7.89,
       "ret3": 36.58,
-      "market_cap": 1049944448,
+      "market_cap": 1219416064,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16033,7 +16124,7 @@
       "runup": 0.6,
       "ret1": 0.4,
       "ret3": 3.19,
-      "market_cap": 934485760,
+      "market_cap": 912236160,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16046,7 +16137,7 @@
       "runup": 2.05,
       "ret1": 0,
       "ret3": -2.84,
-      "market_cap": 72686896,
+      "market_cap": 73708856,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16072,7 +16163,7 @@
       "runup": 17.38,
       "ret1": -16.31,
       "ret3": -10.95,
-      "market_cap": 56010915840,
+      "market_cap": 58270269440,
       "currency": "USD",
       "surprise_pct": 11.01,
       "beat": true
@@ -16085,7 +16176,7 @@
       "runup": -0.62,
       "ret1": 13.21,
       "ret3": 40.88,
-      "market_cap": 2952518,
+      "market_cap": 2861248,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16098,7 +16189,7 @@
       "runup": -3.74,
       "ret1": -1.46,
       "ret3": 0.88,
-      "market_cap": 60489056,
+      "market_cap": 60102272,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16124,7 +16215,7 @@
       "runup": 4.59,
       "ret1": -3.52,
       "ret3": -6.96,
-      "market_cap": 16560915456,
+      "market_cap": 16519101440,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16137,7 +16228,7 @@
       "runup": -2.79,
       "ret1": 10.66,
       "ret3": 30.33,
-      "market_cap": 6810272,
+      "market_cap": 6219243,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16150,7 +16241,7 @@
       "runup": 8.4,
       "ret1": 2.49,
       "ret3": 3.73,
-      "market_cap": 13273694,
+      "market_cap": 12968989,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16163,7 +16254,7 @@
       "runup": 9.39,
       "ret1": -2.53,
       "ret3": 35.86,
-      "market_cap": 130672568,
+      "market_cap": 133260144,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16176,7 +16267,7 @@
       "runup": 12.61,
       "ret1": -6.41,
       "ret3": -7.03,
-      "market_cap": 3915507,
+      "market_cap": 6994874,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16215,7 +16306,7 @@
       "runup": 3.99,
       "ret1": 0.48,
       "ret3": 5.28,
-      "market_cap": 616143168,
+      "market_cap": 622096192,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16228,7 +16319,7 @@
       "runup": 5.54,
       "ret1": -5.94,
       "ret3": 3.15,
-      "market_cap": 176299456,
+      "market_cap": 168463920,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16241,7 +16332,7 @@
       "runup": 18.83,
       "ret1": -16.97,
       "ret3": -6.5,
-      "market_cap": 10048474112,
+      "market_cap": 10831459328,
       "currency": "USD",
       "surprise_pct": 3.32,
       "beat": true
@@ -16254,7 +16345,7 @@
       "runup": 6.4,
       "ret1": 9.84,
       "ret3": 9.84,
-      "market_cap": 47363252,
+      "market_cap": 44563456,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16280,7 +16371,7 @@
       "runup": 21.21,
       "ret1": -1,
       "ret3": -4,
-      "market_cap": 10549894,
+      "market_cap": 10337403,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16306,7 +16397,7 @@
       "runup": 5.49,
       "ret1": 0.8,
       "ret3": -15.2,
-      "market_cap": 24073638,
+      "market_cap": 23017778,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16332,7 +16423,7 @@
       "runup": 16.04,
       "ret1": -8.94,
       "ret3": -13.82,
-      "market_cap": 6321561,
+      "market_cap": 6409887,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16345,7 +16436,7 @@
       "runup": 12.44,
       "ret1": 6.92,
       "ret3": 10.67,
-      "market_cap": 19364663296,
+      "market_cap": 19043332096,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16358,7 +16449,7 @@
       "runup": 0,
       "ret1": 8,
       "ret3": 23,
-      "market_cap": 35240180,
+      "market_cap": 32997622,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16371,7 +16462,7 @@
       "runup": 0,
       "ret1": 1.37,
       "ret3": 7.53,
-      "market_cap": 895350400,
+      "market_cap": 889217920,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16410,7 +16501,7 @@
       "runup": 16.51,
       "ret1": -22.44,
       "ret3": -27.56,
-      "market_cap": 558263744,
+      "market_cap": 561112064,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16475,7 +16566,7 @@
       "runup": 5.87,
       "ret1": 2.75,
       "ret3": 3.96,
-      "market_cap": 25692192768,
+      "market_cap": 25883320320,
       "currency": "USD",
       "surprise_pct": 7.03,
       "beat": true
@@ -16488,7 +16579,7 @@
       "runup": 17.67,
       "ret1": 1.04,
       "ret3": 4.47,
-      "market_cap": 42423988224,
+      "market_cap": 43026337792,
       "currency": "USD",
       "surprise_pct": 5.94,
       "beat": true
@@ -16501,7 +16592,7 @@
       "runup": 31.12,
       "ret1": -11.65,
       "ret3": -17.14,
-      "market_cap": 143724656,
+      "market_cap": 123496736,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16514,7 +16605,7 @@
       "runup": -4.64,
       "ret1": -12.92,
       "ret3": -10.49,
-      "market_cap": 25966188,
+      "market_cap": 28051064,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16527,7 +16618,7 @@
       "runup": -8.33,
       "ret1": -3.9,
       "ret3": -4.76,
-      "market_cap": 37249052,
+      "market_cap": 37395700,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16566,7 +16657,7 @@
       "runup": -4.35,
       "ret1": -9.09,
       "ret3": -13.64,
-      "market_cap": 1622311,
+      "market_cap": 1470410,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16592,7 +16683,7 @@
       "runup": -5.35,
       "ret1": -3.25,
       "ret3": -2.98,
-      "market_cap": 12160180224,
+      "market_cap": 12119768064,
       "currency": "USD",
       "surprise_pct": 38.47,
       "beat": true
@@ -16605,7 +16696,7 @@
       "runup": 5.67,
       "ret1": 2.79,
       "ret3": -1.34,
-      "market_cap": 1979619456,
+      "market_cap": 2020829184,
       "currency": "USD",
       "surprise_pct": 12.03,
       "beat": true
@@ -16618,7 +16709,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": 0,
-      "market_cap": 193576608,
+      "market_cap": 193532112,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16631,7 +16722,7 @@
       "runup": -5.59,
       "ret1": 4.81,
       "ret3": 5.77,
-      "market_cap": 33294580,
+      "market_cap": 33597256,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16670,7 +16761,7 @@
       "runup": -1.33,
       "ret1": 4.73,
       "ret3": 3.38,
-      "market_cap": 108054576,
+      "market_cap": 112420416,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16683,7 +16774,7 @@
       "runup": 1.03,
       "ret1": 2.74,
       "ret3": 5.4,
-      "market_cap": 9207683072,
+      "market_cap": 9621762048,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16696,7 +16787,7 @@
       "runup": 2.33,
       "ret1": 20.45,
       "ret3": 1.82,
-      "market_cap": 137658080,
+      "market_cap": 154444448,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16722,7 +16813,7 @@
       "runup": -7.41,
       "ret1": 1.11,
       "ret3": 8,
-      "market_cap": 92926440,
+      "market_cap": 95499320,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16735,7 +16826,7 @@
       "runup": -6.49,
       "ret1": 9.52,
       "ret3": 10.2,
-      "market_cap": 6828133376,
+      "market_cap": 7095942144,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16748,7 +16839,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": -5.88,
-      "market_cap": 1306142,
+      "market_cap": 1142874,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16761,7 +16852,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": -0.4,
-      "market_cap": 111597824,
+      "market_cap": 111507992,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16787,7 +16878,7 @@
       "runup": 0,
       "ret1": 5.13,
       "ret3": 3.59,
-      "market_cap": 34410660,
+      "market_cap": 33929392,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16800,7 +16891,7 @@
       "runup": -2.48,
       "ret1": -8.18,
       "ret3": -12.36,
-      "market_cap": 1675133,
+      "market_cap": 1717395,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16813,7 +16904,7 @@
       "runup": -4.11,
       "ret1": 10.71,
       "ret3": 14.29,
-      "market_cap": 2016720000,
+      "market_cap": 1943384832,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16839,7 +16930,7 @@
       "runup": 14.82,
       "ret1": 7.89,
       "ret3": -6.89,
-      "market_cap": 2107069,
+      "market_cap": 3337665,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16865,7 +16956,7 @@
       "runup": -4.21,
       "ret1": -16.09,
       "ret3": -39.11,
-      "market_cap": 904659,
+      "market_cap": 908166,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16878,7 +16969,7 @@
       "runup": -8.58,
       "ret1": 4.86,
       "ret3": -1.34,
-      "market_cap": 986868352,
+      "market_cap": 891471104,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16891,7 +16982,7 @@
       "runup": -11.62,
       "ret1": -8.29,
       "ret3": -8.57,
-      "market_cap": 37842856,
+      "market_cap": 39676648,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16904,7 +16995,7 @@
       "runup": -1.26,
       "ret1": -2.68,
       "ret3": 1.86,
-      "market_cap": 206381219840,
+      "market_cap": 206431010816,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16917,7 +17008,7 @@
       "runup": 1.34,
       "ret1": -1.32,
       "ret3": 3.28,
-      "market_cap": 2957479936,
+      "market_cap": 2921871616,
       "currency": "USD",
       "surprise_pct": 117.76,
       "beat": true
@@ -16943,7 +17034,7 @@
       "runup": -2.14,
       "ret1": -9.19,
       "ret3": -8.75,
-      "market_cap": 1941010560,
+      "market_cap": 2008594560,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16969,7 +17060,7 @@
       "runup": -26.45,
       "ret1": 4.39,
       "ret3": 5.26,
-      "market_cap": 12877784,
+      "market_cap": 12233895,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16982,7 +17073,7 @@
       "runup": -2.93,
       "ret1": -1.88,
       "ret3": -5.18,
-      "market_cap": 2049582336,
+      "market_cap": 2036312448,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16995,7 +17086,7 @@
       "runup": -5.83,
       "ret1": 3.93,
       "ret3": 10.3,
-      "market_cap": 1123533952,
+      "market_cap": 1116087168,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17008,7 +17099,7 @@
       "runup": -2.42,
       "ret1": -5.62,
       "ret3": -3.17,
-      "market_cap": 6728141824,
+      "market_cap": 6839894016,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17021,7 +17112,7 @@
       "runup": -8.05,
       "ret1": -2.02,
       "ret3": 7.47,
-      "market_cap": 8146245120,
+      "market_cap": 8414721536,
       "currency": "USD",
       "surprise_pct": 16.12,
       "beat": true
@@ -17034,7 +17125,7 @@
       "runup": -20.08,
       "ret1": 10.84,
       "ret3": 21.18,
-      "market_cap": 19598198,
+      "market_cap": 18168682,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17047,7 +17138,7 @@
       "runup": -11.43,
       "ret1": 3.23,
       "ret3": -6.45,
-      "market_cap": 5099804,
+      "market_cap": 5410305,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17060,7 +17151,7 @@
       "runup": 4.84,
       "ret1": -4.8,
       "ret3": 1.01,
-      "market_cap": 12243185664,
+      "market_cap": 12233371648,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17073,7 +17164,7 @@
       "runup": -5.29,
       "ret1": 11.44,
       "ret3": 20.49,
-      "market_cap": 6860237312,
+      "market_cap": 6990539776,
       "currency": "USD",
       "surprise_pct": 5.09,
       "beat": true
@@ -17086,7 +17177,7 @@
       "runup": 0,
       "ret1": -9.04,
       "ret3": -7.23,
-      "market_cap": 122308472,
+      "market_cap": 113248584,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17099,7 +17190,7 @@
       "runup": 0,
       "ret1": -31.42,
       "ret3": -32.33,
-      "market_cap": 28976624,
+      "market_cap": 28459186,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17112,7 +17203,7 @@
       "runup": -6.26,
       "ret1": 4.13,
       "ret3": 25.19,
-      "market_cap": 1735818240,
+      "market_cap": 1702137984,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17125,7 +17216,7 @@
       "runup": -8.99,
       "ret1": -16.32,
       "ret3": 35.83,
-      "market_cap": 149374896,
+      "market_cap": 153381136,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17138,7 +17229,7 @@
       "runup": 1.51,
       "ret1": -43.36,
       "ret3": -45.93,
-      "market_cap": 9083306,
+      "market_cap": 9115352,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17151,7 +17242,7 @@
       "runup": -1.03,
       "ret1": -12.77,
       "ret3": -9.87,
-      "market_cap": 71927136256,
+      "market_cap": 71107747840,
       "currency": "USD",
       "surprise_pct": 18.17,
       "beat": true
@@ -17164,7 +17255,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": -0.83,
-      "market_cap": 1357766,
+      "market_cap": 1310594,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17177,7 +17268,7 @@
       "runup": -1.7,
       "ret1": -7.07,
       "ret3": -3.27,
-      "market_cap": 51413438464,
+      "market_cap": 53487919104,
       "currency": "USD",
       "surprise_pct": 6.79,
       "beat": true
@@ -17190,7 +17281,7 @@
       "runup": -24.88,
       "ret1": -3.51,
       "ret3": 1.54,
-      "market_cap": 1025119936,
+      "market_cap": 1007228992,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17203,7 +17294,7 @@
       "runup": -9.5,
       "ret1": -0.66,
       "ret3": 6,
-      "market_cap": 3991450624,
+      "market_cap": 3939703296,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17216,7 +17307,7 @@
       "runup": -0.87,
       "ret1": 0.1,
       "ret3": 5.01,
-      "market_cap": 612714560,
+      "market_cap": 605535552,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17229,7 +17320,7 @@
       "runup": -1.58,
       "ret1": -4.81,
       "ret3": -4.81,
-      "market_cap": 54621308,
+      "market_cap": 51285720,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17242,7 +17333,7 @@
       "runup": -5,
       "ret1": 1.27,
       "ret3": -4.44,
-      "market_cap": 3275661824,
+      "market_cap": 3146400768,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17255,7 +17346,7 @@
       "runup": 6.15,
       "ret1": -3.62,
       "ret3": 0.84,
-      "market_cap": 193054320,
+      "market_cap": 180660208,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17268,7 +17359,7 @@
       "runup": -2.37,
       "ret1": -0.99,
       "ret3": 4.13,
-      "market_cap": 634949504,
+      "market_cap": 629864320,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17281,7 +17372,7 @@
       "runup": -11.39,
       "ret1": -4.85,
       "ret3": -4.3,
-      "market_cap": 69530771456,
+      "market_cap": 68557684736,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17294,7 +17385,7 @@
       "runup": 0.13,
       "ret1": -1.99,
       "ret3": -3.59,
-      "market_cap": 66077448,
+      "market_cap": 65499512,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17307,7 +17398,7 @@
       "runup": 11.04,
       "ret1": -2.7,
       "ret3": 1.42,
-      "market_cap": 124476014592,
+      "market_cap": 123166498816,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17320,7 +17411,7 @@
       "runup": -3.67,
       "ret1": 0,
       "ret3": 1.52,
-      "market_cap": 9703872,
+      "market_cap": 9729680,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17333,7 +17424,7 @@
       "runup": -0.66,
       "ret1": -1.34,
       "ret3": 0.33,
-      "market_cap": 143589328,
+      "market_cap": 142625648,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17346,7 +17437,7 @@
       "runup": -1.89,
       "ret1": 0.24,
       "ret3": 3.99,
-      "market_cap": 3207045376,
+      "market_cap": 3199315456,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17359,7 +17450,7 @@
       "runup": 1.12,
       "ret1": -11.07,
       "ret3": -5.9,
-      "market_cap": 3741727,
+      "market_cap": 3283628,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17372,7 +17463,7 @@
       "runup": 0.5,
       "ret1": -2.24,
       "ret3": -1.75,
-      "market_cap": 870459136,
+      "market_cap": 881533632,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17385,7 +17476,7 @@
       "runup": -7.44,
       "ret1": -4.08,
       "ret3": -2.76,
-      "market_cap": 4016464640,
+      "market_cap": 4110098176,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17398,7 +17489,7 @@
       "runup": -3.41,
       "ret1": -2.92,
       "ret3": 2.87,
-      "market_cap": 61226229760,
+      "market_cap": 62969102336,
       "currency": "USD",
       "surprise_pct": 2.21,
       "beat": true
@@ -17437,7 +17528,7 @@
       "runup": -9.31,
       "ret1": -31.84,
       "ret3": -32.37,
-      "market_cap": 47140252,
+      "market_cap": 45176076,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17450,7 +17541,7 @@
       "runup": -17.11,
       "ret1": 0.65,
       "ret3": -1.61,
-      "market_cap": 16030725,
+      "market_cap": 17620360,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17463,7 +17554,7 @@
       "runup": -1.82,
       "ret1": -1.78,
       "ret3": 4.14,
-      "market_cap": 1239750912,
+      "market_cap": 1281929472,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17489,7 +17580,7 @@
       "runup": -8.42,
       "ret1": -11,
       "ret3": -5.99,
-      "market_cap": 250006,
+      "market_cap": 223698,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17502,7 +17593,7 @@
       "runup": 10.4,
       "ret1": -1.6,
       "ret3": 2.63,
-      "market_cap": 4623188480,
+      "market_cap": 4634551296,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17515,7 +17606,7 @@
       "runup": -0.61,
       "ret1": -0.12,
       "ret3": -1.1,
-      "market_cap": 17358544896,
+      "market_cap": 17426927616,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17528,7 +17619,7 @@
       "runup": -1.04,
       "ret1": 1.52,
       "ret3": 4.97,
-      "market_cap": 953067044864,
+      "market_cap": 945702895616,
       "currency": "USD",
       "surprise_pct": 2.16,
       "beat": true
@@ -17541,7 +17632,7 @@
       "runup": -15.16,
       "ret1": -4.51,
       "ret3": -3.08,
-      "market_cap": 20645971968,
+      "market_cap": 21341351936,
       "currency": "USD",
       "surprise_pct": 7.59,
       "beat": true
@@ -17554,7 +17645,7 @@
       "runup": 8.11,
       "ret1": -2.65,
       "ret3": -1.55,
-      "market_cap": 9747733504,
+      "market_cap": 9590849536,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17580,7 +17671,7 @@
       "runup": 0.17,
       "ret1": -1.67,
       "ret3": -0.08,
-      "market_cap": 343468896,
+      "market_cap": 345924448,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17606,7 +17697,7 @@
       "runup": -3.93,
       "ret1": -8.64,
       "ret3": -17.27,
-      "market_cap": 5040461,
+      "market_cap": 5068464,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17619,7 +17710,7 @@
       "runup": -0.51,
       "ret1": 6.44,
       "ret3": -3.39,
-      "market_cap": 28146580,
+      "market_cap": 28116826,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17632,7 +17723,7 @@
       "runup": 0.98,
       "ret1": -14.52,
       "ret3": -21.77,
-      "market_cap": 11090530,
+      "market_cap": 11490927,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17645,7 +17736,7 @@
       "runup": 5.66,
       "ret1": -1.96,
       "ret3": 3.29,
-      "market_cap": 3352945152,
+      "market_cap": 3431802112,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17658,7 +17749,7 @@
       "runup": 1.89,
       "ret1": 0.93,
       "ret3": 17.59,
-      "market_cap": 1363985024,
+      "market_cap": 1423153280,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17671,7 +17762,7 @@
       "runup": 24.07,
       "ret1": 10.61,
       "ret3": 11.42,
-      "market_cap": 2077523072,
+      "market_cap": 2069376000,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17684,7 +17775,7 @@
       "runup": 0,
       "ret1": -14.55,
       "ret3": -16.82,
-      "market_cap": 34133208,
+      "market_cap": 34732036,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17697,7 +17788,7 @@
       "runup": -0.66,
       "ret1": -4,
       "ret3": -4,
-      "market_cap": 28204454,
+      "market_cap": 27990782,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17723,7 +17814,7 @@
       "runup": -0.83,
       "ret1": 5.52,
       "ret3": 8.63,
-      "market_cap": 6419984896,
+      "market_cap": 6317522944,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17736,7 +17827,7 @@
       "runup": 12.38,
       "ret1": 0,
       "ret3": 6.78,
-      "market_cap": 378209184,
+      "market_cap": 384798208,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17775,7 +17866,7 @@
       "runup": -7.11,
       "ret1": -17.86,
       "ret3": -26.02,
-      "market_cap": 65735752,
+      "market_cap": 51265620,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17788,7 +17879,7 @@
       "runup": -4.66,
       "ret1": -1.38,
       "ret3": -19.27,
-      "market_cap": 9989422,
+      "market_cap": 7459180,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17801,7 +17892,7 @@
       "runup": -3.57,
       "ret1": 7.41,
       "ret3": 1.85,
-      "market_cap": 7153251,
+      "market_cap": 7002382,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17814,7 +17905,7 @@
       "runup": -4.47,
       "ret1": -7.7,
       "ret3": -8.36,
-      "market_cap": 6135848448,
+      "market_cap": 6334050304,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17827,7 +17918,7 @@
       "runup": -3.43,
       "ret1": -0.25,
       "ret3": -3.11,
-      "market_cap": 4291136768,
+      "market_cap": 4247235072,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17840,7 +17931,7 @@
       "runup": -2.25,
       "ret1": -7.71,
       "ret3": -5.04,
-      "market_cap": 3100985088,
+      "market_cap": 3226943744,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17853,7 +17944,7 @@
       "runup": 24.1,
       "ret1": -3.2,
       "ret3": -16.02,
-      "market_cap": 6933526,
+      "market_cap": 6561559,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17866,7 +17957,7 @@
       "runup": 0,
       "ret1": -5.26,
       "ret3": -5.26,
-      "market_cap": 16452891,
+      "market_cap": 14819270,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17879,7 +17970,7 @@
       "runup": 9.53,
       "ret1": -4.83,
       "ret3": -4.71,
-      "market_cap": 1704136960,
+      "market_cap": 1706748160,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17892,7 +17983,7 @@
       "runup": -40.82,
       "ret1": -8.76,
       "ret3": -9.12,
-      "market_cap": 583944896,
+      "market_cap": 522477056,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17905,7 +17996,7 @@
       "runup": -0.38,
       "ret1": -5.71,
       "ret3": -1.71,
-      "market_cap": 3941353728,
+      "market_cap": 3935641344,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17918,7 +18009,7 @@
       "runup": 2.27,
       "ret1": -8.08,
       "ret3": -8.14,
-      "market_cap": 2938691328,
+      "market_cap": 3141761024,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17931,7 +18022,7 @@
       "runup": -22.89,
       "ret1": 15.51,
       "ret3": 18.95,
-      "market_cap": 571455360,
+      "market_cap": 593368320,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -17944,7 +18035,7 @@
       "runup": 1.05,
       "ret1": -1.63,
       "ret3": 1.51,
-      "market_cap": 121601531904,
+      "market_cap": 120911437824,
       "currency": "USD",
       "surprise_pct": 7.63,
       "beat": true
@@ -17970,7 +18061,7 @@
       "runup": -0.92,
       "ret1": 4.37,
       "ret3": 13.35,
-      "market_cap": 450994848,
+      "market_cap": 440239808,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18009,7 +18100,7 @@
       "runup": 1.39,
       "ret1": -3.46,
       "ret3": -0.14,
-      "market_cap": 5249210880,
+      "market_cap": 5205458944,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18022,7 +18113,7 @@
       "runup": -5.99,
       "ret1": -6.1,
       "ret3": -13.26,
-      "market_cap": 752823616,
+      "market_cap": 786486400,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18035,7 +18126,7 @@
       "runup": -1.03,
       "ret1": 4.73,
       "ret3": 0.27,
-      "market_cap": 36235476992,
+      "market_cap": 40541974528,
       "currency": "USD",
       "surprise_pct": 10.85,
       "beat": true
@@ -18048,7 +18139,7 @@
       "runup": 9.9,
       "ret1": 6.42,
       "ret3": 3.97,
-      "market_cap": 360944467968,
+      "market_cap": 373776646144,
       "currency": "USD",
       "surprise_pct": 8.21,
       "beat": true
@@ -18061,7 +18152,7 @@
       "runup": -1.12,
       "ret1": -8.48,
       "ret3": -10.37,
-      "market_cap": 215237296,
+      "market_cap": 213789504,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18074,7 +18165,7 @@
       "runup": -7.27,
       "ret1": -4.86,
       "ret3": -8.92,
-      "market_cap": 1205515648,
+      "market_cap": 1179403520,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18087,7 +18178,7 @@
       "runup": -36.62,
       "ret1": -0.39,
       "ret3": -5.6,
-      "market_cap": 160992512,
+      "market_cap": 160797360,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18100,7 +18191,7 @@
       "runup": -2.57,
       "ret1": -21.01,
       "ret3": -19.87,
-      "market_cap": 108627648,
+      "market_cap": 109767104,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18113,7 +18204,7 @@
       "runup": 21.74,
       "ret1": -6.34,
       "ret3": -19.22,
-      "market_cap": 88945472,
+      "market_cap": 86188160,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18126,7 +18217,7 @@
       "runup": -1.88,
       "ret1": -3.56,
       "ret3": 1.28,
-      "market_cap": 3000445440,
+      "market_cap": 3093302272,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18139,7 +18230,7 @@
       "runup": -1.97,
       "ret1": -26.71,
       "ret3": -26.64,
-      "market_cap": 4155094016,
+      "market_cap": 4223170560,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18152,7 +18243,7 @@
       "runup": -10.23,
       "ret1": 1.95,
       "ret3": -4.56,
-      "market_cap": 25317992,
+      "market_cap": 24094446,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18165,7 +18256,7 @@
       "runup": 4.01,
       "ret1": 0.92,
       "ret3": 1.36,
-      "market_cap": 71809433600,
+      "market_cap": 73511739392,
       "currency": "USD",
       "surprise_pct": 27.23,
       "beat": true
@@ -18178,7 +18269,7 @@
       "runup": 8.05,
       "ret1": -0.63,
       "ret3": -0.75,
-      "market_cap": 149120761856,
+      "market_cap": 152983093248,
       "currency": "USD",
       "surprise_pct": -0.07,
       "beat": false
@@ -18204,7 +18295,7 @@
       "runup": 1.66,
       "ret1": -7.75,
       "ret3": -8.91,
-      "market_cap": 6666270208,
+      "market_cap": 6724200448,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18217,7 +18308,7 @@
       "runup": 0.82,
       "ret1": -8.48,
       "ret3": -12.93,
-      "market_cap": 1306943488,
+      "market_cap": 1339451776,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18230,7 +18321,7 @@
       "runup": -0.1,
       "ret1": -1.55,
       "ret3": -0.52,
-      "market_cap": 101915424,
+      "market_cap": 101244928,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18243,7 +18334,7 @@
       "runup": 0,
       "ret1": 2.25,
       "ret3": 6.74,
-      "market_cap": 9633415,
+      "market_cap": 8532453,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18256,7 +18347,7 @@
       "runup": 3.01,
       "ret1": 5.22,
       "ret3": 9.41,
-      "market_cap": 20694798336,
+      "market_cap": 20730386432,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18269,7 +18360,7 @@
       "runup": 0.77,
       "ret1": -1,
       "ret3": 0.07,
-      "market_cap": 3883693568,
+      "market_cap": 3953670144,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18282,7 +18373,7 @@
       "runup": -2.76,
       "ret1": 4.26,
       "ret3": 1.42,
-      "market_cap": 352162720,
+      "market_cap": 356879200,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18295,7 +18386,7 @@
       "runup": -5.1,
       "ret1": 5.37,
       "ret3": 15.77,
-      "market_cap": 19546050,
+      "market_cap": 20735812,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18308,7 +18399,7 @@
       "runup": -4.71,
       "ret1": -1.22,
       "ret3": -18.14,
-      "market_cap": 65794516,
+      "market_cap": 68934088,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18321,7 +18412,7 @@
       "runup": -5.1,
       "ret1": -10.29,
       "ret3": -14.59,
-      "market_cap": 16757024,
+      "market_cap": 16179196,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18334,7 +18425,7 @@
       "runup": 10.51,
       "ret1": 0.26,
       "ret3": -9.51,
-      "market_cap": 1687523,
+      "market_cap": 1591624,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18347,7 +18438,7 @@
       "runup": -5.34,
       "ret1": -15.56,
       "ret3": -20.39,
-      "market_cap": 70061776,
+      "market_cap": 69741736,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18373,7 +18464,7 @@
       "runup": -1.47,
       "ret1": -2.99,
       "ret3": -20.42,
-      "market_cap": 2119673728,
+      "market_cap": 2136813824,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18399,7 +18490,7 @@
       "runup": 3.92,
       "ret1": 2.35,
       "ret3": -6.51,
-      "market_cap": 16849564672,
+      "market_cap": 17111385088,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18425,7 +18516,7 @@
       "runup": 3.02,
       "ret1": -12.37,
       "ret3": -23.27,
-      "market_cap": 253272624,
+      "market_cap": 256975440,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18451,7 +18542,7 @@
       "runup": -1.27,
       "ret1": -1.79,
       "ret3": -8.1,
-      "market_cap": 3848850432,
+      "market_cap": 3830880768,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18464,7 +18555,7 @@
       "runup": 3.47,
       "ret1": -5.39,
       "ret3": -8.14,
-      "market_cap": 11192818,
+      "market_cap": 10523682,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18477,7 +18568,7 @@
       "runup": -18.8,
       "ret1": -1.15,
       "ret3": 41.22,
-      "market_cap": 28111372,
+      "market_cap": 18314984,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18503,7 +18594,7 @@
       "runup": 2.07,
       "ret1": -6.08,
       "ret3": 1.69,
-      "market_cap": 1805221,
+      "market_cap": 1328750,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18516,7 +18607,7 @@
       "runup": -1.48,
       "ret1": 4.63,
       "ret3": 0.89,
-      "market_cap": 221565616128,
+      "market_cap": 215621664768,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18529,7 +18620,7 @@
       "runup": -3.83,
       "ret1": -3.49,
       "ret3": -5.93,
-      "market_cap": 4897940992,
+      "market_cap": 4861410304,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18542,7 +18633,7 @@
       "runup": 0,
       "ret1": -2.48,
       "ret3": -24.15,
-      "market_cap": 89959888,
+      "market_cap": 87592528,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18555,7 +18646,7 @@
       "runup": -6.44,
       "ret1": -8.51,
       "ret3": -7.43,
-      "market_cap": 35644584,
+      "market_cap": 35577328,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18568,7 +18659,7 @@
       "runup": 12.57,
       "ret1": 3.25,
       "ret3": 4.23,
-      "market_cap": 1778652928,
+      "market_cap": 1794509312,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18581,7 +18672,7 @@
       "runup": -4.65,
       "ret1": -3.4,
       "ret3": -5.99,
-      "market_cap": 409494304,
+      "market_cap": 420500704,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18594,7 +18685,7 @@
       "runup": 2.37,
       "ret1": -1.57,
       "ret3": -7.87,
-      "market_cap": 276330176,
+      "market_cap": 285769376,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18620,7 +18711,7 @@
       "runup": -7.04,
       "ret1": -2.04,
       "ret3": -19.51,
-      "market_cap": 144616640,
+      "market_cap": 134935184,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18633,7 +18724,7 @@
       "runup": -2.58,
       "ret1": 0.41,
       "ret3": 1.41,
-      "market_cap": 2939900160,
+      "market_cap": 2916669952,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18646,7 +18737,7 @@
       "runup": 4.79,
       "ret1": 2.42,
       "ret3": -2.21,
-      "market_cap": 4230584576,
+      "market_cap": 4258470912,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18659,7 +18750,7 @@
       "runup": -1.46,
       "ret1": -3.34,
       "ret3": -9.75,
-      "market_cap": 390408224,
+      "market_cap": 385211808,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18672,7 +18763,7 @@
       "runup": -6.25,
       "ret1": 6.67,
       "ret3": -13.33,
-      "market_cap": 32777868,
+      "market_cap": 31214536,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18698,7 +18789,7 @@
       "runup": -4.64,
       "ret1": 6.37,
       "ret3": 3,
-      "market_cap": 5585675,
+      "market_cap": 5349916,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18711,7 +18802,7 @@
       "runup": -2.45,
       "ret1": -0.4,
       "ret3": 0.01,
-      "market_cap": 329630515200,
+      "market_cap": 327834370048,
       "currency": "USD",
       "surprise_pct": 0.57,
       "beat": true
@@ -18724,7 +18815,7 @@
       "runup": -0.96,
       "ret1": 5.83,
       "ret3": -2.91,
-      "market_cap": 440042528,
+      "market_cap": 437820096,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18737,7 +18828,7 @@
       "runup": -2.45,
       "ret1": 12.35,
       "ret3": 4.28,
-      "market_cap": 502944800,
+      "market_cap": 493393600,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18750,7 +18841,7 @@
       "runup": 1.45,
       "ret1": -28.57,
       "ret3": -37.14,
-      "market_cap": 7675019,
+      "market_cap": 7835287,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18763,7 +18854,7 @@
       "runup": 4.7,
       "ret1": 1.26,
       "ret3": -15.84,
-      "market_cap": 5591147008,
+      "market_cap": 5678627840,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18776,7 +18867,7 @@
       "runup": -5.18,
       "ret1": 3.39,
       "ret3": -7.34,
-      "market_cap": 69712040,
+      "market_cap": 69866960,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18789,7 +18880,7 @@
       "runup": -6.17,
       "ret1": -9.86,
       "ret3": -32.88,
-      "market_cap": 4114623,
+      "market_cap": 3892211,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18802,7 +18893,7 @@
       "runup": 11.16,
       "ret1": -1.84,
       "ret3": -13.47,
-      "market_cap": 1504567168,
+      "market_cap": 1592577920,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18815,7 +18906,7 @@
       "runup": -5.22,
       "ret1": 3.63,
       "ret3": -1.95,
-      "market_cap": 907093184,
+      "market_cap": 908651072,
       "currency": "USD",
       "surprise_pct": 11.19,
       "beat": true
@@ -18828,7 +18919,7 @@
       "runup": -2.44,
       "ret1": 13.95,
       "ret3": 4.3,
-      "market_cap": 1974435584,
+      "market_cap": 2070198784,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18854,7 +18945,7 @@
       "runup": 0,
       "ret1": -3.36,
       "ret3": -10.92,
-      "market_cap": 216072416,
+      "market_cap": 220037040,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18867,7 +18958,7 @@
       "runup": -0.44,
       "ret1": -2.89,
       "ret3": -19.25,
-      "market_cap": 2861280002048,
+      "market_cap": 2958719975424,
       "currency": "USD",
       "surprise_pct": 8.28,
       "beat": true
@@ -18880,7 +18971,7 @@
       "runup": -2.16,
       "ret1": 1.1,
       "ret3": -0.42,
-      "market_cap": 974225920,
+      "market_cap": 959251328,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18893,7 +18984,7 @@
       "runup": 16.48,
       "ret1": 7.45,
       "ret3": -10.19,
-      "market_cap": 126900432,
+      "market_cap": 130284440,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18906,7 +18997,7 @@
       "runup": -7.99,
       "ret1": -1.62,
       "ret3": -9.24,
-      "market_cap": 1181658496,
+      "market_cap": 1182528000,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18919,7 +19010,7 @@
       "runup": 11.43,
       "ret1": -17.95,
       "ret3": -35.9,
-      "market_cap": 1831740,
+      "market_cap": 1897689,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18945,7 +19036,7 @@
       "runup": 3.01,
       "ret1": -2.19,
       "ret3": -7.3,
-      "market_cap": 4565356,
+      "market_cap": 4930585,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -18997,7 +19088,7 @@
       "runup": 1.79,
       "ret1": 8.77,
       "ret3": -1.75,
-      "market_cap": 17543176,
+      "market_cap": 18561040,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -19010,7 +19101,7 @@
       "runup": 13.04,
       "ret1": -6.33,
       "ret3": -12.44,
-      "market_cap": 656126144,
+      "market_cap": 658815168,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -19023,7 +19114,7 @@
       "runup": -2.09,
       "ret1": 0.48,
       "ret3": -1.52,
-      "market_cap": 4650808320,
+      "market_cap": 4619475968,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -19049,7 +19140,7 @@
       "runup": 6.64,
       "ret1": -1.27,
       "ret3": -5.91,
-      "market_cap": 17373296640,
+      "market_cap": 16851771392,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -19062,7 +19153,7 @@
       "runup": 1.69,
       "ret1": -1.66,
       "ret3": -17.43,
-      "market_cap": 6865003,
+      "market_cap": 6269172,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -19075,7 +19166,7 @@
       "runup": 4.55,
       "ret1": -23.91,
       "ret3": -23.91,
-      "market_cap": 7318751,
+      "market_cap": 7717956,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -19088,7 +19179,7 @@
       "runup": 4.43,
       "ret1": 6.46,
       "ret3": -0.28,
-      "market_cap": 41277984768,
+      "market_cap": 42083192832,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -19101,7 +19192,7 @@
       "runup": 6.38,
       "ret1": -6.22,
       "ret3": -30,
-      "market_cap": 38166000,
+      "market_cap": 31585656,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -19114,7 +19205,7 @@
       "runup": -6.88,
       "ret1": -13.04,
       "ret3": -17.39,
-      "market_cap": 21920,
+      "market_cap": 28058,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -19140,1671 +19231,7 @@
       "runup": -1.7,
       "ret1": -0.58,
       "ret3": -4.05,
-      "market_cap": 9859468,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ACM",
-      "company": "ACM",
-      "earnings_date": "2026-11-16",
-      "runup": 2.84,
-      "ret1": 11.08,
-      "ret3": 10.77,
-      "market_cap": 10460664832,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ACRG",
-      "company": "ACRG",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 81631888,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ACRV",
-      "company": "ACRV",
-      "earnings_date": "2026-11-16",
-      "runup": 0.69,
-      "ret1": -2.05,
-      "ret3": -4.11,
-      "market_cap": 15516864,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ADGM",
-      "company": "ADGM",
-      "earnings_date": "2026-11-16",
-      "runup": -16.58,
-      "ret1": 2.48,
-      "ret3": 3.11,
-      "market_cap": 1278430,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ADNH",
-      "company": "ADNH",
-      "earnings_date": "2026-11-16",
-      "runup": -66.67,
-      "ret1": 200,
-      "ret3": 400,
-      "market_cap": 2273,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "AEON",
-      "company": "AEON",
-      "earnings_date": "2026-11-16",
-      "runup": -7.84,
-      "ret1": -19.86,
-      "ret3": -5.67,
-      "market_cap": 11398483,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "AIB",
-      "company": "AIB",
-      "earnings_date": "2026-11-16",
-      "runup": -9.21,
-      "ret1": -1.45,
-      "ret3": -8.7,
-      "market_cap": 25589456,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "AIDX",
-      "company": "AIDX",
-      "earnings_date": "2026-11-16",
-      "runup": -5,
-      "ret1": 0,
-      "ret3": -5.26,
-      "market_cap": 2359079,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "AIMD",
-      "company": "AIMD",
-      "earnings_date": "2026-11-16",
-      "runup": -7.32,
-      "ret1": 7.89,
-      "ret3": -2.63,
-      "market_cap": 5499427,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "AIRJ",
-      "company": "AIRJ",
-      "earnings_date": "2026-11-16",
-      "runup": -5.12,
-      "ret1": -14.22,
-      "ret3": -18.63,
-      "market_cap": 102410696,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ALXO",
-      "company": "ALXO",
-      "earnings_date": "2026-11-16",
-      "runup": -3.85,
-      "ret1": 0.5,
-      "ret3": 2,
-      "market_cap": 185246016,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "AMCI",
-      "company": "AMCI",
-      "earnings_date": "2026-11-16",
-      "runup": -5.38,
-      "ret1": 20.45,
-      "ret3": -9.09,
-      "market_cap": 22482560,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "AMOD",
-      "company": "AMOD",
-      "earnings_date": "2026-11-16",
-      "runup": -5.16,
-      "ret1": 0.47,
-      "ret3": -13.37,
-      "market_cap": 2901774,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "API",
-      "company": "API",
-      "earnings_date": "2026-11-16",
-      "runup": 1.26,
-      "ret1": -10.35,
-      "ret3": -21.2,
-      "market_cap": 298037984,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "APMD",
-      "company": "APMD",
-      "earnings_date": "2026-11-16",
-      "runup": -3.78,
-      "ret1": 9.34,
-      "ret3": 5.96,
-      "market_cap": 719796224,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "APVO",
-      "company": "APVO",
-      "earnings_date": "2026-11-16",
-      "runup": -7.58,
-      "ret1": -16.03,
-      "ret3": -24.59,
-      "market_cap": 1001588,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "AQMS",
-      "company": "AQMS",
-      "earnings_date": "2026-11-16",
-      "runup": -19.47,
-      "ret1": -4.27,
-      "ret3": -7.58,
-      "market_cap": 3676553,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ARMK",
-      "company": "ARMK",
-      "earnings_date": "2026-11-16",
-      "runup": 2.65,
-      "ret1": 2.19,
-      "ret3": -0.49,
-      "market_cap": 15165433856,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ASPI",
-      "company": "ASPI",
-      "earnings_date": "2026-11-16",
-      "runup": -11.49,
-      "ret1": -11.04,
-      "ret3": -26.3,
-      "market_cap": 430103040,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ATNM",
-      "company": "ATNM",
-      "earnings_date": "2026-11-16",
-      "runup": -9.15,
-      "ret1": -9.4,
-      "ret3": -28.19,
-      "market_cap": 24838736,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ATO",
-      "company": "ATO",
-      "earnings_date": "2026-11-16",
-      "runup": -0.08,
-      "ret1": -2.41,
-      "ret3": -4.24,
-      "market_cap": 27701788672,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ATPC",
-      "company": "ATPC",
-      "earnings_date": "2026-11-16",
-      "runup": -3.15,
-      "ret1": -4.07,
-      "ret3": 12.2,
-      "market_cap": 1550970,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "AYTU",
-      "company": "AYTU",
-      "earnings_date": "2026-11-16",
-      "runup": 2.25,
-      "ret1": 46.15,
-      "ret3": 46.15,
-      "market_cap": 29344162,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BAER",
-      "company": "BAER",
-      "earnings_date": "2026-11-16",
-      "runup": -6.25,
-      "ret1": -20.83,
-      "ret3": 30,
-      "market_cap": 12223370,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BALY",
-      "company": "BALY",
-      "earnings_date": "2026-11-16",
-      "runup": -2.7,
-      "ret1": -11.74,
-      "ret3": -8.5,
-      "market_cap": 295339904,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BCAB",
-      "company": "BCAB",
-      "earnings_date": "2026-11-16",
-      "runup": 27.56,
-      "ret1": -9.55,
-      "ret3": -35.18,
-      "market_cap": 2215913,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BCLI",
-      "company": "BCLI",
-      "earnings_date": "2026-11-16",
-      "runup": -4.04,
-      "ret1": -7.37,
-      "ret3": -11.58,
-      "market_cap": 9553783,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BDCO",
-      "company": "BDCO",
-      "earnings_date": "2026-11-16",
-      "runup": 2.12,
-      "ret1": -5.97,
-      "ret3": -12.73,
-      "market_cap": 105199880,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BENF",
-      "company": "BENF",
-      "earnings_date": "2026-11-16",
-      "runup": -0.64,
-      "ret1": -10.24,
-      "ret3": -23.68,
-      "market_cap": 11026577,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BESS",
-      "company": "BESS",
-      "earnings_date": "2026-11-16",
-      "runup": -7.07,
-      "ret1": -6.16,
-      "ret3": -13.77,
-      "market_cap": 15165024,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BICX",
-      "company": "BICX",
-      "earnings_date": "2026-11-16",
-      "runup": -0.95,
-      "ret1": 8.13,
-      "ret3": -3.83,
-      "market_cap": 7139851,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BIDU",
-      "company": "BIDU",
-      "earnings_date": "2026-11-16",
-      "runup": -5.37,
-      "ret1": -3.77,
-      "ret3": -10.22,
-      "market_cap": 21171068928,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BLGO",
-      "company": "BLGO",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 17260634,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BLPG",
-      "company": "BLPG",
-      "earnings_date": "2026-11-16",
-      "runup": 37.21,
-      "ret1": -36.61,
-      "ret3": -30.51,
-      "market_cap": 330005,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BNKK",
-      "company": "BNKK",
-      "earnings_date": "2026-11-16",
-      "runup": -11.17,
-      "ret1": -11.84,
-      "ret3": -41.8,
-      "market_cap": 7038986,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BOF",
-      "company": "BOF",
-      "earnings_date": "2026-11-16",
-      "runup": 0.99,
-      "ret1": -18.54,
-      "ret3": -11.22,
-      "market_cap": 33489714,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BRFH",
-      "company": "BRFH",
-      "earnings_date": "2026-11-16",
-      "runup": 8.7,
-      "ret1": 30,
-      "ret3": 50,
-      "market_cap": 7603970,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BTOC",
-      "company": "BTOC",
-      "earnings_date": "2026-11-16",
-      "runup": -4.05,
-      "ret1": 0.6,
-      "ret3": 16.87,
-      "market_cap": 4288741,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BUDZ",
-      "company": "BUDZ",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 3386545,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BXBL",
-      "company": "BXBL",
-      "earnings_date": "2026-11-16",
-      "runup": -10.06,
-      "ret1": 7.24,
-      "ret3": -21.71,
-      "market_cap": 161237376,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BXDC",
-      "company": "BXDC",
-      "earnings_date": "2026-11-16",
-      "runup": 0.3,
-      "ret1": -0.96,
-      "ret3": -2.21,
-      "market_cap": 1484151424,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "BYNO",
-      "company": "BYNO",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": -0.08,
-      "ret3": -0.08,
-      "market_cap": 83280624,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CAST",
-      "company": "CAST",
-      "earnings_date": "2026-11-16",
-      "runup": -1.89,
-      "ret1": -1.92,
-      "ret3": -6.73,
-      "market_cap": 34611736,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CBDY",
-      "company": "CBDY",
-      "earnings_date": "2026-11-16",
-      "runup": -11.11,
-      "ret1": 12.5,
-      "ret3": 12.5,
-      "market_cap": 555323,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CBRRF",
-      "company": "CBRRF",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 63319608,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CDT",
-      "company": "CDT",
-      "earnings_date": "2026-11-16",
-      "runup": -5.75,
-      "ret1": -4.51,
-      "ret3": -29.18,
-      "market_cap": 76005,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CDZI",
-      "company": "CDZI",
-      "earnings_date": "2026-11-16",
-      "runup": 1.58,
-      "ret1": 2.8,
-      "ret3": 12.15,
-      "market_cap": 252992208,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CEPF",
-      "company": "CEPF",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": -0.1,
-      "ret3": -0.1,
-      "market_cap": 593217024,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CEPL",
-      "company": "CEPL",
-      "earnings_date": "2026-11-16",
-      "runup": -1.13,
-      "ret1": -3.8,
-      "ret3": -9.89,
-      "market_cap": 65846756,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CEPO",
-      "company": "CEPO",
-      "earnings_date": "2026-11-16",
-      "runup": -0.09,
-      "ret1": 0.09,
-      "ret3": 0.28,
-      "market_cap": 276675008,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CEPV",
-      "company": "CEPV",
-      "earnings_date": "2026-11-16",
-      "runup": 0.2,
-      "ret1": -0.39,
-      "ret3": -0.49,
-      "market_cap": 325847488,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CHAI",
-      "company": "CHAI",
-      "earnings_date": "2026-11-16",
-      "runup": -5.65,
-      "ret1": -4.79,
-      "ret3": -15.57,
-      "market_cap": 1702999,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CHGA",
-      "company": "CHGA",
-      "earnings_date": "2026-11-16",
-      "runup": -16.42,
-      "ret1": -4.85,
-      "ret3": -10.72,
-      "market_cap": 1801395,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CISS",
-      "company": "CISS",
-      "earnings_date": "2026-11-16",
-      "runup": -4.44,
-      "ret1": 0.58,
-      "ret3": -31.4,
-      "market_cap": 1455230,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CLIR",
-      "company": "CLIR",
-      "earnings_date": "2026-11-16",
-      "runup": -6.96,
-      "ret1": -7.48,
-      "ret3": -6.54,
-      "market_cap": 11641390,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CMCT",
-      "company": "CMCT",
-      "earnings_date": "2026-11-16",
-      "runup": 6.61,
-      "ret1": 2.07,
-      "ret3": 7.89,
-      "market_cap": 15849451,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CMRF",
-      "company": "CMRF",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 2.22,
-      "market_cap": 1050946624,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CNRD",
-      "company": "CNRD",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": -2.15,
-      "ret3": -2.08,
-      "market_cap": 131971712,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CNSP",
-      "company": "CNSP",
-      "earnings_date": "2026-11-16",
-      "runup": 20.42,
-      "ret1": 19.25,
-      "ret3": 12.5,
-      "market_cap": 5681441,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CNTB",
-      "company": "CNTB",
-      "earnings_date": "2026-11-16",
-      "runup": -5.02,
-      "ret1": -9.95,
-      "ret3": -2.33,
-      "market_cap": 29935464,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CNTN",
-      "company": "CNTN",
-      "earnings_date": "2026-11-16",
-      "runup": -4.09,
-      "ret1": -13.41,
-      "ret3": -25,
-      "market_cap": 99599272,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CNTY",
-      "company": "CNTY",
-      "earnings_date": "2026-11-16",
-      "runup": -35.42,
-      "ret1": -16.13,
-      "ret3": -29.03,
-      "market_cap": 14429008,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CRCW",
-      "company": "CRCW",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 3122779,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CREX",
-      "company": "CREX",
-      "earnings_date": "2026-11-16",
-      "runup": -12.87,
-      "ret1": 10.8,
-      "ret3": 3.98,
-      "market_cap": 23265590,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CSAI",
-      "company": "CSAI",
-      "earnings_date": "2026-11-16",
-      "runup": -8.45,
-      "ret1": -25.15,
-      "ret3": -51.31,
-      "market_cap": 462116,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CSTAF",
-      "company": "CSTAF",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 101744704,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CUB",
-      "company": "CUB",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 288314432,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CUE",
-      "company": "CUE",
-      "earnings_date": "2026-11-16",
-      "runup": -12.53,
-      "ret1": -79.93,
-      "ret3": -68.09,
-      "market_cap": 61860472,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CVKD",
-      "company": "CVKD",
-      "earnings_date": "2026-11-16",
-      "runup": -7.28,
-      "ret1": 34.29,
-      "ret3": 20.71,
-      "market_cap": 8512098,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CVU",
-      "company": "CVU",
-      "earnings_date": "2026-11-16",
-      "runup": -7.42,
-      "ret1": 12.97,
-      "ret3": 7.31,
-      "market_cap": 57641920,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CYAB",
-      "company": "CYAB",
-      "earnings_date": "2026-11-16",
-      "runup": 55.56,
-      "ret1": -28.57,
-      "ret3": -57.14,
-      "market_cap": 2132318,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "CYPH",
-      "company": "CYPH",
-      "earnings_date": "2026-11-16",
-      "runup": 2.94,
-      "ret1": -1.04,
-      "ret3": -10.65,
-      "market_cap": 136074976,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DARE",
-      "company": "DARE",
-      "earnings_date": "2026-11-16",
-      "runup": -11.11,
-      "ret1": -26.54,
-      "ret3": -22.6,
-      "market_cap": 7493921,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DLTI",
-      "company": "DLTI",
-      "earnings_date": "2026-11-16",
-      "runup": -5.98,
-      "ret1": -4.26,
-      "ret3": -44.68,
-      "market_cap": 26972676,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DMAA",
-      "company": "DMAA",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 265346656,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DMII",
-      "company": "DMII",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0.05,
-      "ret3": 0.1,
-      "market_cap": 656110016,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DPLS",
-      "company": "DPLS",
-      "earnings_date": "2026-11-16",
-      "runup": 14.58,
-      "ret1": 2,
-      "ret3": -21.82,
-      "market_cap": 931894,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DQWS",
-      "company": "DQWS",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 15310940,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DROR",
-      "company": "DROR",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 6350481,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DSAC",
-      "company": "DSAC",
-      "earnings_date": "2026-11-16",
-      "runup": 0.39,
-      "ret1": -0.98,
-      "ret3": -0.98,
-      "market_cap": 344605696,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DTGI",
-      "company": "DTGI",
-      "earnings_date": "2026-11-16",
-      "runup": -3.85,
-      "ret1": 0,
-      "ret3": -5.33,
-      "market_cap": 3559808,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DTST",
-      "company": "DTST",
-      "earnings_date": "2026-11-16",
-      "runup": -8.1,
-      "ret1": -2.3,
-      "ret3": -8.81,
-      "market_cap": 4843337,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DUOT",
-      "company": "DUOT",
-      "earnings_date": "2026-11-16",
-      "runup": -7.06,
-      "ret1": -27.41,
-      "ret3": -35.97,
-      "market_cap": 88794168,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DWSN",
-      "company": "DWSN",
-      "earnings_date": "2026-11-16",
-      "runup": -2.37,
-      "ret1": 12.73,
-      "ret3": -1.82,
-      "market_cap": 45744432,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DYNR",
-      "company": "DYNR",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 14711418,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "EDBL",
-      "company": "EDBL",
-      "earnings_date": "2026-11-16",
-      "runup": -17.74,
-      "ret1": -3.14,
-      "ret3": -0.78,
-      "market_cap": 892318,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ELA",
-      "company": "ELA",
-      "earnings_date": "2026-11-16",
-      "runup": -5.57,
-      "ret1": 19.41,
-      "ret3": 21.95,
-      "market_cap": 276310752,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ELOX",
-      "company": "ELOX",
-      "earnings_date": "2026-11-16",
-      "runup": -3.04,
-      "ret1": -7.92,
-      "ret3": -16.47,
-      "market_cap": 59768060,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ELWT",
-      "company": "ELWT",
-      "earnings_date": "2026-11-16",
-      "runup": -0.88,
-      "ret1": 3.9,
-      "ret3": 8.51,
-      "market_cap": 16086105,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "EMAT",
-      "company": "EMAT",
-      "earnings_date": "2026-11-16",
-      "runup": -25.8,
-      "ret1": 2.6,
-      "ret3": 1.88,
-      "market_cap": 412687648,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ENGS",
-      "company": "ENGS",
-      "earnings_date": "2026-11-16",
-      "runup": -16.21,
-      "ret1": 1.31,
-      "ret3": 16.72,
-      "market_cap": 10835307,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ENTA",
-      "company": "ENTA",
-      "earnings_date": "2026-11-16",
-      "runup": -2.91,
-      "ret1": -18.56,
-      "ret3": -25.21,
-      "market_cap": 275550816,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "EP",
-      "company": "EP",
-      "earnings_date": "2026-11-16",
-      "runup": -2.83,
-      "ret1": 14.58,
-      "ret3": 7.5,
-      "market_cap": 119499160,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ESGH",
-      "company": "ESGH",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 76.26,
-      "ret3": 76.26,
-      "market_cap": 52546160,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ESLA",
-      "company": "ESLA",
-      "earnings_date": "2026-11-16",
-      "runup": -26.07,
-      "ret1": -12.63,
-      "ret3": -10.53,
-      "market_cap": 23906534,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "EUBG",
-      "company": "EUBG",
-      "earnings_date": "2026-11-16",
-      "runup": -3.51,
-      "ret1": 0,
-      "ret3": -9.09,
-      "market_cap": 45336524,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "EVTL",
-      "company": "EVTL",
-      "earnings_date": "2026-11-16",
-      "runup": -9.35,
-      "ret1": -9.38,
-      "ret3": -10,
-      "market_cap": 46022108,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FBLG",
-      "company": "FBLG",
-      "earnings_date": "2026-11-16",
-      "runup": -2.59,
-      "ret1": -0.22,
-      "ret3": -8.08,
-      "market_cap": 629502,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FCRS",
-      "company": "FCRS",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0.1,
-      "ret3": 0,
-      "market_cap": 369976576,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FEAM",
-      "company": "FEAM",
-      "earnings_date": "2026-11-16",
-      "runup": -4.79,
-      "ret1": -3.77,
-      "ret3": -2.52,
-      "market_cap": 129547008,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FFAI",
-      "company": "FFAI",
-      "earnings_date": "2026-11-16",
-      "runup": 8.99,
-      "ret1": -26.7,
-      "ret3": -41.26,
-      "market_cap": 1123918,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FIRY",
-      "company": "FIRY",
-      "earnings_date": "2026-11-16",
-      "runup": -4.52,
-      "ret1": 11.29,
-      "ret3": 35.91,
-      "market_cap": 255582752,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FJET",
-      "company": "FJET",
-      "earnings_date": "2026-11-16",
-      "runup": -11.58,
-      "ret1": 0.37,
-      "ret3": -14.32,
-      "market_cap": 27168034,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FKWL",
-      "company": "FKWL",
-      "earnings_date": "2026-11-16",
-      "runup": -2.54,
-      "ret1": -25.52,
-      "ret3": -24.48,
-      "market_cap": 17087206,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FLZH",
-      "company": "FLZH",
-      "earnings_date": "2026-11-16",
-      "runup": -10.53,
-      "ret1": 0,
-      "ret3": -23.53,
-      "market_cap": 218373,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FOXO",
-      "company": "FOXO",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": -40.76,
-      "market_cap": 101477,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FOXX",
-      "company": "FOXX",
-      "earnings_date": "2026-11-16",
-      "runup": -6.5,
-      "ret1": -4.26,
-      "ret3": 11.29,
-      "market_cap": 15442397,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FRHC",
-      "company": "FRHC",
-      "earnings_date": "2026-11-16",
-      "runup": 2.26,
-      "ret1": -8.6,
-      "ret3": -3.27,
-      "market_cap": 12047621120,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FRTT",
-      "company": "FRTT",
-      "earnings_date": "2026-11-16",
-      "runup": -5,
-      "ret1": 78.95,
-      "ret3": 36.84,
-      "market_cap": 6204649,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FTFT",
-      "company": "FTFT",
-      "earnings_date": "2026-11-16",
-      "runup": -10.98,
-      "ret1": -5.21,
-      "ret3": -13.42,
-      "market_cap": 28328476,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "FTLF",
-      "company": "FTLF",
-      "earnings_date": "2026-11-16",
-      "runup": -19.46,
-      "ret1": 0,
-      "ret3": -1.9,
-      "market_cap": 57755092,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GALT",
-      "company": "GALT",
-      "earnings_date": "2026-11-16",
-      "runup": -0.98,
-      "ret1": -3.64,
-      "ret3": -6.95,
-      "market_cap": 267319040,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GAME",
-      "company": "GAME",
-      "earnings_date": "2026-11-16",
-      "runup": -18.1,
-      "ret1": -4.97,
-      "ret3": -8.56,
-      "market_cap": 34122520,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GEDC",
-      "company": "GEDC",
-      "earnings_date": "2026-11-16",
-      "runup": 51.52,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 12865270,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GELS",
-      "company": "GELS",
-      "earnings_date": "2026-11-16",
-      "runup": -5.53,
-      "ret1": -25.07,
-      "ret3": -21.73,
-      "market_cap": 2445487,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GETY",
-      "company": "GETY",
-      "earnings_date": "2026-11-16",
-      "runup": 6.25,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 8296225,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GFUZ",
-      "company": "GFUZ",
-      "earnings_date": "2026-11-16",
-      "runup": 1.84,
-      "ret1": 0.76,
-      "ret3": -11.43,
-      "market_cap": 304398368,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GIPR",
-      "company": "GIPR",
-      "earnings_date": "2026-11-16",
-      "runup": 17.12,
-      "ret1": 8.85,
-      "ret3": -16.54,
-      "market_cap": 1280344,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GLBS",
-      "company": "GLBS",
-      "earnings_date": "2026-11-16",
-      "runup": -6.19,
-      "ret1": 2.56,
-      "ret3": -7.33,
-      "market_cap": 59567148,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GLND",
-      "company": "GLND",
-      "earnings_date": "2026-11-16",
-      "runup": -6.13,
-      "ret1": 4.52,
-      "ret3": -5.03,
-      "market_cap": 67037560,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GLSI",
-      "company": "GLSI",
-      "earnings_date": "2026-11-16",
-      "runup": -7.9,
-      "ret1": 35.9,
-      "ret3": 43.82,
-      "market_cap": 242043648,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GMER",
-      "company": "GMER",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": -4.66,
-      "ret3": -20.18,
-      "market_cap": 426087,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GNLX",
-      "company": "GNLX",
-      "earnings_date": "2026-11-16",
-      "runup": 2.95,
-      "ret1": 4.17,
-      "ret3": 18.75,
-      "market_cap": 95261704,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GPAT",
-      "company": "GPAT",
-      "earnings_date": "2026-11-16",
-      "runup": 0,
-      "ret1": 2.71,
-      "ret3": 5.69,
-      "market_cap": 108944328,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GPRO",
-      "company": "GPRO",
-      "earnings_date": "2026-11-16",
-      "runup": -3.32,
-      "ret1": -0.16,
-      "ret3": -12.42,
-      "market_cap": 101585336,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GRDX",
-      "company": "GRDX",
-      "earnings_date": "2026-11-16",
-      "runup": -11.76,
-      "ret1": 0,
-      "ret3": 4.55,
-      "market_cap": 42662700,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GRML",
-      "company": "GRML",
-      "earnings_date": "2026-11-16",
-      "runup": -3.05,
-      "ret1": -2.29,
-      "ret3": -16.86,
-      "market_cap": 59945812,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GTBP",
-      "company": "GTBP",
-      "earnings_date": "2026-11-16",
-      "runup": -4.97,
-      "ret1": -10.04,
-      "ret3": -10.04,
-      "market_cap": 4766045,
+      "market_cap": 10108444,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
