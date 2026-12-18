@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-18T15:53:28.889Z",
-  "count": 83,
+  "generated_at": "2026-12-18T20:17:32.955Z",
+  "count": 84,
   "events": [
     {
       "ticker": "CCL",
@@ -43,31 +43,6 @@
       "source": "finnhub"
     },
     {
-      "ticker": "DESIFARMS",
-      "market": "IN",
-      "company": "Desi Farms India Ltd",
-      "bse_code": "507984",
-      "earnings_date": "2026-12-18",
-      "earnings_datetime_utc": "2026-12-18T10:30:00.000Z",
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "default"
-    },
-    {
-      "ticker": "NIKSTECH",
-      "market": "IN",
-      "company": "Niks Technology Ltd",
-      "bse_code": "543282",
-      "earnings_date": "2026-12-18",
-      "earnings_datetime_utc": "2026-12-18T15:05:17.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
       "ticker": "NAGAFERT",
       "market": "IN",
       "company": "Nagarjuna Fertilizers and Chemicals Ltd",
@@ -76,7 +51,8 @@
       "earnings_datetime_utc": "2026-12-19T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "AIMUF",
@@ -413,6 +389,28 @@
       "source": "finnhub"
     },
     {
+      "ticker": "ANSALAPI",
+      "market": "IN",
+      "company": "Ansal Properties & Infrastructure Ltd",
+      "bse_code": "500013",
+      "earnings_date": "2026-12-23",
+      "earnings_datetime_utc": "2026-12-23T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "INTEGRIS",
+      "market": "IN",
+      "company": "Integris Medtech Ltd",
+      "bse_code": "545050",
+      "earnings_date": "2026-12-23",
+      "earnings_datetime_utc": "2026-12-23T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
       "ticker": "SWARA",
       "market": "IN",
       "company": "Swara Baby Products Ltd",
@@ -435,6 +433,17 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "MATANGI",
+      "market": "IN",
+      "company": "Matangi Rubber Ltd",
+      "bse_code": "545038",
+      "earnings_date": "2026-12-24",
+      "earnings_datetime_utc": "2026-12-24T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "AGSS",
