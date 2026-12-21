@@ -1,47 +1,7 @@
 {
-  "generated_at": "2026-12-18T23:48:32.845Z",
-  "count": 78,
+  "generated_at": "2026-12-21T10:01:29.212Z",
+  "count": 91,
   "events": [
-    {
-      "ticker": "CCL",
-      "market": "US",
-      "company": "CCL",
-      "earnings_date": "2026-12-18",
-      "earnings_datetime_utc": "2026-12-18T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "DRI",
-      "market": "US",
-      "company": "DRI",
-      "earnings_date": "2026-12-18",
-      "earnings_datetime_utc": "2026-12-18T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "SIF",
-      "market": "US",
-      "company": "SIF",
-      "earnings_date": "2026-12-18",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "WGO",
-      "market": "US",
-      "company": "WGO",
-      "earnings_date": "2026-12-18",
-      "earnings_datetime_utc": "2026-12-18T13:00:00.000Z",
-      "timing": "BMO",
-      "confirmed": true,
-      "source": "finnhub"
-    },
     {
       "ticker": "AIMUF",
       "market": "US",
@@ -273,6 +233,21 @@
       "source": "finnhub"
     },
     {
+      "ticker": "TRAVELPLUS",
+      "market": "IN",
+      "company": "Travelstack Tech Ltd",
+      "bse_code": "545051",
+      "earnings_date": "2026-12-21",
+      "earnings_datetime_utc": "2026-12-21T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results",
+      "timing_source": "default",
+      "concall_datetime_utc": "2026-12-22T11:30:00.000Z",
+      "concall_title": "Q2 FY27 Earnings",
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c769f8b2-40da-4280-8ac0-b3b44bb462c3.pdf"
+    },
+    {
       "ticker": "CRZY",
       "market": "US",
       "company": "CRZY",
@@ -363,6 +338,42 @@
       "source": "finnhub"
     },
     {
+      "ticker": "ANSALAPI",
+      "market": "IN",
+      "company": "Ansal Properties & Infrastructure Ltd",
+      "bse_code": "500013",
+      "earnings_date": "2026-12-23",
+      "earnings_datetime_utc": "2026-12-23T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "INTEGRIS",
+      "market": "IN",
+      "company": "Integris Medtech Ltd",
+      "bse_code": "545050",
+      "earnings_date": "2026-12-23",
+      "earnings_datetime_utc": "2026-12-23T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "SWARA",
+      "market": "IN",
+      "company": "Swara Baby Products Ltd",
+      "bse_code": "545046",
+      "earnings_date": "2026-12-23",
+      "earnings_datetime_utc": "2026-12-23T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results",
+      "concall_datetime_utc": "2026-12-23T10:30:00.000Z",
+      "concall_title": "Q2 FY27 Earnings",
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=590817b2-7138-4089-8c69-8d922b13b5f0.pdf"
+    },
+    {
       "ticker": "AFB",
       "market": "US",
       "company": "AFB",
@@ -371,6 +382,17 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "MATANGI",
+      "market": "IN",
+      "company": "Matangi Rubber Ltd",
+      "bse_code": "545038",
+      "earnings_date": "2026-12-24",
+      "earnings_datetime_utc": "2026-12-24T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "AGSS",
@@ -777,6 +799,126 @@
       "market": "US",
       "company": "NBH",
       "earnings_date": "2027-01-01",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "AIR",
+      "market": "US",
+      "company": "AIR",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "AMPG",
+      "market": "US",
+      "company": "AMPG",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": "2027-01-04T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "ANGO",
+      "market": "US",
+      "company": "ANGO",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "EAD",
+      "market": "US",
+      "company": "EAD",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "ERC",
+      "market": "US",
+      "company": "ERC",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "GLV",
+      "market": "US",
+      "company": "GLV",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "LW",
+      "market": "US",
+      "company": "LW",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "NMI",
+      "market": "US",
+      "company": "NMI",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "NMZ",
+      "market": "US",
+      "company": "NMZ",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "NOBH",
+      "market": "US",
+      "company": "NOBH",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "PENG",
+      "market": "US",
+      "company": "PENG",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "SRAX",
+      "market": "US",
+      "company": "SRAX",
+      "earnings_date": "2027-01-04",
       "earnings_datetime_utc": null,
       "timing": "UNKNOWN",
       "confirmed": true,
