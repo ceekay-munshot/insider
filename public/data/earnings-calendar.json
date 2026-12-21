@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-21T10:01:29.212Z",
-  "count": 91,
+  "generated_at": "2026-12-21T19:53:22.077Z",
+  "count": 88,
   "events": [
     {
       "ticker": "AIMUF",
@@ -97,8 +97,8 @@
       "market": "US",
       "company": "EBF",
       "earnings_date": "2026-12-21",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-21T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -173,26 +173,6 @@
       "source": "finnhub"
     },
     {
-      "ticker": "OCC",
-      "market": "US",
-      "company": "OCC",
-      "earnings_date": "2026-12-21",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "OPXS",
-      "market": "US",
-      "company": "OPXS",
-      "earnings_date": "2026-12-21",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
       "ticker": "PDT",
       "market": "US",
       "company": "PDT",
@@ -231,21 +211,6 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
-    },
-    {
-      "ticker": "TRAVELPLUS",
-      "market": "IN",
-      "company": "Travelstack Tech Ltd",
-      "bse_code": "545051",
-      "earnings_date": "2026-12-21",
-      "earnings_datetime_utc": "2026-12-21T10:30:00.000Z",
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "default",
-      "concall_datetime_utc": "2026-12-22T11:30:00.000Z",
-      "concall_title": "Q2 FY27 Earnings",
-      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=c769f8b2-40da-4280-8ac0-b3b44bb462c3.pdf"
     },
     {
       "ticker": "CRZY",
@@ -357,7 +322,10 @@
       "earnings_datetime_utc": "2026-12-23T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "concall_datetime_utc": "2026-12-24T06:30:00.000Z",
+      "concall_title": "Q2 FY27 Earnings",
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fa64233e-f9e3-4868-bcfd-e9c5fd25b480.pdf"
     },
     {
       "ticker": "SWARA",
