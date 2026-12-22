@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T17:22:00.325Z",
-  "count": 98,
+  "generated_at": "2026-12-22T22:16:40.956Z",
+  "count": 102,
   "events": [
     {
       "ticker": "AHRO",
@@ -181,7 +181,8 @@
       "earnings_datetime_utc": "2026-12-23T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "INTEGRIS",
@@ -193,6 +194,7 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results",
+      "timing_source": "default",
       "concall_datetime_utc": "2026-12-24T06:30:00.000Z",
       "concall_title": "Q2 FY27 Earnings",
       "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fa64233e-f9e3-4868-bcfd-e9c5fd25b480.pdf"
@@ -207,6 +209,7 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results",
+      "timing_source": "default",
       "concall_datetime_utc": "2026-12-23T10:30:00.000Z",
       "concall_title": "Q2 FY27 Earnings",
       "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=590817b2-7138-4089-8c69-8d922b13b5f0.pdf"
@@ -228,6 +231,28 @@
       "bse_code": "545038",
       "earnings_date": "2026-12-24",
       "earnings_datetime_utc": "2026-12-24T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "BFUTILITIE",
+      "market": "IN",
+      "company": "BF Utilities Ltd",
+      "bse_code": "532430",
+      "earnings_date": "2026-12-25",
+      "earnings_datetime_utc": "2026-12-25T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "MEHTAHITEC",
+      "market": "IN",
+      "company": "Mehta Hitech Industries Ltd",
+      "bse_code": "545055",
+      "earnings_date": "2026-12-25",
+      "earnings_datetime_utc": "2026-12-25T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results"
@@ -521,6 +546,28 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "FUTURAPOLY",
+      "market": "IN",
+      "company": "Futura Polyesters Ltd",
+      "bse_code": "500720",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": "2026-12-28T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "VIVIMEDLAB",
+      "market": "IN",
+      "company": "Vivimed Labs Ltd",
+      "bse_code": "532660",
+      "earnings_date": "2026-12-28",
+      "earnings_datetime_utc": "2026-12-28T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "AIXI",
