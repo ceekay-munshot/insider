@@ -1,0 +1,89 @@
+{
+  "taken_at": "2026-12-23T21:52:52.220Z",
+  "readings": [
+    {
+      "ticker": "MATANGI",
+      "market": "IN",
+      "price": 148.46,
+      "prev_close": 140.66,
+      "open": null,
+      "market_cap": 4029313247,
+      "currency": "INR",
+      "as_of": "2026-12-23T21:52:52.220Z",
+      "source": "tradingview:scan",
+      "provider_symbol": "NSE:MATANGI"
+    },
+    {
+      "ticker": "BFUTILITIE",
+      "market": "IN",
+      "price": 420.35,
+      "prev_close": 417.65,
+      "open": null,
+      "market_cap": 15745069023,
+      "currency": "INR",
+      "as_of": "2026-12-23T21:52:52.220Z",
+      "source": "tradingview:scan",
+      "provider_symbol": "NSE:BFUTILITIE"
+    },
+    {
+      "ticker": "MEHTAHITEC",
+      "market": "IN",
+      "price": 237.42,
+      "prev_close": 226.12,
+      "open": null,
+      "market_cap": 5410420106,
+      "currency": "INR",
+      "as_of": "2026-12-23T21:52:52.220Z",
+      "source": "tradingview:scan",
+      "provider_symbol": "NSE:MEHTAHITEC"
+    },
+    {
+      "ticker": "CYBL",
+      "market": "US",
+      "price": 0.0009,
+      "prev_close": 0.0007,
+      "open": 0.0007,
+      "market_cap": null,
+      "currency": "USD",
+      "as_of": "2026-12-23T21:52:52.220Z",
+      "source": "finnhub:quote",
+      "provider_symbol": "CYBL"
+    },
+    {
+      "ticker": "CYCA",
+      "market": "US",
+      "price": 0.01,
+      "prev_close": 0.01,
+      "open": 0.01,
+      "market_cap": null,
+      "currency": "USD",
+      "as_of": "2026-12-23T21:52:52.220Z",
+      "source": "finnhub:quote",
+      "provider_symbol": "CYCA"
+    },
+    {
+      "ticker": "MLEC",
+      "market": "US",
+      "price": 0.85,
+      "prev_close": 1.4,
+      "open": 1.4,
+      "market_cap": null,
+      "currency": "USD",
+      "as_of": "2026-12-23T21:52:52.220Z",
+      "source": "finnhub:quote",
+      "provider_symbol": "MLEC"
+    },
+    {
+      "ticker": "AFB",
+      "market": "US",
+      "price": 9.58,
+      "prev_close": 9.5,
+      "open": null,
+      "market_cap": 273076550,
+      "currency": "USD",
+      "as_of": "2026-12-23T21:52:52.220Z",
+      "source": "tradingview:scan",
+      "provider_symbol": "NYSE:AFB"
+    }
+  ]
+}
