@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T09:30:35.684Z",
+  "generated_at": "2026-12-23T16:59:34.998Z",
   "count": 113,
   "events": [
     {
@@ -38,11 +38,12 @@
       "company": "Ansal Properties & Infrastructure Ltd",
       "bse_code": "500013",
       "earnings_date": "2026-12-23",
-      "earnings_datetime_utc": "2026-12-23T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-23T12:24:28.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "INTEGRIS",
@@ -50,11 +51,12 @@
       "company": "Integris Medtech Ltd",
       "bse_code": "545050",
       "earnings_date": "2026-12-23",
-      "earnings_datetime_utc": "2026-12-23T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-23T13:42:18.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default",
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true,
       "concall_datetime_utc": "2026-12-24T06:30:00.000Z",
       "concall_title": "Q2 FY27 Earnings",
       "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=fa64233e-f9e3-4868-bcfd-e9c5fd25b480.pdf"
@@ -71,9 +73,7 @@
       "source": "bse:forth_results",
       "timing_source": "bse:outcome",
       "earnings_time_confirmed": true,
-      "concall_datetime_utc": "2026-12-23T10:30:00.000Z",
-      "concall_title": "Q2 FY27 Earnings",
-      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=590817b2-7138-4089-8c69-8d922b13b5f0.pdf"
+      "eps_yoy_pct": -2.2
     },
     {
       "ticker": "AFB",
@@ -94,12 +94,15 @@
       "earnings_datetime_utc": "2026-12-24T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "concall_datetime_utc": "2026-12-29T09:30:00.000Z",
+      "concall_title": "Q2 FY27 Earnings",
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7fe03cc5-00da-498f-a5ce-fe28159143a9.pdf"
     },
     {
       "ticker": "BFUTILITIE",
       "market": "IN",
-      "company": "BF Utilities Ltd",
+      "company": "BF Utilities Ltd-$",
       "bse_code": "532430",
       "earnings_date": "2026-12-25",
       "earnings_datetime_utc": "2026-12-25T10:30:00.000Z",
