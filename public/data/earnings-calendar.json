@@ -1,147 +1,7 @@
 {
-  "generated_at": "2026-12-22T22:16:40.956Z",
-  "count": 102,
+  "generated_at": "2026-12-23T09:30:35.684Z",
+  "count": 113,
   "events": [
-    {
-      "ticker": "AHRO",
-      "market": "US",
-      "company": "AHRO",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "BTAI",
-      "market": "US",
-      "company": "BTAI",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "BZYR",
-      "market": "US",
-      "company": "BZYR",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "CBIH",
-      "market": "US",
-      "company": "CBIH",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "CRZY",
-      "market": "US",
-      "company": "CRZY",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "EESE",
-      "market": "US",
-      "company": "EESE",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "EFR",
-      "market": "US",
-      "company": "EFR",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "ENGN",
-      "market": "US",
-      "company": "ENGN",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "EPAC",
-      "market": "US",
-      "company": "EPAC",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "JF",
-      "market": "US",
-      "company": "JF",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "JHS",
-      "market": "US",
-      "company": "JHS",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "LVVV",
-      "market": "US",
-      "company": "LVVV",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "PPYA",
-      "market": "US",
-      "company": "PPYA",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "WALD",
-      "market": "US",
-      "company": "WALD",
-      "earnings_date": "2026-12-22",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
     {
       "ticker": "CYBL",
       "market": "US",
@@ -205,11 +65,12 @@
       "company": "Swara Baby Products Ltd",
       "bse_code": "545046",
       "earnings_date": "2026-12-23",
-      "earnings_datetime_utc": "2026-12-23T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-23T07:56:08.000Z",
+      "timing": "INTRADAY",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default",
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true,
       "concall_datetime_utc": "2026-12-23T10:30:00.000Z",
       "concall_title": "Q2 FY27 Earnings",
       "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=590817b2-7138-4089-8c69-8d922b13b5f0.pdf"
@@ -1036,6 +897,256 @@
       "market": "US",
       "company": "UNF",
       "earnings_date": "2027-01-05",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "AEHR",
+      "market": "US",
+      "company": "AEHR",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "AIR",
+      "market": "US",
+      "company": "AIR",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "APOG",
+      "market": "US",
+      "company": "APOG",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "AXIL",
+      "market": "US",
+      "company": "AXIL",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "AYI",
+      "market": "US",
+      "company": "AYI",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "BKSC",
+      "market": "US",
+      "company": "BKSC",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CALM",
+      "market": "US",
+      "company": "CALM",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CMC",
+      "market": "US",
+      "company": "CMC",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "EACO",
+      "market": "US",
+      "company": "EACO",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "FAX",
+      "market": "US",
+      "company": "FAX",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "GBX",
+      "market": "US",
+      "company": "GBX",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "IAF",
+      "market": "US",
+      "company": "IAF",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "LNN",
+      "market": "US",
+      "company": "LNN",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "NEOG",
+      "market": "US",
+      "company": "NEOG",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "NMCO",
+      "market": "US",
+      "company": "NMCO",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "NTIC",
+      "market": "US",
+      "company": "NTIC",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "OAKU",
+      "market": "US",
+      "company": "OAKU",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "PSMT",
+      "market": "US",
+      "company": "PSMT",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "QTRX",
+      "market": "US",
+      "company": "QTRX",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": "2027-01-06T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "RPM",
+      "market": "US",
+      "company": "RPM",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "SLP",
+      "market": "US",
+      "company": "SLP",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "SNX",
+      "market": "US",
+      "company": "SNX",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": "2027-01-06T13:00:00.000Z",
+      "timing": "BMO",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "TLRY",
+      "market": "US",
+      "company": "TLRY",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "WDFC",
+      "market": "US",
+      "company": "WDFC",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "WS",
+      "market": "US",
+      "company": "WS",
+      "earnings_date": "2027-01-06",
       "earnings_datetime_utc": null,
       "timing": "UNKNOWN",
       "confirmed": true,
