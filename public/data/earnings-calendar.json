@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-24T16:59:16.807Z",
-  "count": 119,
+  "generated_at": "2026-12-24T21:54:18.548Z",
+  "count": 120,
   "events": [
     {
       "ticker": "AFB",
@@ -13,32 +13,17 @@
       "source": "finnhub"
     },
     {
-      "ticker": "MATANGI",
-      "market": "IN",
-      "company": "Matangi Rubber Ltd",
-      "bse_code": "545038",
-      "earnings_date": "2026-12-24",
-      "earnings_datetime_utc": "2026-12-24T11:21:38.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true,
-      "concall_datetime_utc": "2026-12-29T09:30:00.000Z",
-      "concall_title": "Q2 FY27 Earnings",
-      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7fe03cc5-00da-498f-a5ce-fe28159143a9.pdf",
-      "eps_yoy_pct": 67.74
-    },
-    {
       "ticker": "BFUTILITIE",
       "market": "IN",
-      "company": "BF Utilities Ltd-$",
+      "company": "BF Utilities Ltd",
       "bse_code": "532430",
       "earnings_date": "2026-12-25",
       "earnings_datetime_utc": "2026-12-25T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default",
+      "eps_yoy_pct": -242.55
     },
     {
       "ticker": "MEHTAHITEC",
@@ -49,7 +34,8 @@
       "earnings_datetime_utc": "2026-12-25T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "AGSS",
@@ -507,6 +493,17 @@
       "source": "bse:forth_results"
     },
     {
+      "ticker": "UJINPHARMA",
+      "market": "IN",
+      "company": "Ujin Pharma Ltd",
+      "bse_code": "545081",
+      "earnings_date": "2026-12-30",
+      "earnings_datetime_utc": "2026-12-30T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
       "ticker": "BRW",
       "market": "US",
       "company": "BRW",
@@ -535,6 +532,17 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "SRGHFL",
+      "market": "IN",
+      "company": "SRG Housing Finance Ltd",
+      "bse_code": "534680",
+      "earnings_date": "2026-12-31",
+      "earnings_datetime_utc": "2026-12-31T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "NBH",
