@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T09:47:30.412Z",
+  "generated_at": "2026-12-24T16:59:16.807Z",
   "count": 119,
   "events": [
     {
@@ -18,14 +18,16 @@
       "company": "Matangi Rubber Ltd",
       "bse_code": "545038",
       "earnings_date": "2026-12-24",
-      "earnings_datetime_utc": "2026-12-24T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-24T11:21:38.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default",
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true,
       "concall_datetime_utc": "2026-12-29T09:30:00.000Z",
       "concall_title": "Q2 FY27 Earnings",
-      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7fe03cc5-00da-498f-a5ce-fe28159143a9.pdf"
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7fe03cc5-00da-498f-a5ce-fe28159143a9.pdf",
+      "eps_yoy_pct": 67.74
     },
     {
       "ticker": "BFUTILITIE",
