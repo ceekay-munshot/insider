@@ -1,28 +1,19 @@
 {
-  "generated_at": "2026-12-24T21:54:18.548Z",
-  "count": 120,
+  "generated_at": "2026-12-25T09:50:52.226Z",
+  "count": 121,
   "events": [
-    {
-      "ticker": "AFB",
-      "market": "US",
-      "company": "AFB",
-      "earnings_date": "2026-12-24",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
     {
       "ticker": "BFUTILITIE",
       "market": "IN",
-      "company": "BF Utilities Ltd",
+      "company": "BF Utilities Ltd-$",
       "bse_code": "532430",
       "earnings_date": "2026-12-25",
-      "earnings_datetime_utc": "2026-12-25T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-25T08:22:15.000Z",
+      "timing": "INTRADAY",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default",
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true,
       "eps_yoy_pct": -242.55
     },
     {
@@ -1214,6 +1205,26 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results"
+    },
+    {
+      "ticker": "ACP",
+      "market": "US",
+      "company": "ACP",
+      "earnings_date": "2027-01-08",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "LQWC",
+      "market": "US",
+      "company": "LQWC",
+      "earnings_date": "2027-01-08",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
     }
   ]
 }
