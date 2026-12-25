@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T09:50:52.226Z",
+  "generated_at": "2026-12-25T17:01:29.746Z",
   "count": 121,
   "events": [
     {
@@ -22,11 +22,12 @@
       "company": "Mehta Hitech Industries Ltd",
       "bse_code": "545055",
       "earnings_date": "2026-12-25",
-      "earnings_datetime_utc": "2026-12-25T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-25T10:35:03.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "AGSS",
