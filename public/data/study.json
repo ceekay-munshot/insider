@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-27T09:14:51.259Z",
+  "generated_at": "2026-12-28T10:12:08.606Z",
   "lookback": {
-    "from": "2026-06-30",
-    "to": "2026-12-22"
+    "from": "2026-07-01",
+    "to": "2026-12-23"
   },
   "counts": {
     "IN": 800,
-    "US": 449
+    "US": 439
   },
   "records": [
     {
@@ -2829,6 +2829,19 @@
       "currency": "INR",
       "surprise_pct": -5.39,
       "beat": false
+    },
+    {
+      "market": "IN",
+      "ticker": "ZETWERK",
+      "company": "Zetwerk Manufacturing Businesses Limited",
+      "earnings_date": "2026-11-13",
+      "runup": 0.27,
+      "ret1": -5.72,
+      "ret3": -9.67,
+      "market_cap": 414922980565,
+      "currency": "INR",
+      "surprise_pct": null,
+      "beat": null
     },
     {
       "market": "IN",
@@ -10397,19 +10410,6 @@
       "beat": true
     },
     {
-      "market": "IN",
-      "ticker": "GSPLTRANS",
-      "company": "GSPL Transmission Limited",
-      "earnings_date": "2026-11-03",
-      "runup": -2.5,
-      "ret1": -1.6,
-      "ret3": -7.05,
-      "market_cap": 30555051674,
-      "currency": "INR",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
       "market": "US",
       "ticker": "BZYR",
       "company": "BZYR",
@@ -10937,7 +10937,7 @@
       "runup": 0.79,
       "ret1": 0.17,
       "ret3": 0.95,
-      "market_cap": 101786528,
+      "market_cap": null,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11002,7 +11002,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": 42.86,
-      "market_cap": 512990,
+      "market_cap": 553492,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11080,7 +11080,7 @@
       "runup": 1.69,
       "ret1": 14.99,
       "ret3": 16.18,
-      "market_cap": 7533065,
+      "market_cap": null,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11132,7 +11132,7 @@
       "runup": 0.53,
       "ret1": 0.79,
       "ret3": 1.58,
-      "market_cap": 567597504,
+      "market_cap": null,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11210,7 +11210,7 @@
       "runup": 0,
       "ret1": 0,
       "ret3": 0,
-      "market_cap": 1927592192,
+      "market_cap": 4200000000,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11366,7 +11366,7 @@
       "runup": -1.59,
       "ret1": -5.48,
       "ret3": -0.97,
-      "market_cap": 26876458,
+      "market_cap": null,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -11717,7 +11717,7 @@
       "runup": -0.26,
       "ret1": 10.45,
       "ret3": 14.16,
-      "market_cap": 71799536,
+      "market_cap": null,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13134,7 +13134,7 @@
       "runup": -1.98,
       "ret1": -11.16,
       "ret3": -8.58,
-      "market_cap": 3212767488,
+      "market_cap": 3212877312,
       "currency": "USD",
       "surprise_pct": -20.33,
       "beat": false
@@ -13199,7 +13199,7 @@
       "runup": -2.17,
       "ret1": 3.46,
       "ret3": -4.2,
-      "market_cap": 195259840,
+      "market_cap": 193514464,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -13290,7 +13290,7 @@
       "runup": -5.64,
       "ret1": -4.28,
       "ret3": -5.9,
-      "market_cap": 191552144,
+      "market_cap": null,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -15188,7 +15188,7 @@
       "runup": 0.97,
       "ret1": 4.47,
       "ret3": 1.07,
-      "market_cap": 3721581568,
+      "market_cap": null,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16098,7 +16098,7 @@
       "runup": 0,
       "ret1": 0.69,
       "ret3": 1.56,
-      "market_cap": 1756850304,
+      "market_cap": null,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
@@ -16112,136 +16112,6 @@
       "ret1": 9.7,
       "ret3": 10.55,
       "market_cap": 12654700,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ACBM",
-      "company": "ACBM",
-      "earnings_date": "2026-11-27",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 780546,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DIDIY",
-      "company": "DIDIY",
-      "earnings_date": "2026-11-27",
-      "runup": 6.76,
-      "ret1": 0,
-      "ret3": 2,
-      "market_cap": 12440744960,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "DSL",
-      "company": "DSL",
-      "earnings_date": "2026-11-27",
-      "runup": 0.84,
-      "ret1": -0.21,
-      "ret3": 0,
-      "market_cap": 1075822208,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "ENRT",
-      "company": "ENRT",
-      "earnings_date": "2026-11-27",
-      "runup": 0,
-      "ret1": 66.96,
-      "ret3": 66.96,
-      "market_cap": 137513,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "GOW",
-      "company": "GOW",
-      "earnings_date": "2026-11-27",
-      "runup": 2.29,
-      "ret1": 2.02,
-      "ret3": 8.52,
-      "market_cap": 102295992,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "HBUV",
-      "company": "HBUV",
-      "earnings_date": "2026-11-27",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 1052108,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "INSSF",
-      "company": "INSSF",
-      "earnings_date": "2026-11-27",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 0,
-      "market_cap": 2366781,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "SSKN",
-      "company": "SSKN",
-      "earnings_date": "2026-11-27",
-      "runup": 0,
-      "ret1": 0,
-      "ret3": 4900,
-      "market_cap": 1177,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "UFG",
-      "company": "UFG",
-      "earnings_date": "2026-11-27",
-      "runup": 40.12,
-      "ret1": -19.09,
-      "ret3": -38.59,
-      "market_cap": 3891875,
-      "currency": "USD",
-      "surprise_pct": null,
-      "beat": null
-    },
-    {
-      "market": "US",
-      "ticker": "XYF",
-      "company": "XYF",
-      "earnings_date": "2026-11-27",
-      "runup": -0.76,
-      "ret1": -3.26,
-      "ret3": -2.69,
-      "market_cap": 199763232,
       "currency": "USD",
       "surprise_pct": null,
       "beat": null
