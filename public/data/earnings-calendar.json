@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T22:01:26.629Z",
-  "count": 119,
+  "generated_at": "2026-12-28T10:48:20.103Z",
+  "count": 147,
   "events": [
     {
       "ticker": "AGSS",
@@ -301,7 +301,8 @@
       "earnings_datetime_utc": "2026-12-28T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "VIVIMEDLAB",
@@ -312,7 +313,8 @@
       "earnings_datetime_utc": "2026-12-28T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "AIXI",
@@ -1199,6 +1201,287 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "ANIX",
+      "market": "US",
+      "company": "ANIX",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": "2027-01-11T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "ATTT",
+      "market": "US",
+      "company": "ATTT",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "BBCP",
+      "market": "US",
+      "company": "BBCP",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": "2027-01-11T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "BNY",
+      "market": "US",
+      "company": "BNY",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "BPTH",
+      "market": "US",
+      "company": "BPTH",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "BRLL",
+      "market": "US",
+      "company": "BRLL",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "BZYR",
+      "market": "US",
+      "company": "BZYR",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CNXC",
+      "market": "US",
+      "company": "CNXC",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": "2027-01-11T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "DAL",
+      "market": "US",
+      "company": "DAL",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": "2027-01-11T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "ENRT",
+      "market": "US",
+      "company": "ENRT",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "EVOH",
+      "market": "US",
+      "company": "EVOH",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "INSP",
+      "market": "US",
+      "company": "INSP",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": "2027-01-11T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "KSPI",
+      "market": "US",
+      "company": "KSPI",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "LEXX",
+      "market": "US",
+      "company": "LEXX",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "OM",
+      "market": "US",
+      "company": "OM",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": "2027-01-11T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "OPCH",
+      "market": "US",
+      "company": "OPCH",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": "2027-01-11T13:00:00.000Z",
+      "timing": "BMO",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "PKE",
+      "market": "US",
+      "company": "PKE",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "PXED",
+      "market": "US",
+      "company": "PXED",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "RMCF",
+      "market": "US",
+      "company": "RMCF",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "SBOX",
+      "market": "US",
+      "company": "SBOX",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "SCPX",
+      "market": "US",
+      "company": "SCPX",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "SIFY",
+      "market": "US",
+      "company": "SIFY",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "SOTK",
+      "market": "US",
+      "company": "SOTK",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "TGTX",
+      "market": "US",
+      "company": "TGTX",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": "2027-01-11T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "TRX",
+      "market": "US",
+      "company": "TRX",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "UNTY",
+      "market": "US",
+      "company": "UNTY",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "VMAR",
+      "market": "US",
+      "company": "VMAR",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CRAMC",
+      "market": "IN",
+      "company": "Canara Robeco Asset Management Company Ltd",
+      "bse_code": "544580",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": "2027-01-11T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     }
   ]
 }
