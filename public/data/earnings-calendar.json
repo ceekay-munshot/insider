@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-29T18:11:58.299Z",
-  "count": 145,
+  "generated_at": "2026-12-29T23:50:48.965Z",
+  "count": 155,
   "events": [
     {
       "ticker": "AIXI",
@@ -73,20 +73,6 @@
       "source": "finnhub"
     },
     {
-      "ticker": "VRCL",
-      "market": "IN",
-      "company": "Vishwas Refoils & Consumer Ltd",
-      "bse_code": "545048",
-      "earnings_date": "2026-12-29",
-      "earnings_datetime_utc": "2026-12-29T11:53:28.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true,
-      "eps_yoy_pct": 6.7
-    },
-    {
       "ticker": "DVLT",
       "market": "US",
       "company": "DVLT",
@@ -136,6 +122,7 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results",
+      "timing_source": "default",
       "concall_datetime_utc": "2027-01-04T06:00:00.000Z",
       "concall_title": "Q2 FY27 Earnings",
       "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33fd30ac-f63a-4daa-aa16-b9cc9692fe8a.pdf"
@@ -149,7 +136,8 @@
       "earnings_datetime_utc": "2026-12-30T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "MYSPAPE",
@@ -160,7 +148,8 @@
       "earnings_datetime_utc": "2026-12-30T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "PRATIK",
@@ -171,7 +160,8 @@
       "earnings_datetime_utc": "2026-12-30T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "UJINPHARMA",
@@ -182,7 +172,8 @@
       "earnings_datetime_utc": "2026-12-30T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "BRW",
@@ -267,6 +258,39 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "HEGAM",
+      "market": "IN",
+      "company": "HEG Advanced Materials Ltd",
+      "bse_code": "509631",
+      "earnings_date": "2027-01-01",
+      "earnings_datetime_utc": "2027-01-01T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "METATECH",
+      "market": "IN",
+      "company": "Meta Tech Ventures Ltd",
+      "bse_code": "545071",
+      "earnings_date": "2027-01-01",
+      "earnings_datetime_utc": "2027-01-01T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "GUJVICTORY",
+      "market": "IN",
+      "company": "Gujarat Victory Forgings Ltd",
+      "bse_code": "545052",
+      "earnings_date": "2027-01-02",
+      "earnings_datetime_utc": "2027-01-02T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "AMPG",
@@ -357,6 +381,17 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "TRAVELS",
+      "market": "IN",
+      "company": "Travels & Rentals Ltd",
+      "bse_code": "544242",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": "2027-01-04T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "APLD",
@@ -930,6 +965,17 @@
       "source": "finnhub"
     },
     {
+      "ticker": "ANANDRATHI",
+      "market": "IN",
+      "company": "Anand Rathi Wealth Ltd",
+      "bse_code": "543415",
+      "earnings_date": "2027-01-07",
+      "earnings_datetime_utc": "2027-01-07T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
       "ticker": "PRISMOYO",
       "market": "IN",
       "company": "Oravel Stays Ltd",
@@ -963,7 +1009,7 @@
     {
       "ticker": "PLASTIBLEN",
       "market": "IN",
-      "company": "Plastiblends India Ltd-$",
+      "company": "Plastiblends India Ltd",
       "bse_code": "523648",
       "earnings_date": "2027-01-08",
       "earnings_datetime_utc": "2027-01-08T10:30:00.000Z",
@@ -1264,6 +1310,17 @@
       "source": "bse:forth_results"
     },
     {
+      "ticker": "POONAWALLA",
+      "market": "IN",
+      "company": "Poonawalla Fincorp Ltd",
+      "bse_code": "524000",
+      "earnings_date": "2027-01-11",
+      "earnings_datetime_utc": "2027-01-11T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
       "ticker": "ANVI",
       "market": "US",
       "company": "ANVI",
@@ -1472,6 +1529,61 @@
       "bse_code": "532540",
       "earnings_date": "2027-01-12",
       "earnings_datetime_utc": "2027-01-12T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "AMAL",
+      "market": "IN",
+      "company": "Amal Ltd",
+      "bse_code": "506597",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": "2027-01-13T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "ICICIGI",
+      "market": "IN",
+      "company": "ICICI Lombard General Insurance Company Ltd",
+      "bse_code": "540716",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": "2027-01-13T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "ICICILIFE",
+      "market": "IN",
+      "company": "ICICI Life Insurance Ltd",
+      "bse_code": "540133",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": "2027-01-13T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "INFY",
+      "market": "IN",
+      "company": "Infosys Ltd",
+      "bse_code": "500209",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": "2027-01-13T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "TATATECH",
+      "market": "IN",
+      "company": "Tata Technologies Ltd",
+      "bse_code": "544028",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": "2027-01-13T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results"
