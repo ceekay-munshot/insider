@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T10:23:34.615Z",
+  "generated_at": "2026-12-29T18:11:58.299Z",
   "count": 145,
   "events": [
     {
@@ -78,11 +78,13 @@
       "company": "Vishwas Refoils & Consumer Ltd",
       "bse_code": "545048",
       "earnings_date": "2026-12-29",
-      "earnings_datetime_utc": "2026-12-29T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-29T11:53:28.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true,
+      "eps_yoy_pct": 6.7
     },
     {
       "ticker": "DVLT",
@@ -133,7 +135,10 @@
       "earnings_datetime_utc": "2026-12-30T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "concall_datetime_utc": "2027-01-04T06:00:00.000Z",
+      "concall_title": "Q2 FY27 Earnings",
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33fd30ac-f63a-4daa-aa16-b9cc9692fe8a.pdf"
     },
     {
       "ticker": "MONOMARK",
