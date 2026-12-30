@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T17:52:31.769Z",
-  "count": 158,
+  "generated_at": "2026-12-30T23:14:40.337Z",
+  "count": 161,
   "events": [
     {
       "ticker": "DVLT",
@@ -43,50 +43,6 @@
       "source": "finnhub"
     },
     {
-      "ticker": "MILEGEARS",
-      "market": "IN",
-      "company": "Milestone Gears Ltd",
-      "bse_code": "545056",
-      "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": "2026-12-30T09:23:25.000Z",
-      "timing": "INTRADAY",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true,
-      "concall_datetime_utc": "2027-01-04T06:00:00.000Z",
-      "concall_title": "Q2 FY27 Earnings",
-      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33fd30ac-f63a-4daa-aa16-b9cc9692fe8a.pdf",
-      "eps_yoy_pct": 105.26
-    },
-    {
-      "ticker": "PRATIK",
-      "market": "IN",
-      "company": "Pratik Panels Ltd",
-      "bse_code": "526490",
-      "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": "2026-12-30T13:12:14.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
-      "ticker": "UJINPHARMA",
-      "market": "IN",
-      "company": "Ujin Pharma Ltd",
-      "bse_code": "545081",
-      "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": "2026-12-30T11:59:17.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true,
-      "eps_yoy_pct": 161.93
-    },
-    {
       "ticker": "BRW",
       "market": "US",
       "company": "BRW",
@@ -125,7 +81,8 @@
       "earnings_datetime_utc": "2026-12-31T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "EY",
@@ -136,7 +93,9 @@
       "earnings_datetime_utc": "2026-12-31T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default",
+      "eps_yoy_pct": 1204.55
     },
     {
       "ticker": "SRGHFL",
@@ -147,7 +106,8 @@
       "earnings_datetime_utc": "2026-12-31T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "TMCINDIA",
@@ -158,7 +118,8 @@
       "earnings_datetime_utc": "2026-12-31T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "NBH",
@@ -292,6 +253,17 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "MOTHERAGRI",
+      "market": "IN",
+      "company": "Mother Agri Food Ltd",
+      "bse_code": "545054",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": "2027-01-04T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "TRAVELS",
@@ -774,6 +746,17 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "MNIL",
+      "market": "IN",
+      "company": "Mega Nirman and Industries Ltd",
+      "bse_code": "539767",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": "2027-01-06T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "AXG",
@@ -1615,6 +1598,53 @@
       "bse_code": "544028",
       "earnings_date": "2027-01-13",
       "earnings_datetime_utc": "2027-01-13T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "ANGELONE",
+      "market": "IN",
+      "company": "Angel One Ltd",
+      "bse_code": "543235",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": "2027-01-14T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "CEATLTD",
+      "market": "IN",
+      "company": "Ceat Ltd",
+      "bse_code": "500878",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": "2027-01-14T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "HDBFS",
+      "market": "IN",
+      "company": "HDB Financial Services Ltd",
+      "bse_code": "544429",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": "2027-01-14T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results",
+      "concall_datetime_utc": "2027-01-14T13:00:00.000Z",
+      "concall_title": "Q3 FY27 Earnings",
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=1e58c58f-68f5-4cab-bdee-a725056b33cd.pdf"
+    },
+    {
+      "ticker": "HDFCAMC",
+      "market": "IN",
+      "company": "HDFC Asset Management Company Ltd",
+      "bse_code": "541729",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": "2027-01-14T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results"
