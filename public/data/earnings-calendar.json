@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-30T10:14:48.822Z",
-  "count": 160,
+  "generated_at": "2026-12-30T17:52:31.769Z",
+  "count": 158,
   "events": [
     {
       "ticker": "DVLT",
@@ -56,33 +56,8 @@
       "earnings_time_confirmed": true,
       "concall_datetime_utc": "2027-01-04T06:00:00.000Z",
       "concall_title": "Q2 FY27 Earnings",
-      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33fd30ac-f63a-4daa-aa16-b9cc9692fe8a.pdf"
-    },
-    {
-      "ticker": "MONOMARK",
-      "market": "IN",
-      "company": "Monomark Engineering (India) Ltd",
-      "bse_code": "545045",
-      "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": "2026-12-30T07:07:15.000Z",
-      "timing": "INTRADAY",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
-      "ticker": "MYSPAPE",
-      "market": "IN",
-      "company": "Mysore Paper Mills Ltd",
-      "bse_code": "502405",
-      "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": "2026-12-30T07:03:12.000Z",
-      "timing": "INTRADAY",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33fd30ac-f63a-4daa-aa16-b9cc9692fe8a.pdf",
+      "eps_yoy_pct": 105.26
     },
     {
       "ticker": "PRATIK",
@@ -90,11 +65,12 @@
       "company": "Pratik Panels Ltd",
       "bse_code": "526490",
       "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": "2026-12-30T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-30T13:12:14.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "UJINPHARMA",
@@ -102,11 +78,13 @@
       "company": "Ujin Pharma Ltd",
       "bse_code": "545081",
       "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": "2026-12-30T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-30T11:59:17.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true,
+      "eps_yoy_pct": 161.93
     },
     {
       "ticker": "BRW",
