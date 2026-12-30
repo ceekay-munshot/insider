@@ -1,77 +1,7 @@
 {
-  "generated_at": "2026-12-29T23:50:48.965Z",
-  "count": 155,
+  "generated_at": "2026-12-30T10:14:48.822Z",
+  "count": 160,
   "events": [
-    {
-      "ticker": "AIXI",
-      "market": "US",
-      "company": "AIXI",
-      "earnings_date": "2026-12-29",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "CHNR",
-      "market": "US",
-      "company": "CHNR",
-      "earnings_date": "2026-12-29",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "NRT",
-      "market": "US",
-      "company": "NRT",
-      "earnings_date": "2026-12-29",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "SRL",
-      "market": "US",
-      "company": "SRL",
-      "earnings_date": "2026-12-29",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "TAYD",
-      "market": "US",
-      "company": "TAYD",
-      "earnings_date": "2026-12-29",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "VWAV",
-      "market": "US",
-      "company": "VWAV",
-      "earnings_date": "2026-12-29",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "WFF",
-      "market": "US",
-      "company": "WFF",
-      "earnings_date": "2026-12-29",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
     {
       "ticker": "DVLT",
       "market": "US",
@@ -118,11 +48,12 @@
       "company": "Milestone Gears Ltd",
       "bse_code": "545056",
       "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": "2026-12-30T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-30T09:23:25.000Z",
+      "timing": "INTRADAY",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default",
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true,
       "concall_datetime_utc": "2027-01-04T06:00:00.000Z",
       "concall_title": "Q2 FY27 Earnings",
       "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=33fd30ac-f63a-4daa-aa16-b9cc9692fe8a.pdf"
@@ -133,11 +64,12 @@
       "company": "Monomark Engineering (India) Ltd",
       "bse_code": "545045",
       "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": "2026-12-30T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-30T07:07:15.000Z",
+      "timing": "INTRADAY",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "MYSPAPE",
@@ -145,11 +77,12 @@
       "company": "Mysore Paper Mills Ltd",
       "bse_code": "502405",
       "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": "2026-12-30T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-30T07:03:12.000Z",
+      "timing": "INTRADAY",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "PRATIK",
@@ -538,8 +471,8 @@
       "market": "US",
       "company": "PENG",
       "earnings_date": "2027-01-05",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2027-01-05T21:15:00.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -1009,7 +942,7 @@
     {
       "ticker": "PLASTIBLEN",
       "market": "IN",
-      "company": "Plastiblends India Ltd",
+      "company": "Plastiblends India Ltd-$",
       "bse_code": "523648",
       "earnings_date": "2027-01-08",
       "earnings_datetime_utc": "2027-01-08T10:30:00.000Z",
@@ -1532,6 +1465,126 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results"
+    },
+    {
+      "ticker": "AMBK",
+      "market": "US",
+      "company": "AMBK",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "BLK",
+      "market": "US",
+      "company": "BLK",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "BMNR",
+      "market": "US",
+      "company": "BMNR",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "BSVN",
+      "market": "US",
+      "company": "BSVN",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "FHN",
+      "market": "US",
+      "company": "FHN",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": "2027-01-13T13:00:00.000Z",
+      "timing": "BMO",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "FNGR",
+      "market": "US",
+      "company": "FNGR",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "HLFN",
+      "market": "US",
+      "company": "HLFN",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "JBHT",
+      "market": "US",
+      "company": "JBHT",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": "2027-01-13T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "RR",
+      "market": "US",
+      "company": "RR",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "STME",
+      "market": "US",
+      "company": "STME",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "WABC",
+      "market": "US",
+      "company": "WABC",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "WAFD",
+      "market": "US",
+      "company": "WAFD",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
     },
     {
       "ticker": "AMAL",
