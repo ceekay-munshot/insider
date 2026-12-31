@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T10:07:55.155Z",
-  "count": 167,
+  "generated_at": "2026-12-31T17:59:47.704Z",
+  "count": 166,
   "events": [
     {
       "ticker": "BRW",
@@ -38,11 +38,12 @@
       "company": "Elitecon International Ltd",
       "bse_code": "539533",
       "earnings_date": "2026-12-31",
-      "earnings_datetime_utc": "2026-12-31T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-31T14:10:32.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "EY",
@@ -50,11 +51,12 @@
       "company": "Eyantra Ventures Ltd",
       "bse_code": "512099",
       "earnings_date": "2026-12-31",
-      "earnings_datetime_utc": "2026-12-31T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-31T12:28:26.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default",
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true,
       "eps_yoy_pct": 1204.55
     },
     {
@@ -63,11 +65,12 @@
       "company": "SRG Housing Finance Ltd",
       "bse_code": "534680",
       "earnings_date": "2026-12-31",
-      "earnings_datetime_utc": "2026-12-31T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-31T15:49:54.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "TMCINDIA",
@@ -75,11 +78,12 @@
       "company": "Tmc Transformers (India) Ltd",
       "bse_code": "545049",
       "earnings_date": "2026-12-31",
-      "earnings_datetime_utc": "2026-12-31T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2026-12-31T13:21:45.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "NBH",
@@ -445,17 +449,6 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
-    },
-    {
-      "ticker": "ARE&M",
-      "market": "IN",
-      "company": "Amara Raja Energy & Mobility Ltd",
-      "bse_code": "500008",
-      "earnings_date": "2027-01-05",
-      "earnings_datetime_utc": "2027-01-05T10:30:00.000Z",
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "bse:forth_results"
     },
     {
       "ticker": "AEHR",
