@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-31T17:59:47.704Z",
-  "count": 166,
+  "generated_at": "2026-12-31T23:24:23.798Z",
+  "count": 169,
   "events": [
     {
       "ticker": "BRW",
@@ -33,59 +33,6 @@
       "source": "finnhub"
     },
     {
-      "ticker": "ELITECON",
-      "market": "IN",
-      "company": "Elitecon International Ltd",
-      "bse_code": "539533",
-      "earnings_date": "2026-12-31",
-      "earnings_datetime_utc": "2026-12-31T14:10:32.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
-      "ticker": "EY",
-      "market": "IN",
-      "company": "Eyantra Ventures Ltd",
-      "bse_code": "512099",
-      "earnings_date": "2026-12-31",
-      "earnings_datetime_utc": "2026-12-31T12:28:26.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true,
-      "eps_yoy_pct": 1204.55
-    },
-    {
-      "ticker": "SRGHFL",
-      "market": "IN",
-      "company": "SRG Housing Finance Ltd",
-      "bse_code": "534680",
-      "earnings_date": "2026-12-31",
-      "earnings_datetime_utc": "2026-12-31T15:49:54.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
-      "ticker": "TMCINDIA",
-      "market": "IN",
-      "company": "Tmc Transformers (India) Ltd",
-      "bse_code": "545049",
-      "earnings_date": "2026-12-31",
-      "earnings_datetime_utc": "2026-12-31T13:21:45.000Z",
-      "timing": "AMC",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
       "ticker": "NBH",
       "market": "US",
       "company": "NBH",
@@ -104,7 +51,8 @@
       "earnings_datetime_utc": "2027-01-01T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "METATECH",
@@ -115,7 +63,8 @@
       "earnings_datetime_utc": "2027-01-01T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "GUJVICTORY",
@@ -217,6 +166,17 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "CLOUD",
+      "market": "IN",
+      "company": "Cloud Interiors Ltd",
+      "bse_code": "545053",
+      "earnings_date": "2027-01-04",
+      "earnings_datetime_utc": "2027-01-04T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "MOTHERAGRI",
@@ -449,6 +409,17 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "finnhub"
+    },
+    {
+      "ticker": "NNTL",
+      "market": "IN",
+      "company": "N2N Technologies Ltd",
+      "bse_code": "512279",
+      "earnings_date": "2027-01-05",
+      "earnings_datetime_utc": "2027-01-05T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
     },
     {
       "ticker": "AEHR",
@@ -712,6 +683,20 @@
       "source": "bse:forth_results"
     },
     {
+      "ticker": "TIPSFILMS",
+      "market": "IN",
+      "company": "Tips Films Ltd",
+      "bse_code": "543614",
+      "earnings_date": "2027-01-06",
+      "earnings_datetime_utc": "2027-01-06T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results",
+      "concall_datetime_utc": "2027-01-06T11:30:00.000Z",
+      "concall_title": "Q3 FY27 Earnings",
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=bdd5c9b6-61f0-4a8b-9543-2ac7fc499531.pdf"
+    },
+    {
       "ticker": "AXG",
       "market": "US",
       "company": "AXG",
@@ -856,7 +841,7 @@
     {
       "ticker": "PLASTIBLEN",
       "market": "IN",
-      "company": "Plastiblends India Ltd-$",
+      "company": "Plastiblends India Ltd",
       "bse_code": "523648",
       "earnings_date": "2027-01-08",
       "earnings_datetime_utc": "2027-01-08T10:30:00.000Z",
@@ -1348,6 +1333,17 @@
       "source": "finnhub"
     },
     {
+      "ticker": "EIMCOELECO",
+      "market": "IN",
+      "company": "Eimco Elecon (India) Ltd",
+      "bse_code": "523708",
+      "earnings_date": "2027-01-12",
+      "earnings_datetime_utc": "2027-01-12T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
       "ticker": "GMBREW",
       "market": "IN",
       "company": "GM Breweries Ltd",
@@ -1505,6 +1501,17 @@
       "market": "IN",
       "company": "Amal Ltd",
       "bse_code": "506597",
+      "earnings_date": "2027-01-13",
+      "earnings_datetime_utc": "2027-01-13T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "ELECON",
+      "market": "IN",
+      "company": "Elecon Engineering Company Ltd",
+      "bse_code": "505700",
       "earnings_date": "2027-01-13",
       "earnings_datetime_utc": "2027-01-13T10:30:00.000Z",
       "timing": "UNKNOWN",
@@ -1698,6 +1705,28 @@
       "bse_code": "541729",
       "earnings_date": "2027-01-14",
       "earnings_datetime_utc": "2027-01-14T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "TECHM",
+      "market": "IN",
+      "company": "Tech Mahindra Ltd",
+      "bse_code": "532755",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": "2027-01-14T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "HDFCLIFE",
+      "market": "IN",
+      "company": "HDFC Life Insurance Company Ltd",
+      "bse_code": "540777",
+      "earnings_date": "2027-01-15",
+      "earnings_datetime_utc": "2027-01-15T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results"
