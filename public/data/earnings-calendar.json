@@ -1,47 +1,7 @@
 {
-  "generated_at": "2026-12-30T23:14:40.337Z",
-  "count": 161,
+  "generated_at": "2026-12-31T10:07:55.155Z",
+  "count": 167,
   "events": [
-    {
-      "ticker": "DVLT",
-      "market": "US",
-      "company": "DVLT",
-      "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "NIPG",
-      "market": "US",
-      "company": "NIPG",
-      "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "SJ",
-      "market": "US",
-      "company": "SJ",
-      "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "YMT",
-      "market": "US",
-      "company": "YMT",
-      "earnings_date": "2026-12-30",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
     {
       "ticker": "BRW",
       "market": "US",
@@ -512,8 +472,8 @@
       "market": "US",
       "company": "AIR",
       "earnings_date": "2027-01-06",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2027-01-06T21:15:00.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -522,8 +482,8 @@
       "market": "US",
       "company": "APOG",
       "earnings_date": "2027-01-06",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2027-01-06T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -562,8 +522,8 @@
       "market": "US",
       "company": "CALM",
       "earnings_date": "2027-01-06",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2027-01-06T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -672,8 +632,8 @@
       "market": "US",
       "company": "PSMT",
       "earnings_date": "2027-01-06",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2027-01-06T21:15:00.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -742,8 +702,8 @@
       "market": "US",
       "company": "WS",
       "earnings_date": "2027-01-06",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2027-01-06T21:15:00.000Z",
+      "timing": "AMC",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -1601,6 +1561,106 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results"
+    },
+    {
+      "ticker": "C",
+      "market": "US",
+      "company": "C",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": "2027-01-14T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CCBC",
+      "market": "US",
+      "company": "CCBC",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "EDUC",
+      "market": "US",
+      "company": "EDUC",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "FBSI",
+      "market": "US",
+      "company": "FBSI",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "HIFS",
+      "market": "US",
+      "company": "HIFS",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "JPM",
+      "market": "US",
+      "company": "JPM",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": "2027-01-14T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "MS",
+      "market": "US",
+      "company": "MS",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": "2027-01-14T13:00:00.000Z",
+      "timing": "BMO",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "SBI",
+      "market": "US",
+      "company": "SBI",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "UNTN",
+      "market": "US",
+      "company": "UNTN",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": null,
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "WFC",
+      "market": "US",
+      "company": "WFC",
+      "earnings_date": "2027-01-14",
+      "earnings_datetime_utc": "2027-01-14T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
     },
     {
       "ticker": "ANGELONE",
