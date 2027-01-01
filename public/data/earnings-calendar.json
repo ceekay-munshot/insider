@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T10:39:09.261Z",
-  "count": 171,
+  "generated_at": "2027-01-01T18:42:21.119Z",
+  "count": 174,
   "events": [
     {
       "ticker": "NBH",
@@ -13,32 +13,6 @@
       "source": "finnhub"
     },
     {
-      "ticker": "HEGAM",
-      "market": "IN",
-      "company": "HEG Advanced Materials Ltd",
-      "bse_code": "509631",
-      "earnings_date": "2027-01-01",
-      "earnings_datetime_utc": "2027-01-01T07:18:07.000Z",
-      "timing": "INTRADAY",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
-      "ticker": "METATECH",
-      "market": "IN",
-      "company": "Meta Tech Ventures Ltd",
-      "bse_code": "545071",
-      "earnings_date": "2027-01-01",
-      "earnings_datetime_utc": "2027-01-01T06:33:54.000Z",
-      "timing": "INTRADAY",
-      "confirmed": true,
-      "source": "bse:forth_results",
-      "timing_source": "bse:outcome",
-      "earnings_time_confirmed": true
-    },
-    {
       "ticker": "GUJVICTORY",
       "market": "IN",
       "company": "Gujarat Victory Forgings Ltd",
@@ -47,7 +21,8 @@
       "earnings_datetime_utc": "2027-01-02T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "timing_source": "default"
     },
     {
       "ticker": "AMPG",
@@ -777,7 +752,10 @@
       "earnings_datetime_utc": "2027-01-07T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "concall_datetime_utc": "2027-01-08T08:30:00.000Z",
+      "concall_title": "Q3 FY27 Earnings",
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=97977295-8693-4604-973e-2b46e517dbfb.pdf"
     },
     {
       "ticker": "PRISMOYO",
@@ -1510,7 +1488,10 @@
       "earnings_datetime_utc": "2027-01-13T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
-      "source": "bse:forth_results"
+      "source": "bse:forth_results",
+      "concall_datetime_utc": "2027-01-13T10:00:00.000Z",
+      "concall_title": "9M FY2027 Earnings",
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=7bd699f9-26f8-47a2-a068-fb9302494761.pdf"
     },
     {
       "ticker": "INFY",
@@ -1752,6 +1733,64 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results"
+    },
+    {
+      "ticker": "AXISBANK",
+      "market": "IN",
+      "company": "AXIS Bank Ltd",
+      "bse_code": "532215",
+      "earnings_date": "2027-01-16",
+      "earnings_datetime_utc": "2027-01-16T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "HDFCBANK",
+      "market": "IN",
+      "company": "HDFC Bank Ltd",
+      "bse_code": "500180",
+      "earnings_date": "2027-01-16",
+      "earnings_datetime_utc": "2027-01-16T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "ICICIBANK",
+      "market": "IN",
+      "company": "ICICI Bank Ltd",
+      "bse_code": "532174",
+      "earnings_date": "2027-01-16",
+      "earnings_datetime_utc": "2027-01-16T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "INDIACEM",
+      "market": "IN",
+      "company": "India Cements Ltd",
+      "bse_code": "530005",
+      "earnings_date": "2027-01-16",
+      "earnings_datetime_utc": "2027-01-16T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "JKCEMENT",
+      "market": "IN",
+      "company": "JK Cement Ltd",
+      "bse_code": "532644",
+      "earnings_date": "2027-01-16",
+      "earnings_datetime_utc": "2027-01-16T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results",
+      "concall_datetime_utc": "2027-01-18T06:30:00.000Z",
+      "concall_title": "Q3 FY27 Earnings",
+      "concall_url": "https://www.bseindia.com/stockinfo/AnnPdfOpen.aspx?Pname=8da97c4b-656e-415e-96cc-77aec6d4119e.pdf"
     }
   ]
 }
