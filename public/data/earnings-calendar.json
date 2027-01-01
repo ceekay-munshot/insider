@@ -1,37 +1,7 @@
 {
-  "generated_at": "2026-12-31T23:24:23.798Z",
-  "count": 169,
+  "generated_at": "2027-01-01T10:39:09.261Z",
+  "count": 171,
   "events": [
-    {
-      "ticker": "BRW",
-      "market": "US",
-      "company": "BRW",
-      "earnings_date": "2026-12-31",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "OWPC",
-      "market": "US",
-      "company": "OWPC",
-      "earnings_date": "2026-12-31",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
-    {
-      "ticker": "SABA",
-      "market": "US",
-      "company": "SABA",
-      "earnings_date": "2026-12-31",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
-      "confirmed": true,
-      "source": "finnhub"
-    },
     {
       "ticker": "NBH",
       "market": "US",
@@ -48,11 +18,12 @@
       "company": "HEG Advanced Materials Ltd",
       "bse_code": "509631",
       "earnings_date": "2027-01-01",
-      "earnings_datetime_utc": "2027-01-01T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2027-01-01T07:18:07.000Z",
+      "timing": "INTRADAY",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "METATECH",
@@ -60,11 +31,12 @@
       "company": "Meta Tech Ventures Ltd",
       "bse_code": "545071",
       "earnings_date": "2027-01-01",
-      "earnings_datetime_utc": "2027-01-01T10:30:00.000Z",
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2027-01-01T06:33:54.000Z",
+      "timing": "INTRADAY",
       "confirmed": true,
       "source": "bse:forth_results",
-      "timing_source": "default"
+      "timing_source": "bse:outcome",
+      "earnings_time_confirmed": true
     },
     {
       "ticker": "GUJVICTORY",
@@ -741,8 +713,8 @@
       "market": "US",
       "company": "HELE",
       "earnings_date": "2027-01-07",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2027-01-07T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -761,8 +733,8 @@
       "market": "US",
       "company": "LW",
       "earnings_date": "2027-01-07",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2027-01-07T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -781,8 +753,8 @@
       "market": "US",
       "company": "SMPL",
       "earnings_date": "2027-01-07",
-      "earnings_datetime_utc": null,
-      "timing": "UNKNOWN",
+      "earnings_datetime_utc": "2027-01-07T13:00:00.000Z",
+      "timing": "BMO",
       "confirmed": true,
       "source": "finnhub"
     },
@@ -841,7 +813,7 @@
     {
       "ticker": "PLASTIBLEN",
       "market": "IN",
-      "company": "Plastiblends India Ltd",
+      "company": "Plastiblends India Ltd-$",
       "bse_code": "523648",
       "earnings_date": "2027-01-08",
       "earnings_datetime_utc": "2027-01-08T10:30:00.000Z",
@@ -1719,6 +1691,56 @@
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results"
+    },
+    {
+      "ticker": "BAC",
+      "market": "US",
+      "company": "BAC",
+      "earnings_date": "2027-01-15",
+      "earnings_datetime_utc": "2027-01-15T13:00:00.000Z",
+      "timing": "BMO",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "BOKF",
+      "market": "US",
+      "company": "BOKF",
+      "earnings_date": "2027-01-15",
+      "earnings_datetime_utc": "2027-01-15T13:00:00.000Z",
+      "timing": "BMO",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "CFG",
+      "market": "US",
+      "company": "CFG",
+      "earnings_date": "2027-01-15",
+      "earnings_datetime_utc": "2027-01-15T13:00:00.000Z",
+      "timing": "BMO",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "STT",
+      "market": "US",
+      "company": "STT",
+      "earnings_date": "2027-01-15",
+      "earnings_datetime_utc": "2027-01-15T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
+    },
+    {
+      "ticker": "USB",
+      "market": "US",
+      "company": "USB",
+      "earnings_date": "2027-01-15",
+      "earnings_datetime_utc": "2027-01-15T21:15:00.000Z",
+      "timing": "AMC",
+      "confirmed": true,
+      "source": "finnhub"
     },
     {
       "ticker": "HDFCLIFE",
