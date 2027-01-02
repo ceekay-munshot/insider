@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T18:42:21.119Z",
-  "count": 174,
+  "generated_at": "2027-01-02T00:26:01.163Z",
+  "count": 177,
   "events": [
     {
       "ticker": "NBH",
@@ -789,12 +789,34 @@
       "source": "finnhub"
     },
     {
+      "ticker": "DIGJAMLMTD",
+      "market": "IN",
+      "company": "Digjam Ltd",
+      "bse_code": "539979",
+      "earnings_date": "2027-01-08",
+      "earnings_datetime_utc": "2027-01-08T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
       "ticker": "PLASTIBLEN",
       "market": "IN",
-      "company": "Plastiblends India Ltd-$",
+      "company": "Plastiblends India Ltd",
       "bse_code": "523648",
       "earnings_date": "2027-01-08",
       "earnings_datetime_utc": "2027-01-08T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "DMART",
+      "market": "IN",
+      "company": "Avenue Supermarts Ltd",
+      "bse_code": "540376",
+      "earnings_date": "2027-01-09",
+      "earnings_datetime_utc": "2027-01-09T10:30:00.000Z",
       "timing": "UNKNOWN",
       "confirmed": true,
       "source": "bse:forth_results"
@@ -1309,6 +1331,17 @@
       "market": "IN",
       "company": "HCL Technologies Ltd",
       "bse_code": "532281",
+      "earnings_date": "2027-01-12",
+      "earnings_datetime_utc": "2027-01-12T10:30:00.000Z",
+      "timing": "UNKNOWN",
+      "confirmed": true,
+      "source": "bse:forth_results"
+    },
+    {
+      "ticker": "SWARAJENG",
+      "market": "IN",
+      "company": "Swaraj Engines Ltd",
+      "bse_code": "500407",
       "earnings_date": "2027-01-12",
       "earnings_datetime_utc": "2027-01-12T10:30:00.000Z",
       "timing": "UNKNOWN",
